@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.zip binary
+*.pt binary
+snapshot/** -text
+# Preserve upstream GNU license bytes, including trailing spaces.
+controls/hfo/licenses/*.txt -text whitespace=-blank-at-eol

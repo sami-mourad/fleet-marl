@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Paired throughput ratios by runtime</title><desc id="desc">Only the Ray replay-only comparison favors shared slots on every seed.</desc><rect width="960" height="438" rx="16" fill="#f4f8fa"/>
+<text x="30" y="42" fill="#14314a" font-size="25" text-anchor="start" font-weight="700">Throughput with application-owned slots</text>
+<text x="30" y="70" fill="#425d72" font-size="17" text-anchor="start" font-weight="500">Rate relative to the native return path  ·  Each dot is one paired seed</text>
+<path d="M232.0 119V395" stroke="#c6d5df" stroke-dasharray="5 4"/>
+<text x="232.0" y="110" fill="#284559" font-size="16" text-anchor="middle" font-weight="500">0.5×</text>
+<path d="M404.5 119V395" stroke="#284559" stroke-dasharray="5 4"/>
+<text x="404.5" y="110" fill="#284559" font-size="16" text-anchor="middle" font-weight="500">1×</text>
+<path d="M577.0 119V395" stroke="#c6d5df" stroke-dasharray="5 4"/>
+<text x="577.0" y="110" fill="#284559" font-size="16" text-anchor="middle" font-weight="500">1.5×</text>
+<path d="M749.5 119V395" stroke="#c6d5df" stroke-dasharray="5 4"/>
+<text x="749.5" y="110" fill="#284559" font-size="16" text-anchor="middle" font-weight="500">2×</text>
+<text x="922" y="110" fill="#14314a" font-size="16" text-anchor="end" font-weight="500">Median</text>
+<text x="30" y="133" fill="#006e61" font-size="18" text-anchor="start" font-weight="700">Ray</text>
+<text x="30" y="164" fill="#14314a" font-size="16" text-anchor="start" font-weight="500">Replay only</text>
+<line x1="495.39147749589296" x2="797.8057573785119" y1="159" y2="159" stroke="#006e61" opacity=".48" stroke-width="2"/>
+<circle cx="663.90" cy="151" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 7 · 1.752×</title></circle>
+<circle cx="797.81" cy="155" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 8 · 2.140×</title></circle>
+<circle cx="607.23" cy="159" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 9 · 1.588×</title></circle>
+<circle cx="495.39" cy="163" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 10 · 1.263×</title></circle>
+<circle cx="589.15" cy="167" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 11 · 1.535×</title></circle>
+<text x="922" y="165" fill="#006e61" font-size="18" text-anchor="end" font-weight="700">1.59×</text>
+<text x="30" y="201" fill="#14314a" font-size="16" text-anchor="start" font-weight="500">Replay + QMIX</text>
+<line x1="334.0924709424791" x2="495.30505204841756" y1="196" y2="196" stroke="#006e61" opacity=".48" stroke-width="2"/>
+<circle cx="495.31" cy="188" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 7 · 1.263×</title></circle>
+<circle cx="491.33" cy="192" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 8 · 1.252×</title></circle>
+<circle cx="334.09" cy="196" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 9 · 0.796×</title></circle>
+<circle cx="371.77" cy="200" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 10 · 0.905×</title></circle>
+<circle cx="454.74" cy="204" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 11 · 1.146×</title></circle>
+<text x="922" y="202" fill="#006e61" font-size="18" text-anchor="end" font-weight="700">1.15×</text>
+<text x="30" y="238" fill="#14314a" font-size="16" text-anchor="start" font-weight="500">Live + QMIX</text>
+<line x1="307.59878948664016" x2="594.282382034469" y1="233" y2="233" stroke="#006e61" opacity=".48" stroke-width="2"/>
+<circle cx="307.60" cy="225" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 7 · 0.719×</title></circle>
+<circle cx="432.16" cy="229" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 8 · 1.080×</title></circle>
+<circle cx="594.28" cy="233" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 9 · 1.550×</title></circle>
+<circle cx="479.62" cy="237" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 10 · 1.218×</title></circle>
+<circle cx="395.51" cy="241" r="5.2" fill="#006e61" stroke="#fff"><title>Seed 11 · 0.974×</title></circle>
+<text x="922" y="239" fill="#006e61" font-size="18" text-anchor="end" font-weight="700">1.08×</text>
+<text x="30" y="279" fill="#285a99" font-size="18" text-anchor="start" font-weight="700">Python pipe</text>
+<text x="30" y="310" fill="#14314a" font-size="16" text-anchor="start" font-weight="500">Replay only</text>
+<line x1="395.0772643331476" x2="465.4993121350132" y1="305" y2="305" stroke="#285a99" opacity=".48" stroke-width="2"/>
+<circle cx="395.08" cy="297" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 7 · 0.973×</title></circle>
+<circle cx="459.97" cy="301" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 8 · 1.161×</title></circle>
+<circle cx="436.85" cy="305" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 9 · 1.094×</title></circle>
+<circle cx="456.19" cy="309" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 10 · 1.150×</title></circle>
+<circle cx="465.50" cy="313" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 11 · 1.177×</title></circle>
+<text x="922" y="311" fill="#285a99" font-size="18" text-anchor="end" font-weight="700">1.15×</text>
+<text x="30" y="347" fill="#14314a" font-size="16" text-anchor="start" font-weight="500">Replay + QMIX</text>
+<line x1="344.0897486677159" x2="457.9063788874383" y1="342" y2="342" stroke="#285a99" opacity=".48" stroke-width="2"/>
+<circle cx="344.09" cy="334" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 7 · 0.825×</title></circle>
+<circle cx="367.77" cy="338" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 8 · 0.894×</title></circle>
+<circle cx="366.14" cy="342" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 9 · 0.889×</title></circle>
+<circle cx="442.33" cy="346" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 10 · 1.110×</title></circle>
+<circle cx="457.91" cy="350" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 11 · 1.155×</title></circle>
+<text x="922" y="348" fill="#285a99" font-size="18" text-anchor="end" font-weight="700">0.89×</text>
+<text x="30" y="384" fill="#14314a" font-size="16" text-anchor="start" font-weight="500">Live + QMIX</text>
+<line x1="319.3304700028321" x2="488.8916729568685" y1="379" y2="379" stroke="#285a99" opacity=".48" stroke-width="2"/>
+<circle cx="488.89" cy="371" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 7 · 1.245×</title></circle>
+<circle cx="416.70" cy="375" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 8 · 1.035×</title></circle>
+<circle cx="319.33" cy="379" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 9 · 0.753×</title></circle>
+<circle cx="442.67" cy="383" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 10 · 1.111×</title></circle>
+<circle cx="398.40" cy="387" r="5.2" fill="#285a99" stroke="#fff"><title>Seed 11 · 0.982×</title></circle>
+<text x="922" y="385" fill="#285a99" font-size="18" text-anchor="end" font-weight="700">1.04×</text>
+<text x="30" y="419" fill="#425d72" font-size="16" text-anchor="start" font-weight="500">1× indicates equal throughput. Higher values favor shared slots. Linux CPU, one producer.</text></svg>

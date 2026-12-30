@@ -1,0 +1,414 @@
+{
+  "actors": [
+    {
+      "conflicts_sha256": "d3c3d7f5d5d72bb15954078a329b37f382287ec7dda86e31dc23707e38b985f5",
+      "fit_manifest_sha256": "c0f121ddc924bd125b75aebed0699f16784c09d5bb90ea615bfcd49d04afbd36",
+      "results": {
+        "crossing": {
+          "n": 8,
+          "team": 6,
+          "team_clean": 2
+        },
+        "fresh": {
+          "clean_native_hold": 0,
+          "n": 64,
+          "team": 36,
+          "team_clean": 5,
+          "unaided": 0,
+          "yield_clean": 5
+        },
+        "pocket": {
+          "clean_native_hold": 0,
+          "n": 8,
+          "team": 7,
+          "team_clean": 5,
+          "unaided": 0,
+          "yield_clean": 5
+        },
+        "transfer": {
+          "clean_native_hold": 0,
+          "n": 40,
+          "team": 18,
+          "team_clean": 0,
+          "unaided": 0,
+          "yield_clean": 0
+        },
+        "validation": {
+          "n": 100,
+          "team": 90,
+          "team_clean": 57
+        }
+      },
+      "seed": 16,
+      "tensor_sha256": "b3877ff9657510356b04a7e1899d121745e1ea48f2bbe8bd9f3aee0603649e5f",
+      "validation_sha256": "83919ed8c787ee5bc4fd7f00256957e8721b886be7fad75f046ba32754ce057a",
+      "weights": "wall-evidence/fits/mask-16/actor-2912.pt",
+      "weights_sha256": "bd6c27d88554bbd0419fad7d8a242f139d9367ee1fb52b9143142f68e16fc148"
+    },
+    {
+      "conflicts_sha256": "542075f58ee7d7f51aea494b60e16fd40d523cdfe250cbe3475dbe3a13007410",
+      "fit_manifest_sha256": "abcf7d5750064295ef62cad7dd985fa6430b05496aff0750a69a19de52973f81",
+      "results": {
+        "crossing": {
+          "n": 8,
+          "team": 8,
+          "team_clean": 0
+        },
+        "fresh": {
+          "clean_native_hold": 0,
+          "n": 64,
+          "team": 29,
+          "team_clean": 7,
+          "unaided": 0,
+          "yield_clean": 7
+        },
+        "pocket": {
+          "clean_native_hold": 0,
+          "n": 8,
+          "team": 6,
+          "team_clean": 2,
+          "unaided": 0,
+          "yield_clean": 2
+        },
+        "transfer": {
+          "clean_native_hold": 0,
+          "n": 40,
+          "team": 19,
+          "team_clean": 0,
+          "unaided": 0,
+          "yield_clean": 0
+        },
+        "validation": {
+          "n": 100,
+          "team": 94,
+          "team_clean": 62
+        }
+      },
+      "seed": 17,
+      "tensor_sha256": "2f125340b1e9412085db9c206d538bdba4842fc98e5466da782486e59c82ea17",
+      "validation_sha256": "4cccceac9a51a47bde6f37642ab49d1b42892ac5333e4a3bff7934364626eb47",
+      "weights": "wall-evidence/fits/mask-17/actor-2912.pt",
+      "weights_sha256": "fb7d78de34fb0e034b6b4b1bbf436d18ddb8c34bd04bf234d5fa8fb9c934da10"
+    },
+    {
+      "conflicts_sha256": "5a9639d6907dcc1a45e6e42b80cef8117e9733b8fb21fcfcd28f1b8cbafaa239",
+      "fit_manifest_sha256": "a3a6cba604f57e900e2f9beb649777bea352c2f51c2470fea01dbb74c6138e69",
+      "results": {
+        "crossing": {
+          "n": 8,
+          "team": 6,
+          "team_clean": 0
+        },
+        "fresh": {
+          "clean_native_hold": 3,
+          "n": 64,
+          "team": 49,
+          "team_clean": 25,
+          "unaided": 0,
+          "yield_clean": 25
+        },
+        "pocket": {
+          "clean_native_hold": 2,
+          "n": 8,
+          "team": 8,
+          "team_clean": 7,
+          "unaided": 0,
+          "yield_clean": 7
+        },
+        "transfer": {
+          "clean_native_hold": 1,
+          "n": 40,
+          "team": 26,
+          "team_clean": 2,
+          "unaided": 0,
+          "yield_clean": 2
+        },
+        "validation": {
+          "n": 100,
+          "team": 91,
+          "team_clean": 53
+        }
+      },
+      "seed": 18,
+      "tensor_sha256": "4645dca2091cfbf90f3a6f87985da2d5eaa1cb822463a673d3b5e3813fa0c729",
+      "validation_sha256": "963734c78d5d24034dafb776c684e49d3f62a1d3af3f3fdea23874ec05208acd",
+      "weights": "wall-evidence/fits/mask-18/actor-2912.pt",
+      "weights_sha256": "bef0bdf32211b015a1839e67b241008be4bf077067cf736309792eb29b1fc2f2"
+    },
+    {
+      "conflicts_sha256": "6e0aa0984bbc5971ba886a0b3ca10bf897e20665e0a902f43b89da27dd3dfaa5",
+      "fit_manifest_sha256": "ffcb31babcd79e8fa1db3be2887a9e4a7c57fef4b06ce17b13c7cec76529b01b",
+      "results": {
+        "crossing": {
+          "n": 8,
+          "team": 4,
+          "team_clean": 0
+        },
+        "fresh": {
+          "clean_native_hold": 0,
+          "n": 64,
+          "team": 39,
+          "team_clean": 16,
+          "unaided": 0,
+          "yield_clean": 16
+        },
+        "pocket": {
+          "clean_native_hold": 0,
+          "n": 8,
+          "team": 8,
+          "team_clean": 7,
+          "unaided": 0,
+          "yield_clean": 7
+        },
+        "transfer": {
+          "clean_native_hold": 0,
+          "n": 40,
+          "team": 18,
+          "team_clean": 2,
+          "unaided": 0,
+          "yield_clean": 2
+        },
+        "validation": {
+          "n": 100,
+          "team": 96,
+          "team_clean": 63
+        }
+      },
+      "seed": 19,
+      "tensor_sha256": "007307a0292ec622de136bedc8da898a9aa74545fa577006f98693b1ee2b0c58",
+      "validation_sha256": "b9a62b174ee5b46da3bf8ae65620e94dcac7ca85c92811e934000c73b0e8dbaf",
+      "weights": "wall-evidence/fits/mask-19/actor-2912.pt",
+      "weights_sha256": "bf0a07685d11ea861c76a7eceb3840669ad7cfac294bae910ba21578c173e5d0"
+    },
+    {
+      "conflicts_sha256": "ab640f0ab504c8057f14720e218f931e784d88a6312fc7ba41028b5592a8eaa4",
+      "fit_manifest_sha256": "c8d4fa035ec00a6499dfecc4fb74b8f5d689dbfe12f8290971998d14be103b7b",
+      "results": {
+        "crossing": {
+          "n": 8,
+          "team": 6,
+          "team_clean": 0
+        },
+        "fresh": {
+          "clean_native_hold": 0,
+          "n": 64,
+          "team": 23,
+          "team_clean": 1,
+          "unaided": 0,
+          "yield_clean": 1
+        },
+        "pocket": {
+          "clean_native_hold": 0,
+          "n": 8,
+          "team": 5,
+          "team_clean": 4,
+          "unaided": 0,
+          "yield_clean": 4
+        },
+        "transfer": {
+          "clean_native_hold": 0,
+          "n": 40,
+          "team": 19,
+          "team_clean": 3,
+          "unaided": 0,
+          "yield_clean": 3
+        },
+        "validation": {
+          "n": 100,
+          "team": 95,
+          "team_clean": 55
+        }
+      },
+      "seed": 20,
+      "tensor_sha256": "4be4f2ad847709227db3bdc927a3cb1d911b44529706b224765bdf372aec29e9",
+      "validation_sha256": "1a8b71db6dcc25bee5019949b1e3b6896bcdb0d7897c226385f9f6ff9248a6c6",
+      "weights": "wall-evidence/fits/mask-20/actor-2912.pt",
+      "weights_sha256": "cd0117d65cac2044289bdefc38f41595a8e09411b24f253151c43ac6e9f2f277"
+    },
+    {
+      "conflicts_sha256": "2fcbd9d7a85b7c7262545df52aa402ccccec9a1407b95ce5e4bb649096c164ae",
+      "fit_manifest_sha256": "9efe921be2556ea2565d2d77b5d1835afd0c7b0becf007ce2503122634a2e3e4",
+      "results": {
+        "crossing": {
+          "n": 8,
+          "team": 2,
+          "team_clean": 0
+        },
+        "fresh": {
+          "clean_native_hold": 0,
+          "n": 64,
+          "team": 32,
+          "team_clean": 7,
+          "unaided": 0,
+          "yield_clean": 7
+        },
+        "pocket": {
+          "clean_native_hold": 0,
+          "n": 8,
+          "team": 8,
+          "team_clean": 3,
+          "unaided": 0,
+          "yield_clean": 3
+        },
+        "transfer": {
+          "clean_native_hold": 0,
+          "n": 40,
+          "team": 15,
+          "team_clean": 3,
+          "unaided": 0,
+          "yield_clean": 3
+        },
+        "validation": {
+          "n": 100,
+          "team": 94,
+          "team_clean": 57
+        }
+      },
+      "seed": 21,
+      "tensor_sha256": "04dd10abde0abcab02dbf2cad03a477666a08b4a7ed4ef94fb8fb1be506eb41e",
+      "validation_sha256": "923e6e771ba08e477fa4d2045dab83af4c0497a305f86c642af86fd110991316",
+      "weights": "wall-evidence/fits/mask-21/actor-2912.pt",
+      "weights_sha256": "10752c12473eca1957e001ef7c3a5473b26f35a9cf77cd6d65b11044c1449ccb"
+    }
+  ],
+  "archive": {
+    "name": "fleet-marl-wall-evidence.zip",
+    "sha256": "f7aa6e170a2c793cabde6a449a603b11f700279545a926cb5dfce5eff332b94b"
+  },
+  "baseline": "pogema-qmix-mask-v1",
+  "contract": {
+    "evaluation": {
+      "actor": "shared GRU",
+      "collision_system": "block_both",
+      "delta_row_col": [
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "epsilon": 0,
+      "features": 76,
+      "fresh_sha256": "fdaa2dc2df2ffcdf430174c5228cc91daa6300fb6a5b9b10fc0a068b97504136",
+      "hidden_reset": "zero at episode start",
+      "hidden_width": 32,
+      "initial_action_token": 5,
+      "mask_peers": false,
+      "on_target": "finish",
+      "order": [
+        "stay",
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "previous_action": "executed index",
+      "retired_action": 0,
+      "rule": "mask",
+      "selection": "argmax over legal actions with lowest index breaking ties",
+      "stay_always_legal": true,
+      "validation_seeds_inclusive": [
+        1000,
+        1099
+      ],
+      "wall_features_by_action": [
+        null,
+        7,
+        17,
+        11,
+        13
+      ]
+    },
+    "requirements_sha256": "0cba14e74744b54fa906cea38fc86cab857dd9623cd004ff5634bf7357c39113",
+    "results_sha256": "520a56b861002824c4a7d9317c561308817e7b9bc82ce7345368650404c0d817",
+    "selector_sha256": "e75b6b2b6dc9f5ed5787ad6e61f89481c3c1a3bd3c3b6053b03f2b3816d352c3",
+    "training": {
+      "arm": "anchor",
+      "batch": 16,
+      "capacity": 256,
+      "context": "raw",
+      "decay_ticks": 10000,
+      "gamma": 0.99,
+      "heading": false,
+      "lr": 0.0005,
+      "mixed_after": 2400,
+      "policy": "plain",
+      "prefill": 15,
+      "raw_replay": "silent",
+      "reward": "progress",
+      "rule": "mask",
+      "start": 0,
+      "target_every": 50,
+      "task": {
+        "agents": 4,
+        "comm": "silent",
+        "horizon": 24,
+        "radius": 2,
+        "size": 9,
+        "stage": 1
+      },
+      "updates": 2912,
+      "variant": {
+        "centered": true,
+        "prior": "shortest",
+        "restart_adam": true,
+        "scale": 0.02
+      },
+      "worlds": 4
+    },
+    "training_plan_sha256": "4a7e2cb65e525a5e70dc22b0a83a58eb49cd5dc014d27466d1670845a05d8a6b"
+  },
+  "schema": 1,
+  "step": 2912,
+  "totals": {
+    "crossing": {
+      "n": 48,
+      "team": 32,
+      "team_clean": 2
+    },
+    "fresh": {
+      "clean_native_hold": 3,
+      "n": 384,
+      "team": 208,
+      "team_clean": 61,
+      "unaided": 0,
+      "yield_clean": 61
+    },
+    "pocket": {
+      "clean_native_hold": 2,
+      "n": 48,
+      "team": 42,
+      "team_clean": 28,
+      "unaided": 0,
+      "yield_clean": 28
+    },
+    "transfer": {
+      "clean_native_hold": 1,
+      "n": 240,
+      "team": 115,
+      "team_clean": 10,
+      "unaided": 0,
+      "yield_clean": 10
+    },
+    "validation": {
+      "n": 600,
+      "team": 560,
+      "team_clean": 347
+    }
+  }
+}

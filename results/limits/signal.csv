@@ -1,0 +1,37 @@
+scenario,hold,channel,n,team,clean
+POGEMA immediate,1,silent,192,105,0
+POGEMA immediate,1,placebo,192,149,96
+POGEMA immediate,1,truth,192,192,192
+POGEMA immediate,1,late,192,192,0
+POGEMA immediate,1,lost,192,105,0
+POGEMA immediate,1,revised,192,105,0
+POGEMA immediate,4,silent,192,187,187
+POGEMA immediate,4,placebo,192,187,187
+POGEMA immediate,4,truth,192,187,187
+POGEMA immediate,4,late,192,187,187
+POGEMA immediate,4,lost,192,187,187
+POGEMA immediate,4,revised,192,187,187
+POGEMA paused,1,silent,192,192,0
+POGEMA paused,1,placebo,192,192,0
+POGEMA paused,1,truth,192,192,0
+POGEMA paused,1,late,192,192,0
+POGEMA paused,1,lost,192,192,0
+POGEMA paused,1,revised,192,192,0
+POGEMA paused,4,silent,192,186,186
+POGEMA paused,4,placebo,192,186,186
+POGEMA paused,4,truth,192,186,186
+POGEMA paused,4,late,192,186,186
+POGEMA paused,4,lost,192,186,186
+POGEMA paused,4,revised,192,186,186
+HFO,1,silent,48,44,0
+HFO,1,placebo,48,44,0
+HFO,1,truth,48,44,0
+HFO,1,late,48,44,0
+HFO,1,lost,48,44,0
+HFO,1,revised,48,44,0
+HFO,4,silent,48,43,0
+HFO,4,placebo,48,43,21
+HFO,4,truth,48,43,43
+HFO,4,late,48,43,43
+HFO,4,lost,48,43,0
+HFO,4,revised,48,43,0

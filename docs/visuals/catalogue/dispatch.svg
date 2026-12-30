@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="437" viewBox="0 0 1100 437" role="img" aria-labelledby="title desc">
+<title id="title">The faster device depends on the batch size</title><desc id="desc">Spatial policy warm p95 on a single hosted session. CPU wins for the smallest loads. T4 had no late calls up to 4096 tiled worlds. The CPU sweep ended at the first p95 failure at 2048 worlds.</desc>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100.00" height="437" rx="20" fill="#f4f8f8"/>
+<rect x="36" y="31" width="22.00" height="5" rx="2" fill="#167868"/>
+<text x="70" y="39" font-size="16" font-weight="700" fill="#08695f" text-anchor="start">COLAB    /    OBSERVATION TO ACTION BYTES</text>
+<text x="36" y="84" font-size="30" font-weight="700" fill="#142f39" text-anchor="start">The faster device depends on the batch size</text>
+<text x="36" y="120" font-size="18" font-weight="400" fill="#47636b" text-anchor="start">Spatial actor   /   96 warm calls per point   /   16 recorded worlds reused</text>
+<circle cx="874.00" cy="36" r="7" fill="#4362a7"/>
+<text x="891" y="42" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">CPU</text>
+<rect x="975" y="29" width="14.00" height="14" rx="1" fill="#08695f"/>
+<text x="998" y="42" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">T4</text>
+<line x1="97" y1="347.0" x2="1060" y2="347.0" stroke="#deeaeb" stroke-width="1.5" />
+<text x="83" y="353.0" font-size="16" font-weight="400" fill="#47636b" text-anchor="end">1</text>
+<line x1="97" y1="314.0" x2="1060" y2="314.0" stroke="#deeaeb" stroke-width="1.5" />
+<text x="83" y="320.0" font-size="16" font-weight="400" fill="#47636b" text-anchor="end">2</text>
+<line x1="97" y1="281.0" x2="1060" y2="281.0" stroke="#deeaeb" stroke-width="1.5" />
+<text x="83" y="287.0" font-size="16" font-weight="400" fill="#47636b" text-anchor="end">4</text>
+<line x1="97" y1="248.0" x2="1060" y2="248.0" stroke="#deeaeb" stroke-width="1.5" />
+<text x="83" y="254.0" font-size="16" font-weight="400" fill="#47636b" text-anchor="end">8</text>
+<line x1="97" y1="215.0" x2="1060" y2="215.0" stroke="#deeaeb" stroke-width="1.5" />
+<text x="83" y="221.0" font-size="16" font-weight="400" fill="#47636b" text-anchor="end">16</text>
+<line x1="97" y1="171.37637286871703" x2="1060" y2="171.37637286871703" stroke="#b74a1f" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="83" y="177.37637286871703" font-size="16" font-weight="700" fill="#b74a1f" text-anchor="end">40</text>
+<line x1="117" y1="342.1068208723503" x2="214" y2="326.2718751734764" stroke="#4362a7" stroke-width="3" />
+<line x1="214" y1="326.2718751734764" x2="311" y2="324.6310963690564" stroke="#4362a7" stroke-width="3" />
+<line x1="311" y1="324.6310963690564" x2="408" y2="297.9715808662387" stroke="#4362a7" stroke-width="3" />
+<line x1="408" y1="297.9715808662387" x2="505" y2="259.8983085986945" stroke="#4362a7" stroke-width="3" />
+<line x1="505" y1="259.8983085986945" x2="602" y2="234.6369609148735" stroke="#4362a7" stroke-width="3" />
+<line x1="602" y1="234.6369609148735" x2="699" y2="207.69635075346477" stroke="#4362a7" stroke-width="3" />
+<line x1="699" y1="207.69635075346477" x2="796" y2="175.44757054179365" stroke="#4362a7" stroke-width="3" />
+<line x1="796" y1="175.44757054179365" x2="893" y2="127.77571306645208" stroke="#4362a7" stroke-width="3" />
+<circle cx="117.00" cy="342.1068208723503" r="6" fill="#4362a7"/>
+<circle cx="214.00" cy="326.2718751734764" r="6" fill="#4362a7"/>
+<circle cx="311.00" cy="324.6310963690564" r="6" fill="#4362a7"/>
+<circle cx="408.00" cy="297.9715808662387" r="6" fill="#4362a7"/>
+<circle cx="505.00" cy="259.8983085986945" r="6" fill="#4362a7"/>
+<circle cx="602.00" cy="234.6369609148735" r="6" fill="#4362a7"/>
+<circle cx="699.00" cy="207.69635075346477" r="6" fill="#4362a7"/>
+<circle cx="796.00" cy="175.44757054179365" r="6" fill="#4362a7"/>
+<circle cx="893.00" cy="127.77571306645208" r="6" fill="#4362a7"/>
+<text x="909" y="133.77571306645208" font-size="16" font-weight="700" fill="#4362a7" text-anchor="start">99.95</text>
+<line x1="117" y1="288.50383108153596" x2="214" y2="290.5902497561716" stroke="#08695f" stroke-width="3" />
+<line x1="214" y1="290.5902497561716" x2="311" y2="271.5872936863292" stroke="#08695f" stroke-width="3" />
+<line x1="311" y1="271.5872936863292" x2="408" y2="285.55789605814664" stroke="#08695f" stroke-width="3" />
+<line x1="408" y1="285.55789605814664" x2="505" y2="287.91677055513713" stroke="#08695f" stroke-width="3" />
+<line x1="505" y1="287.91677055513713" x2="602" y2="268.71272232222407" stroke="#08695f" stroke-width="3" />
+<line x1="602" y1="268.71272232222407" x2="699" y2="283.47738822192474" stroke="#08695f" stroke-width="3" />
+<line x1="699" y1="283.47738822192474" x2="796" y2="266.2348702215915" stroke="#08695f" stroke-width="3" />
+<line x1="796" y1="266.2348702215915" x2="893" y2="265.54308161502416" stroke="#08695f" stroke-width="3" />
+<line x1="893" y1="265.54308161502416" x2="990" y2="260.2615416267858" stroke="#08695f" stroke-width="3" />
+<rect x="111" y="282.50383108153596" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="117" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">1</text>
+<rect x="208" y="284.5902497561716" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="214" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">4</text>
+<rect x="305" y="265.5872936863292" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="311" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">16</text>
+<rect x="402" y="279.55789605814664" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="408" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">64</text>
+<rect x="499" y="281.91677055513713" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="505" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">128</text>
+<rect x="596" y="262.71272232222407" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="602" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">256</text>
+<rect x="693" y="277.47738822192474" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="699" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">512</text>
+<rect x="790" y="260.2348702215915" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="796" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">1,024</text>
+<rect x="887" y="259.54308161502416" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="893" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">2,048</text>
+<rect x="984" y="254.2615416267858" width="12.00" height="12" rx="1" fill="#08695f"/>
+<text x="990" y="377" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">4,096</text>
+<text x="990" y="242.2615416267858" font-size="16" font-weight="700" fill="#08695f" text-anchor="middle">6.18</text>
+<text x="110" y="162" font-size="16" font-weight="700" fill="#b74a1f" text-anchor="start">40 ms budget</text>
+<text x="36" y="414" font-size="17" font-weight="400" fill="#47636b" text-anchor="start">Warm p95 in ms (log scale)   /   evenly spaced workloads in worlds   /   CPU sweep stops at first failure</text>
+</g></svg>

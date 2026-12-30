@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="470" viewBox="0 0 1160 470" role="img" aria-labelledby="title description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="title">Can a restart reproduce the next two updates?</title><desc id="description">Checkpoint at the end of update 37, with no deliveries in flight. Compare the resumed updates at 38 and 39 against the uninterrupted run. Restore both networks, Adam, replay and its generator state.</desc>
+<rect x="1" y="1" width="1158" height="468" rx="18" fill="#0b1929" stroke="#0b1929" stroke-width="1.5"/>
+<text x="35" y="37" font-size="16" fill="#54e0bf" font-weight="700" text-anchor="start">FLEET MARL    /    RECOVERY    /    CPU</text>
+<text x="34" y="82" font-size="32" fill="#f5faff" font-weight="700" text-anchor="start">Can a restart reproduce the next two updates?</text>
+<text x="36" y="143" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="start">Reference</text>
+<text x="36" y="248" font-size="21" fill="#54e0bf" font-weight="700" text-anchor="start">Restored</text>
+<polyline points="218,136 852,136" stroke="#87c5ff" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="302" cy="136" r="27" fill="#87c5ff"/>
+<text x="302" y="144" font-size="20" fill="#0b1929" font-weight="700" text-anchor="middle">37</text>
+<circle cx="535" cy="136" r="27" fill="#87c5ff"/>
+<text x="535" y="144" font-size="20" fill="#0b1929" font-weight="700" text-anchor="middle">38</text>
+<circle cx="767" cy="136" r="27" fill="#87c5ff"/>
+<text x="767" y="144" font-size="20" fill="#0b1929" font-weight="700" text-anchor="middle">39</text>
+<polyline points="852,136 898,136" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="890,130 898,136 890,142" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="218,241 852,241" stroke="#54e0bf" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="302" cy="241" r="27" fill="#54e0bf"/>
+<text x="302" y="249" font-size="20" fill="#0b1929" font-weight="700" text-anchor="middle">37</text>
+<circle cx="535" cy="241" r="27" fill="#54e0bf"/>
+<text x="535" y="249" font-size="20" fill="#0b1929" font-weight="700" text-anchor="middle">38</text>
+<circle cx="767" cy="241" r="27" fill="#54e0bf"/>
+<text x="767" y="249" font-size="20" fill="#0b1929" font-weight="700" text-anchor="middle">39</text>
+<polyline points="852,241 898,241" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="890,235 898,241 890,247" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="302,166 302,211" stroke="#ffd16a" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<text x="328" y="195" font-size="17" fill="#ffd16a" font-weight="700" text-anchor="start">Checkpoint</text>
+<rect x="909" y="108" width="217" height="164" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="1017" y="151" font-size="23" fill="#f5faff" font-weight="700" text-anchor="middle">Compare</text>
+<text x="1017" y="193" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Draws and losses</text>
+<text x="1017" y="230" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Final state hash</text>
+<rect x="35" y="303" width="1091" height="80" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="57" y="335" font-size="17" fill="#ffd16a" font-weight="700" text-anchor="start">SAVE AFTER 37</text>
+<text x="57" y="362" font-size="18" fill="#b5c9df" font-weight="400" text-anchor="start">No work in flight</text>
+<text x="278" y="335" font-size="19" fill="#f5faff" font-weight="700" text-anchor="start">Online + target</text>
+<text x="278" y="362" font-size="18" fill="#b5c9df" font-weight="400" text-anchor="start">Weights and Adam</text>
+<text x="546" y="335" font-size="19" fill="#f5faff" font-weight="700" text-anchor="start">Replay ring</text>
+<text x="546" y="362" font-size="18" fill="#b5c9df" font-weight="400" text-anchor="start">Rows and cursor</text>
+<text x="807" y="335" font-size="19" fill="#f5faff" font-weight="700" text-anchor="start">Sampling</text>
+<text x="807" y="362" font-size="18" fill="#b5c9df" font-weight="400" text-anchor="start">Replay generator state</text>
+<polyline points="35,406 1125,406" stroke="#334c65" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="44" cy="437" r="6" fill="#54e0bf"/>
+<text x="64" y="444" font-size="19" fill="#f5faff" font-weight="400" text-anchor="start">Derive exploration and scenario seeds from each episode key. Verify the checkpoint against its manifest.</text>
+</svg>

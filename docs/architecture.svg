@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="776" viewBox="0 0 1100 776" role="img" aria-labelledby="title desc">
+  <title id="title">Fleet MARL architecture. Three independent experiments on one host.</title>
+  <desc id="desc">In M3 each POGEMA robot uses a shared recurrent actor and a static wall mask. Executed actions step the world. Joint episodes enter replay. A central Double-Q learner uses the team state and refreshes the actor. In a separate runtime study, local, spawned or Ray workers return ordered data for validation and learning. The 40 millisecond delivery clock stops after checks, copy and acknowledgement. In HFO, scripted clients and a pinned server expose changes in player identity and action timing.</desc>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#375664"/>
+    </marker>
+    <marker id="loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#007568"/>
+    </marker>
+    <style>
+      text {font-family:"DejaVu Sans",Arial,sans-serif; fill:#142f39}
+      .head {font-size:23px; font-weight:bold}
+      .tag {font-size:16px; font-weight:bold; letter-spacing:1.1px}
+      .name {font-size:21px; font-weight:bold; text-anchor:middle}
+      .note {font-size:17px; fill:#395563; text-anchor:middle}
+      .edge {fill:none; stroke:#375664; stroke-width:3; marker-end:url(#head)}
+      .act {fill:none; stroke:#007568; stroke-width:3; marker-end:url(#loop)}
+      .green {fill:#00685c}
+      .blue {fill:#24578e}
+      .rust {fill:#944318}
+    </style>
+  </defs>
+  <rect width="1100" height="776" rx="16" fill="#f3f7f8"/>
+  <!-- M3. A training update can affect the next collection only through shared weights. -->
+  <g>
+    <rect x="23" y="19" width="1054" height="372" rx="13" fill="#e0f2ed"/>
+    <text x="45" y="55" class="head green">01   POGEMA · Four robots in one world</text>
+    <text x="1054" y="54" text-anchor="end" class="tag green">M3  /  LOCAL CPU FIT</text>
+    <path fill="none" stroke="#007568" stroke-width="3" d="M898 113V95Q898 85 888 85H695"/>
+    <path class="act" d="M405 85H212Q202 85 202 95V112"/>
+    <text x="550" y="91" class="note green">Execute joint move and repeat</text>
+    <g fill="white" stroke="#82b8ad" stroke-width="1.5">
+      <rect x="45" y="114" width="314" height="87" rx="9"/>
+      <rect x="393" y="114" width="314" height="87" rx="9"/>
+      <rect x="741" y="114" width="314" height="87" rx="9"/>
+    </g>
+    <path d="M359 158H390" class="act"/>
+    <path d="M707 158H738" class="act"/>
+    <g class="name">
+      <text x="202" y="144">Local observation</text>
+      <text x="550" y="144">Shared GRU</text>
+      <text x="898" y="144">Static wall mask</text>
+    </g>
+    <g class="note">
+      <text x="202" y="168">5 × 5 view per robot</text>
+      <text x="202" y="189">+ last executed action</text>
+      <text x="550" y="168">Individual recurrent state</text>
+      <text x="550" y="189">Five scores per robot</text>
+      <text x="898" y="168">Keep legal moves and wait</text>
+      <text x="898" y="189">Peers can still block a move</text>
+    </g>
+    <path d="M152 201V262" class="edge"/>
+    <text x="166" y="238" font-size="17">Joint episode</text>
+    <path d="M471 265V204" stroke-dasharray="6 4" class="edge"/>
+    <text x="485" y="238" font-size="17">Refresh weights</text>
+    <text x="898" y="238" class="tag green" text-anchor="middle">TRAINING ONLY ↓</text>
+    <g fill="#f8fffc" stroke="#82b8ad" stroke-width="1.5">
+      <rect x="45" y="265" width="314" height="103" rx="9"/>
+      <rect x="393" y="265" width="314" height="103" rx="9"/>
+      <rect x="741" y="265" width="314" height="103" rx="9"/>
+    </g>
+    <path d="M359 316H390" class="edge"/>
+    <path d="M741 316H710" class="edge"/>
+    <g class="name">
+      <text x="202" y="298">Episode replay</text>
+      <text x="550" y="298">Double-Q update</text>
+      <text x="898" y="298">Team value model</text>
+    </g>
+    <g class="note">
+      <text x="202" y="325">Capacity of 256 episodes</text>
+      <text x="202" y="348">Sample 16 per update</text>
+      <text x="550" y="325">Masked bootstrap</text>
+      <text x="550" y="348">Copy target every 50 updates</text>
+      <text x="898" y="325">State-based route estimate</text>
+      <text x="898" y="348">+ QMIX or additive correction</text>
+    </g>
+  </g>
+  <!-- No connection between the instrumented benchmark and the M3 experiment. -->
+  <g>
+    <rect x="23" y="407" width="1054" height="191" rx="13" fill="#e4eef9"/>
+    <text x="45" y="442" class="head blue">02   Runtime · Matched learner inputs</text>
+    <text x="1054" y="441" text-anchor="end" class="tag blue">M1  /  ONE HOST</text>
+    <g fill="white" stroke="#9ab7d6" stroke-width="1.5">
+      <rect x="45" y="459" width="314" height="76" rx="9"/>
+      <rect x="393" y="459" width="314" height="76" rx="9"/>
+      <rect x="741" y="459" width="314" height="76" rx="9"/>
+    </g>
+    <path d="M359 497H390" class="edge"/>
+    <path d="M707 497H738" class="edge"/>
+    <g class="name">
+      <text x="202" y="491">Replay or live rollout</text>
+      <text x="550" y="491">Return episodes</text>
+      <text x="898" y="491">Driver</text>
+    </g>
+    <g class="note">
+      <text x="202" y="517">In process, spawn or Ray</text>
+      <text x="550" y="517">Arrays or shared slots</text>
+      <text x="898" y="517">Check, copy, acknowledge</text>
+    </g>
+    <path d="M45 546v18h159m692 0h159v-18" stroke="#386798" fill="none" stroke-width="2"/>
+    <text x="550" y="571" text-anchor="middle" font-size="18" font-weight="bold" class="blue">40 ms delivery budget · submission through acknowledgement</text>
+  </g>
+  <g>
+    <rect x="23" y="614" width="1054" height="143" rx="13" fill="#faecde"/>
+    <text x="45" y="649" class="head rust">03   Half Field Offense · Ordering diagnostics</text>
+    <text x="1054" y="648" text-anchor="end" class="tag rust">M2  /  SCRIPTED</text>
+    <g fill="white" stroke="#cfaa87" stroke-width="1.5">
+      <rect x="45" y="664" width="314" height="74" rx="9"/>
+      <rect x="393" y="664" width="314" height="74" rx="9"/>
+      <rect x="741" y="664" width="314" height="74" rx="9"/>
+    </g>
+    <path d="M359 701H390" class="edge"/>
+    <path d="M707 701H738" class="edge"/>
+    <g class="name">
+      <text x="202" y="695">Scripted clients</text>
+      <text x="550" y="695">Pinned C++ server</text>
+      <text x="898" y="695">Trace comparison</text>
+    </g>
+    <g class="note">
+      <text x="202" y="721">Crossings, stalls and resets</text>
+      <text x="550" y="721">Player IDs, cycles and counters</text>
+      <text x="898" y="721">Identity and action timing</text>
+    </g>
+  </g>
+</svg>

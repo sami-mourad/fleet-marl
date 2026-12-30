@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Paired mixer replay · Fleet MARL</title>
+<style>
+*{box-sizing:border-box}
+:root{font:15px/1.4 system-ui,sans-serif;color:#163638;--ink:#123337;--pine:#006650;--muted:#455f60;--line:#cfddd8;--amber:#873519}
+body{margin:0;background:#f2f6f2;font-variant-numeric:tabular-nums}
+header{background:var(--ink);color:white}
+header>div,main{width:min(100%,1120px);margin:auto;padding:16px 24px}
+header>div,.controls,.top,.result,.keys{display:flex;align-items:center;justify-content:space-between;gap:12px}
+small{font:700 12px/1.4 ui-monospace,monospace;color:#9ae1c9;letter-spacing:.08em}
+h1{font-size:clamp(26px,3.8vw,34px);letter-spacing:-.045em;line-height:1.1;margin:4px 0 0}
+p{margin:4px 0 10px;color:var(--muted)}
+.options,.columns,.jumps{display:grid;gap:10px}
+.options{grid-template-columns:1fr 1.35fr 1.13fr .65fr}
+label{font-size:13px;font-weight:650;min-width:0}
+header .options{min-width:0}header label{color:#d9f0ea}
+select,button,input{font:600 14px/1.35 system-ui,sans-serif;accent-color:var(--pine);cursor:pointer}
+select,button{border-radius:7px;background:white;color:var(--ink);border:1px solid #9cb2ac;min-height:38px;padding:7px 10px}
+select{display:block;width:100%;margin-top:4px}
+button:disabled{background:#f2f5f4;color:#506768;cursor:default;opacity:1}
+button:enabled:hover{background:#e2f2ec;border-color:var(--pine)}
+input{min-width:35px;flex:1}
+:focus-visible{outline:3px solid #ed9a26;outline-offset:2px}
+.controls,article{border:1px solid var(--line);background:white;border-radius:12px}
+.controls{padding:9px 12px;margin-bottom:10px;gap:8px}
+.controls button{min-width:42px}
+#play{min-width:80px;background:var(--pine);color:white;border-color:var(--pine)}
+#play:hover{background:#054d42}
+#tick{font-weight:700;min-width:97px;text-align:center}
+.columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{padding:14px;min-width:0;border-top:4px solid var(--accent)}
+.end{font-size:13px;color:var(--muted);font-weight:650;text-align:right}
+svg{display:block;width:100%;height:clamp(150px,20vh,205px);border-radius:8px;background:#26494c;margin:10px 0 0}
+svg.tall{height:clamp(275px,34vh,335px)}
+svg text{font:700 15px system-ui,sans-serif;text-anchor:middle}
+table{border-spacing:0;width:100%;text-align:left;font-size:14px;table-layout:fixed;margin:8px 0}
+th,td{padding:3px 6px}
+th:first-child{width:14%}
+th:last-child{width:34%}
+thead{font-size:12px;color:var(--muted)}
+tbody td,tbody th{border-top:1px solid #e6eeea}
+td span{font-weight:650}
+.changed{color:#70401a;background:#fff2d7}
+.block{color:#912e17;background:#fff0e9}
+.native{color:#075843;background:#e6f6ee}
+.retired{color:#546565}
+.jumps{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.jumps button{font-size:13px;padding:5px 2px;border-color:var(--line);min-height:34px}
+.jumps button[aria-current=true]{background:#164d48;color:white}
+.result{justify-content:flex-start;font-size:13px;gap:5px;flex-wrap:wrap;margin:12px 0 6px}
+.result span{font-weight:650;border-radius:5px;background:#eff2f1;color:#465b5b;padding:4px 7px}
+.result span.yes{background:#daf3e9;color:#095747}
+.hold{font-size:14px;min-height:1.4em;font-weight:600}
+.keys{justify-content:flex-start;color:var(--muted);flex-wrap:wrap;font-size:13px;gap:8px 15px;margin:11px 0 8px}
+.keys span{white-space:nowrap}
+.keys i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px}
+.keys b{color:var(--amber);font-size:17px}
+h2{font-size:22px;line-height:1.2;margin:0;color:var(--accent)}
+.method{color:var(--muted);font-size:13px;font-weight:550}
+article:first-child{--accent:#006650}
+article:last-child{--accent:#285691}
+.overview{display:grid;grid-template-columns:1fr 1.32fr;gap:14px;margin-bottom:12px;align-items:center}
+.scope{display:flex;flex-direction:column;gap:4px}
+.scope select{margin:0;min-width:0;max-width:270px}
+.scope label{display:grid;align-items:center;gap:8px;grid-template-columns:100px 1fr}
+#totals{font-size:13px;color:var(--muted)}
+#counts{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#counts button{display:grid;gap:1px;background:white;color:#284746;font-size:13px;padding:6px 2px;border-color:var(--line);border-bottom:4px solid var(--color)}
+#counts button:enabled:hover{background:#e2f2ec}
+#counts button:disabled{background:#ebf0ed}
+#counts button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--color);background:white}
+#counts b{align-self:end;font-size:20px;line-height:1.25}
+body.followup article:last-child{--accent:#884214}
+body.followup article:last-child .method{color:#884214}
+body.followup #counts button:nth-child(2){--color:#884214}
+#followup{display:none}
+body.followup #followup{display:inline;color:#884214}
+@media(max-width:620px){.scope label{grid-template-columns:84px 1fr}.scope select{font-size:12px}.method{font-size:12px}h2{font-size:18px}}
+#counts button:first-child{--color:#006650}
+#counts button:nth-child(2){--color:#285691}
+#counts button:nth-child(3){--color:#655084}
+#counts button:last-child{--color:#748688}
+#pairing{font-weight:650;font-size:13px;margin-right:auto}
+.pairnav{display:flex;align-items:center;gap:7px}
+.pairnav button{padding:6px 8px;font-size:13px;min-height:34px}
+.totals{font-size:13px;color:var(--muted);margin-top:5px}
+#intro{font-size:14px}
+@media(max-width:910px){.overview{grid-template-columns:1fr;gap:8px}.pairnav{margin-bottom:2px}}
+@media(max-width:620px){#counts button{font-size:11px}.pairnav{flex-wrap:wrap}#pairing{flex-basis:100%}.pairnav button{flex:1;font-size:12px;padding:4px}.controls #different{font-size:12px;padding:5px 7px;min-width:0}#intro{font-size:13px}}
+details{margin:7px 0 14px;color:var(--muted);font-size:14px}
+summary{cursor:pointer;color:var(--pine);font-weight:700}
+details p{margin:8px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:910px){header>div{display:block}.options{margin-top:12px}article{padding:10px}table{font-size:13px}.columns{gap:10px}th,td{padding:4px 2px}.end{min-width:0}.top{gap:6px}.jumps button{font-size:12px}}
+@media(max-width:740px){
+  header>div,main{padding:12px}
+  .columns{grid-template-columns:minmax(0,1fr)}
+  .controls{flex-wrap:wrap;position:sticky;top:0;z-index:1;padding:5px;gap:3px}
+  input{flex-basis:100%;order:1}
+  .options{grid-template-columns:1fr 1fr;gap:6px}
+  svg{height:clamp(145px,43vw,210px)}
+  svg.tall{height:280px}
+  .result span{padding:4px 5px}
+  .result{font-size:12px}
+  #tick{font-size:12px;min-width:62px}
+  #play{min-width:52px;padding:5px}
+  .controls button{min-width:34px;padding:4px 5px}
+}
+@media(max-width:390px){.end{font-size:12px}.jumps button{font-size:11px}select{font-size:13px}th:first-child{width:16%}table{font-size:12px}}
+@media print{body,header{color:var(--ink);background:white}header label,small{color:var(--ink)}.controls button,input{display:none}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div>
+  <div><small>FLEET MARL &nbsp; / &nbsp; MIXER COMPARISON</small><h1>Paired mixer replay</h1></div>
+  <div class="options">
+    <label>Suite<select id="suite"><option value="new">New layouts</option><option value="prior">Prior layouts</option></select></label>
+    <label>Layout<select id="family"></select></label>
+    <label>Orientation<select id="orientation"></select></label>
+    <label>Seed<select id="seed" aria-label="Training seed"></select></label>
+  </div>
+</div></header>
+<main>
+<noscript>Enable local JavaScript to inspect these recorded traces.</noscript>
+<div class="overview">
+  <div class="scope">
+    <label>QMIX versus
+      <select id="comparison">
+        <optgroup label="Primary"><option value="vdn">VDN</option></optgroup>
+        <optgroup label="Exploratory"><option value="offset">Sum + state value</option></optgroup>
+      </select>
+    </label>
+    <label>Outcome
+      <select id="metric">
+        <option value="clean">Clean yield</option>
+        <option value="team">Team finish</option>
+        <option value="unaided">Unaided clean yield</option>
+      </select>
+    </label>
+    <div id="totals"></div>
+  </div>
+  <div id="counts" role="group" aria-label="Jump to the next case in each outcome group"></div>
+</div>
+<div class="pairnav">
+  <span id="pairing" aria-live="polite"></span>
+  <button id="previousCase">Previous pair</button>
+  <button id="nextCase">Next pair</button>
+  <button id="disagree">Next split</button>
+</div>
+<p id="intro"><strong id="followup">Exploratory comparison on previously inspected layouts. </strong>Choose a count to visit matching pairs. Next split finds a pair where only one method succeeds.</p>
+<div class="controls" role="group" aria-label="Synchronized replay">
+  <button id="play">Play</button>
+  <button id="prev" title="Previous tick" aria-label="Previous tick">−</button>
+  <button id="next" title="Next tick" aria-label="Next tick">+</button>
+  <input id="time" type="range" min="0" step="1" aria-label="Replay tick" value="3">
+  <span id="tick"></span>
+  <button id="different" title="Jump to the first different executed command"></button>
+</div>
+<div class="columns"></div>
+<div id="announce" role="status" class="sr"></div>
+<template id="card">
+  <article>
+    <div class="top">
+      <div><h2></h2><div class="method"></div></div>
+      <span class="end"></span>
+    </div>
+    <svg role="img" xmlns="http://www.w3.org/2000/svg"></svg>
+    <table>
+      <caption class="sr"></caption>
+      <thead><tr><th scope="col">Bot</th><th scope="col">Proposed</th><th scope="col">Executed</th><th scope="col">Result</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="jumps" role="group" aria-label="Jump to a pair event"></div>
+    <div class="result" role="group" aria-label="Whole episode"></div>
+    <div class="hold"></div>
+    <div class="totals"></div>
+  </article>
+</template>
+<div class="keys">
+  <span><i style="border-radius:50%;background:#155ba2"></i>Robot</span>
+  <span><i style="border:2px solid #155ba2"></i>Goal</span>
+  <span>✓ Retired</span>
+  <span><i style="background:#efc464"></i>Bay</span>
+  <span><b>×</b> Wall proposal</span>
+  <span>Dashed ring for a blocked move</span>
+</div>
+<details>
+  <summary>How to read the comparison</summary>
+  <p><strong>Every pair</strong> uses the same training seed, layout and orientation. Each suite contains six seeds and eight orientations of eight layouts. The same cases repeat across seeds. The two exclusive counts show gains and losses. Both and neither are ties on the selected outcome. The difference in percentage points (pp) is QMIX minus the selected comparison across all 384 pairs.</p>
+  <p><strong>Navigation</strong> starts at the first disagreement in ascending seed and published fixture order. Changing the metric preserves the selected pair. Each pair opens at the first different executed command. When no pair differs on the selected metric, the first pair opens instead.</p>
+  <p><strong>The mixers</strong> share a fixed retirement prior and a residual scale of 0.02. QMIX learns a monotone residual from state and live utilities. The anchored VDN variant adds those utilities directly. The mixers are used in training. At evaluation each robot acts on its own local observations and history.</p>
+  <p><strong>Sum + state value</strong> is a separate exploratory fit chosen after inspecting the primary results. It adds the state-only value F(s, 0) to the sum of live utilities, with equal coefficients for all. Switching comparisons keeps the same case and tick when available.</p>
+  <p><strong>Both policies</strong> run greedily after 2,912 updates. The proposal is the highest scoring action. The wall mask picks the highest scoring action that avoids static walls. Each changed command counts as one mask intervention. A policy wait is a proposed wait. A mask wait occurs when the mask replaces a wall move with a wait. A blocked move counts only when a nonzero command is executed and the robot stays in place.</p>
+  <p><strong>Jump buttons</strong> take both views to the first bay entry, order swap, changed command or blocked command for A or B. A dash means the event never occurred. A shorter episode holds its final position while the other continues.</p>
+  <p><strong>Whole episode</strong> scores stay visible throughout playback. A clean yield requires all four arrivals and A and B swapping order while one shelters, with zero blocked moves by either throughout. Unaided also requires neither A nor B to propose a wall move. A policy wait on the swap tick can follow earlier interventions.</p>
+</details>
+</main>
+<script>
+"use strict";
+const data=/*TRACES*/;
+const el=id=>document.getElementById(id), clock=el("time");
+const colors=["#155ba2","#b43d0f","#06654c","#753996"], letters="ABCD";
+const words=["Wait","Up","Down","Left","Right"], arrows=["","↑ ","↓ ","← ","→ "];
+const dx=[0,0,0,-1,1], dy=[0,-1,1,0,0];
+const col=n=>n%9, row=n=>Math.floor(n/9);
+const x=n=>col(n)*36+18, y=n=>row(n)*36+18;
+const place=n=>"row "+(row(n)+1)+", column "+(col(n)+1);
+const pair=[0,1];
+let board, timer, cases=[], current=0;
+const labels=["QMIX only","VDN only","Both","Neither"];
+const panels=["QMIX","VDN"].map(title=>{
+  const node=el("card").content.firstElementChild.cloneNode(true);
+  const get=selector=>node.querySelector(selector);
+  node.setAttribute("aria-label",title);
+  get("h2").textContent=title;
+  get(".method").textContent=title==="QMIX"?"Anchored monotone mixer":"Anchored additive variant";
+  document.querySelector(".columns").append(node);
+  return {get,title,node,arm:title.toLowerCase()};
+});
+for(const seed of Object.keys(data.runs)) el("seed").add(new Option(seed,seed));
+const groups=labels.map((label,i)=>{
+  const button=document.createElement("button");
+  button.title="Jump to next pair · "+label;
+  button.onclick=()=>jump(item=>item.group===i);
+  el("counts").append(button);
+  return button;
+});
+
+function decode(record){
+  const [encoded,arrivals,entry,swap,block,clean,unaided,native,changes,blocks]=record;
+  const bytes=atob(encoded), path=[board.start], proposed=[null], sent=[null];
+  let change=null;
+  for(let t=0;t<bytes.length;t+=8){
+    const frame=[0,2,4,6].map(i=>bytes.charCodeAt(t+i+1));
+    path.push([0,2,4,6].map(i=>bytes.charCodeAt(t+i)));
+    proposed.push(frame.map(v=>v>>3));
+    sent.push(frame.map(v=>v&7));
+    const k=path.length-1;
+    if(change===null && pair.some(i=>proposed[k][i]!==sent[k][i])) change=k;
+  }
+  return {path,proposed,sent,arrivals,change,entry,swap,block,clean,unaided,native,changes,blocks,last:path.length-1};
+}
+
+function decision(trace,t,i){
+  const arrival=trace.arrivals[i], at=trace.path[t][i];
+  if(!t) return {at,info:"Start"};
+  if(arrival!==null && t>arrival) return {at,info:"Retired · "+arrival,style:"retired"};
+  const from=trace.path[t-1][i], p=trace.proposed[t][i], a=trace.sent[t][i];
+  const wall=!board.floor.some(n=>col(n)===col(from)+dx[p] && row(n)===row(from)+dy[p]);
+  const changed=p!==a, blocked=a!==0 && from===at;
+  const info=blocked?(wall && !changed?"Wall block":"Peer block"):a===0?(changed?"Mask wait":"Policy wait"):
+    arrival===t?"Arrived":changed?"Rerouted":"Moved";
+  const style=blocked?"block":changed?"changed":a===0?"native":"";
+  return {at,from,p,a,wall,changed,blocked,info,style};
+}
+
+function summary(panel){
+  const {get,trace}=panel;
+  const n=trace.arrivals.filter(Boolean).length;
+  const badge=(label,yes)=>'<span class="'+(yes?"yes":"")+'">'+label+'</span>';
+  get(".result").innerHTML=badge("Final team "+n+"/4",n===4)+badge("Clean yield "+(trace.clean?"yes":"no"),trace.clean)
+    +badge("Unaided "+(trace.unaided?"yes":"no"),trace.unaided);
+  const k=trace.swap;
+  const holder=k && pair.find(i=>trace.path[k][i]===board.bay);
+  let note="No swap";
+  if(k){
+    note="Swap at "+k+" · ";
+    if(holder===undefined) note+="Bay empty";
+    else{
+      const event=decision(trace,k,holder);
+      const result=trace.native?"Policy wait":event.from===board.bay?event.info:"Entered bay";
+      note+=letters[holder]+" in bay · "+result;
+    }
+  }
+  get(".hold").textContent=note;
+  const quantity=(n,word)=>n+" "+word+(n===1?"":"s");
+  get(".totals").textContent="A and B · "+quantity(trace.changes,"mask intervention")+" · "+quantity(trace.blocks,"block");
+  get(".jumps").replaceChildren();
+  for(const [label,k,full] of [["Entry",trace.entry,"bay entry"],["Swap",trace.swap,"order swap"],
+      ["Change",trace.change,"changed command"],["Block",trace.block,"blocked move"]]){
+    const button=document.createElement("button");
+    button.disabled=k===null;
+    button.dataset.tick=k??"";
+    button.textContent=label+" "+(k??"—");
+    button.title=panel.title+(k?" · First "+full+" at tick "+k:" · No "+full);
+    button.setAttribute("aria-label",button.title);
+    button.onclick=()=>{pause();seek(k)};
+    get(".jumps").append(button);
+  }
+}
+
+function score(index){
+  const record=data.catalog[index];
+  switch(el("metric").value){
+    case "team":return record[1].every(t=>t!==null);
+    case "unaided":return Boolean(record[6]);
+    default:return Boolean(record[5]);
+  }
+}
+
+function count(){
+  const control=panels[1], arm=el("comparison").value, offset=arm==="offset";
+  control.arm=arm;
+  control.title=offset?"Sum + state value":"VDN";
+  control.node.setAttribute("aria-label",control.title);
+  control.get("h2").textContent=control.title;
+  control.get(".method").textContent=offset?"Exploratory · sum + F(s, 0)":"Anchored additive variant";
+  document.body.classList.toggle("followup",offset);
+  labels[1]=control.title+" only";
+  const n=[0,0,0,0];
+  for(const item of cases){
+    const q=score(item.qmix), v=score(item[arm]);
+    item.group=q?(v?2:0):(v?1:3);
+    n[item.group]++;
+  }
+  groups.forEach((button,i)=>{
+    button.disabled=n[i]===0;
+    button.title="Jump to next pair · "+labels[i];
+    button.innerHTML=labels[i]+"<b>"+n[i]+"</b>";
+  });
+  const delta=100*(n[0]-n[1])/cases.length;
+  el("totals").textContent="QMIX "+(n[0]+n[2])+" · "+control.title+" "+(n[1]+n[2])+" · "+(n[2]+n[3])+" ties · "+(delta>0?"+":"")+delta.toFixed(1)+" pp";
+  el("totals").title="Difference in percentage points, QMIX minus "+control.title;
+  el("disagree").disabled=n[0]+n[1]===0;
+}
+
+function suite(){
+  const key=el("suite").value;
+  const indices=data.maps.map((m,i)=>i).filter(i=>data.maps[i].suite===key);
+  el("family").replaceChildren();
+  for(const f of new Set(indices.map(i=>data.maps[i].family))){
+    el("family").add(new Option(f[0].toUpperCase()+f.slice(1).replaceAll("_"," "),f));
+  }
+  el("orientation").replaceChildren();
+  for(const suffix of new Set(indices.map(i=>data.maps[i].orientation))){
+    el("orientation").add(new Option(suffix.replace("mirror-","Mirrored · ").replace(/r([0-9]+)/,"$1°"),suffix));
+  }
+  cases=Object.entries(data.runs).flatMap(([seed,run])=>indices.map(index=>({
+    seed,index,qmix:run.qmix[index],vdn:run.vdn[index],offset:run.offset[index]
+  })));
+  count();
+  select(Math.max(0,cases.findIndex(item=>item.group<2)));
+}
+
+function showGroup(){
+  const id=cases[current].group;
+  groups.forEach((button,i)=>button.setAttribute("aria-pressed",String(i===id)));
+  el("pairing").textContent="Pair "+(current+1)+" of "+cases.length+" · "+labels[id];
+}
+
+function select(index,time=null){
+  pause();
+  current=(index+cases.length)%cases.length;
+  const item=cases[current];
+  board=data.maps[item.index];
+  el("family").value=board.family;
+  el("orientation").value=board.orientation;
+  el("seed").value=item.seed;
+  showGroup();
+  for(const panel of panels){
+    panel.trace=decode(data.catalog[item[panel.arm]]);
+    summary(panel);
+  }
+  const [a,b]=panels.map(p=>p.trace);
+  clock.max=Math.max(a.last,b.last);
+  let first=0;
+  for(let t=1;t<=Math.min(a.last,b.last);t++){
+    if(a.sent[t].some((move,i)=>move!==b.sent[t][i])){first=t;break}
+  }
+  const diff=el("different");
+  diff.textContent=first?"First diff · "+first:"Same moves";
+  diff.disabled=!first;
+  diff.onclick=()=>{pause();seek(first)};
+  seek(Math.min(time??first,+clock.max));
+}
+
+function jump(predicate){
+  for(let offset=1;offset<=cases.length;offset++){
+    if(predicate(cases[(current+offset)%cases.length])) return select(current+offset);
+  }
+}
+
+function draw(panel,time){
+  const {get,trace}=panel, svg=get("svg");
+  const t=Math.min(time,trace.last), ended=t===trace.last, frozen=time>t;
+  const phase=ended?(trace.arrivals.includes(null)?"Timeout":"Finished")+" · "+t:"Tick "+t;
+  get(".end").textContent=phase;
+  get("caption").textContent=panel.title+" · "+phase;
+  get(".jumps").querySelectorAll("button").forEach(button=>{
+    button.setAttribute("aria-current",String(button.dataset.tick===String(time)));
+  });
+  const left=Math.min(...board.floor.map(col))-1, right=Math.max(...board.floor.map(col))+1;
+  const top=Math.min(...board.floor.map(row))-1, bottom=Math.max(...board.floor.map(row))+1;
+  const width=right-left+1, height=bottom-top+1;
+  svg.setAttribute("viewBox",[left*36,top*36,width*36,height*36].join(" "));
+  svg.classList.toggle("tall",height>width);
+  let floor="",marks="",bots="",rows="";
+  const desc=[phase+". Bay at "+place(board.bay)+"."], spoken=[];
+  for(let r=top;r<=bottom;r++) for(let c=left;c<=right;c++){
+    const n=r*9+c;
+    const open=c>=0 && c<9 && board.floor.includes(n);
+    const fill=!open?"#34595b":n===board.bay?"#f6cc6b":"#eff6f3";
+    floor+='<rect x="'+(c*36+1)+'" y="'+(r*36+1)+'" width="34" height="34" rx="4" fill="'+fill+'"/>';
+  }
+  board.goals.forEach((goal,i)=>{
+    const letter=letters[i], color=colors[i], arrival=trace.arrivals[i];
+    const done=arrival!==null && t>=arrival;
+    const e=decision(trace,t,i), at=e.at;
+    const text=(pos,content,fill)=>'<text x="'+x(pos)+'" y="'+(y(pos)+5)+'" fill="'+fill+'">'+content+'</text>';
+    floor+='<rect x="'+(x(goal)-15)+'" y="'+(y(goal)-15)+'" width="30" height="30" rx="4" stroke="'+color+'" stroke-width="2" fill="'+(done?color:"white")+'"/>';
+    floor+=text(goal,done?letter+"✓":letter,done?"white":color);
+    if(!done){
+      if(e.blocked) bots+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="16" stroke="#9d2f10" stroke-dasharray="4 2" stroke-width="2.5" fill="none"/>';
+      bots+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="12" fill="'+color+'"/>'+text(at,letter,"white");
+    }
+    if(e.wall && !frozen){
+      const cx=x(e.from)+dx[e.p]*36, cy=y(e.from)+dy[e.p]*36;
+      marks+='<path d="M'+(cx-6)+' '+(cy-6)+' l12 12 m-12 0 l12 -12" stroke="#ffb994" stroke-width="3.5" stroke-linecap="round"/>';
+    }
+    const command=a=>a===undefined || frozen?"—":arrows[a]+words[a];
+    const result=frozen?"Finished":e.info;
+    const status=letter+" at "+place(at)+", goal at "+place(goal)+". "+(e.p!==undefined && !frozen?
+      "Proposed "+words[e.p]+(e.wall?" toward wall":"")+", executed "+words[e.a]+". ":"")+result+".";
+    desc.push(status);
+    if(i<2) spoken.push(letter+" "+result+".");
+    rows+='<tr><th scope="row" style="color:'+color+'">'+letter+'</th><td>'+command(e.p)+(e.wall && !frozen?' <span title="Wall proposal">×</span>':"")
+      +'</td><td class="'+(e.changed && !frozen?"changed":"")+'">'+command(e.a)+'</td><td class="'+(frozen?"retired":e.style||"")+'">'+result+'</td></tr>';
+  });
+  svg.innerHTML=floor+marks+bots;
+  svg.setAttribute("aria-label",desc.join(" "));
+  get("tbody").innerHTML=rows;
+  return panel.title+". "+spoken.join(" ");
+}
+
+function seek(time){
+  clock.value=time;
+  el("tick").textContent="Tick "+time+" / "+clock.max;
+  el("prev").disabled=time===0;
+  el("next").disabled=time===+clock.max;
+  const details=panels.map(p=>draw(p,time));
+  if(time===+clock.max) pause();
+  el("announce").textContent=timer?"":"Tick "+time+". "+details.join(" ");
+}
+function pause(){
+  clearInterval(timer);
+  timer=null;
+  el("play").textContent="Play";
+}
+el("play").onclick=()=>{
+  if(timer) return pause();
+  if(clock.value===clock.max) seek(0);
+  el("play").textContent="Pause";
+  timer=setInterval(()=>seek(+clock.value+1),850);
+};
+el("prev").onclick=()=>{pause();seek(+clock.value-1)};
+el("next").onclick=()=>{pause();seek(+clock.value+1)};
+clock.oninput=()=>{pause();seek(+clock.value)};
+el("suite").onchange=suite;
+el("comparison").onchange=()=>{count();select(current,+clock.value)};
+el("metric").onchange=()=>{pause();count();showGroup()};
+el("nextCase").onclick=()=>select(current+1);
+el("previousCase").onclick=()=>select(current-1);
+el("disagree").onclick=()=>jump(item=>item.group<2);
+for(const key of ["seed","family","orientation"]) el(key).onchange=()=>{
+  select(cases.findIndex(item=>{
+    const m=data.maps[item.index];
+    return item.seed===el("seed").value && m.family===el("family").value && m.orientation===el("orientation").value;
+  }));
+};
+document.addEventListener("visibilitychange",()=>{if(document.hidden) pause()});
+suite();
+</script>
+</body>
+</html>

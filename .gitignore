@@ -1,0 +1,17 @@
+.venv/
+.env
+runs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.pt
+*.npy
+*.npz
+*.zip
+*.trace.json
+
+.venv-*/
+evidence/

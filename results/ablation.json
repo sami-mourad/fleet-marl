@@ -1,0 +1,3748 @@
+{
+  "fits_or_continuations": 102,
+  "paired": {
+    "1200": {
+      "actor_prefers_wait": 1180,
+      "bootstrap_gap": -0.6815090142656116,
+      "by_seed": [
+        {
+          "actor_prefers_wait": 254,
+          "bootstrap_gap": -0.6890416388679296,
+          "chose_goal": 0,
+          "gate": -0.4815735555673018,
+          "mixed_gap": -0.06838464364409447,
+          "n": 256,
+          "peers": 0.004186515295878053,
+          "reward_gap": 0.373750000144355,
+          "seed": 10,
+          "state": -0.21165459859650582,
+          "target_gap": -0.3152916387235746,
+          "target_prefers_wait": 256,
+          "utility_gap": -0.03170522511936724
+        },
+        {
+          "actor_prefers_wait": 73,
+          "bootstrap_gap": -0.6073726130090653,
+          "chose_goal": 10,
+          "gate": -0.36991291848476976,
+          "mixed_gap": 0.028335913084447384,
+          "n": 256,
+          "peers": 0.007049983288161457,
+          "reward_gap": 0.373750000144355,
+          "seed": 11,
+          "state": -0.24450967781245708,
+          "target_gap": -0.2336226128647104,
+          "target_prefers_wait": 254,
+          "utility_gap": 0.015250191383529454
+        },
+        {
+          "actor_prefers_wait": 229,
+          "bootstrap_gap": -0.6779091541562229,
+          "chose_goal": 0,
+          "gate": -0.4863430982502177,
+          "mixed_gap": -0.06889277417212725,
+          "n": 256,
+          "peers": 0.010407317597419023,
+          "reward_gap": 0.373750000144355,
+          "seed": 12,
+          "state": -0.20197337350342423,
+          "target_gap": -0.30415915401186794,
+          "target_prefers_wait": 256,
+          "utility_gap": -0.032326900225598365
+        },
+        {
+          "actor_prefers_wait": 247,
+          "bootstrap_gap": -0.7112898111250252,
+          "chose_goal": 6,
+          "gate": -0.4506677021551877,
+          "mixed_gap": -0.08919976837933064,
+          "n": 256,
+          "peers": 0.007373262201435864,
+          "reward_gap": 0.373750000144355,
+          "seed": 13,
+          "state": -0.2679953711712733,
+          "target_gap": -0.33753981098067015,
+          "target_prefers_wait": 256,
+          "utility_gap": -0.04605673480546102
+        },
+        {
+          "actor_prefers_wait": 163,
+          "bootstrap_gap": -0.6967010996863245,
+          "chose_goal": 1,
+          "gate": -0.4385938606504351,
+          "mixed_gap": -0.04413669649511576,
+          "n": 256,
+          "peers": 0.008155657667666674,
+          "reward_gap": 0.373750000144355,
+          "seed": 14,
+          "state": -0.2662628967035562,
+          "target_gap": -0.3229510995419696,
+          "target_prefers_wait": 256,
+          "utility_gap": -0.024990365520352498
+        },
+        {
+          "actor_prefers_wait": 214,
+          "bootstrap_gap": -0.706739768749103,
+          "chose_goal": 10,
+          "gate": -0.5084079032856971,
+          "mixed_gap": -0.0749486181885004,
+          "n": 256,
+          "peers": 0.011850611516274511,
+          "reward_gap": 0.373750000144355,
+          "seed": 15,
+          "state": -0.21018247697968037,
+          "target_gap": -0.33298976860474794,
+          "target_prefers_wait": 256,
+          "utility_gap": -0.034456197812687606
+        }
+      ],
+      "chose_goal": 27,
+      "gate": -0.4559165063989349,
+      "mixed_gap": -0.05287109796578685,
+      "n": 1536,
+      "peers": 0.008170557927805931,
+      "reward_gap": 0.373750000144355,
+      "state": -0.23376306579448283,
+      "target_gap": -0.3077590141212568,
+      "target_prefers_wait": 1534,
+      "utility_gap": -0.025714205349989545
+    },
+    "512": {
+      "actor_prefers_wait": 188,
+      "bootstrap_gap": -0.4521348277875223,
+      "by_seed": [
+        {
+          "actor_prefers_wait": 41,
+          "bootstrap_gap": -0.475979829034768,
+          "chose_goal": 137,
+          "gate": -0.344648322109133,
+          "mixed_gap": 0.05810124007984996,
+          "n": 256,
+          "peers": -0.0032232361938804386,
+          "reward_gap": 0.373750000144355,
+          "seed": 10,
+          "state": -0.1281082707317546,
+          "target_gap": -0.10222982889041304,
+          "target_prefers_wait": 254,
+          "utility_gap": 0.03665215679211542
+        },
+        {
+          "actor_prefers_wait": 0,
+          "bootstrap_gap": -0.3685165958711877,
+          "chose_goal": 161,
+          "gate": -0.22462567244656384,
+          "mixed_gap": 0.1629480584524572,
+          "n": 256,
+          "peers": -0.00011551985749974844,
+          "reward_gap": 0.373750000144355,
+          "seed": 11,
+          "state": -0.14377540356712415,
+          "target_gap": 0.005233404273167257,
+          "target_prefers_wait": 144,
+          "utility_gap": 0.1408955407969188
+        },
+        {
+          "actor_prefers_wait": 50,
+          "bootstrap_gap": -0.5126337261451408,
+          "chose_goal": 148,
+          "gate": -0.3854984833812341,
+          "mixed_gap": 0.04574025422334671,
+          "n": 256,
+          "peers": -0.0007141721528023483,
+          "reward_gap": 0.373750000144355,
+          "seed": 12,
+          "state": -0.12642107061110436,
+          "target_gap": -0.13888372600078583,
+          "target_prefers_wait": 256,
+          "utility_gap": 0.028470009157899767
+        },
+        {
+          "actor_prefers_wait": 49,
+          "bootstrap_gap": -0.49759020870085807,
+          "chose_goal": 148,
+          "gate": -0.329200898646377,
+          "mixed_gap": 0.10849303845316172,
+          "n": 256,
+          "peers": -0.0006388094136491417,
+          "reward_gap": 0.373750000144355,
+          "seed": 13,
+          "state": -0.16775050064083188,
+          "target_gap": -0.12384020855650306,
+          "target_prefers_wait": 251,
+          "utility_gap": 0.07875894173048437
+        },
+        {
+          "actor_prefers_wait": 48,
+          "bootstrap_gap": -0.45025660031475123,
+          "chose_goal": 98,
+          "gate": -0.2872073098621331,
+          "mixed_gap": 0.06257000146433711,
+          "n": 256,
+          "peers": -0.0007682566065341234,
+          "reward_gap": 0.373750000144355,
+          "seed": 14,
+          "state": -0.16228103384608403,
+          "target_gap": -0.07650660017039626,
+          "target_prefers_wait": 213,
+          "utility_gap": 0.05098665473633446
+        },
+        {
+          "actor_prefers_wait": 0,
+          "bootstrap_gap": -0.40783200665842745,
+          "chose_goal": 214,
+          "gate": -0.31056251769186927,
+          "mixed_gap": 0.09422318730503321,
+          "n": 256,
+          "peers": 0.0007246727636083961,
+          "reward_gap": 0.373750000144355,
+          "seed": 15,
+          "state": -0.09799416173016652,
+          "target_gap": -0.034082006514072415,
+          "target_prefers_wait": 192,
+          "utility_gap": 0.06630290372413583
+        }
+      ],
+      "chose_goal": 906,
+      "gate": -0.3136238673562184,
+      "mixed_gap": 0.08867929666303098,
+      "n": 1536,
+      "peers": -0.0007892202434595674,
+      "reward_gap": 0.373750000144355,
+      "state": -0.13772174018784425,
+      "target_gap": -0.07838482764316722,
+      "target_prefers_wait": 1310,
+      "utility_gap": 0.06701103448964811
+    }
+  },
+  "scores": {
+    "causes/behavior": {
+      "fresh-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 70,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 758,
+        "n": 300,
+        "teams": 59,
+        "teams_by_seed": [
+          10,
+          40,
+          9
+        ]
+      },
+      "val-600": {
+        "arrivals": 540,
+        "n": 300,
+        "teams": 30,
+        "teams_by_seed": [
+          0,
+          29,
+          1
+        ]
+      },
+      "val-644": {
+        "arrivals": 307,
+        "n": 300,
+        "teams": 7,
+        "teams_by_seed": [
+          0,
+          7,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 162,
+        "n": 300,
+        "teams": 2,
+        "teams_by_seed": [
+          0,
+          2,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 66,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 41,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/bound": {
+      "fresh-1200": {
+        "arrivals": 198,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 203,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 189,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 276,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-600": {
+        "arrivals": 220,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 146,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 160,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 184,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 202,
+        "n": 300,
+        "teams": 2,
+        "teams_by_seed": [
+          0,
+          1,
+          1
+        ]
+      },
+      "val-960": {
+        "arrivals": 195,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/control": {
+      "fresh-1200": {
+        "arrivals": 29,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 241,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          0,
+          2,
+          2
+        ]
+      },
+      "val-1200": {
+        "arrivals": 26,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 771,
+        "n": 300,
+        "teams": 66,
+        "teams_by_seed": [
+          9,
+          42,
+          15
+        ]
+      },
+      "val-600": {
+        "arrivals": 624,
+        "n": 300,
+        "teams": 41,
+        "teams_by_seed": [
+          2,
+          33,
+          6
+        ]
+      },
+      "val-644": {
+        "arrivals": 446,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          1,
+          2,
+          1
+        ]
+      },
+      "val-680": {
+        "arrivals": 313,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 230,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 207,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 70,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/fast": {
+      "fresh-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 8,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 635,
+        "n": 300,
+        "teams": 35,
+        "teams_by_seed": [
+          9,
+          23,
+          3
+        ]
+      },
+      "val-600": {
+        "arrivals": 280,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 151,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 75,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 16,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 3,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/fixed_both": {
+      "fresh-1200": {
+        "arrivals": 9,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 43,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 7,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 299,
+        "n": 300,
+        "teams": 5,
+        "teams_by_seed": [
+          1,
+          3,
+          1
+        ]
+      },
+      "val-600": {
+        "arrivals": 156,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 92,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 60,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 30,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 22,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 13,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/fixed_off": {
+      "fresh-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 24,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 290,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          1,
+          2,
+          1
+        ]
+      },
+      "val-600": {
+        "arrivals": 124,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 67,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 36,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 15,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 8,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 1,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/fixed_target": {
+      "fresh-1200": {
+        "arrivals": 403,
+        "n": 300,
+        "teams": 40,
+        "teams_by_seed": [
+          1,
+          39,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 533,
+        "n": 300,
+        "teams": 25,
+        "teams_by_seed": [
+          2,
+          23,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 358,
+        "n": 300,
+        "teams": 34,
+        "teams_by_seed": [
+          0,
+          34,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 762,
+        "n": 300,
+        "teams": 64,
+        "teams_by_seed": [
+          10,
+          42,
+          12
+        ]
+      },
+      "val-600": {
+        "arrivals": 673,
+        "n": 300,
+        "teams": 45,
+        "teams_by_seed": [
+          5,
+          31,
+          9
+        ]
+      },
+      "val-644": {
+        "arrivals": 616,
+        "n": 300,
+        "teams": 35,
+        "teams_by_seed": [
+          4,
+          22,
+          9
+        ]
+      },
+      "val-680": {
+        "arrivals": 590,
+        "n": 300,
+        "teams": 43,
+        "teams_by_seed": [
+          1,
+          35,
+          7
+        ]
+      },
+      "val-720": {
+        "arrivals": 506,
+        "n": 300,
+        "teams": 30,
+        "teams_by_seed": [
+          2,
+          26,
+          2
+        ]
+      },
+      "val-768": {
+        "arrivals": 569,
+        "n": 300,
+        "teams": 46,
+        "teams_by_seed": [
+          2,
+          40,
+          4
+        ]
+      },
+      "val-960": {
+        "arrivals": 439,
+        "n": 300,
+        "teams": 50,
+        "teams_by_seed": [
+          0,
+          50,
+          0
+        ]
+      }
+    },
+    "causes/half": {
+      "fresh-1200": {
+        "arrivals": 19,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 142,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 19,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 588,
+        "n": 300,
+        "teams": 21,
+        "teams_by_seed": [
+          4,
+          16,
+          1
+        ]
+      },
+      "val-600": {
+        "arrivals": 396,
+        "n": 300,
+        "teams": 14,
+        "teams_by_seed": [
+          0,
+          14,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 232,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 176,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 134,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 103,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 70,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/hold": {
+      "fresh-1200": {
+        "arrivals": 439,
+        "n": 300,
+        "teams": 34,
+        "teams_by_seed": [
+          0,
+          34,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 554,
+        "n": 300,
+        "teams": 27,
+        "teams_by_seed": [
+          3,
+          22,
+          2
+        ]
+      },
+      "val-1200": {
+        "arrivals": 440,
+        "n": 300,
+        "teams": 35,
+        "teams_by_seed": [
+          1,
+          34,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 762,
+        "n": 300,
+        "teams": 64,
+        "teams_by_seed": [
+          10,
+          42,
+          12
+        ]
+      },
+      "val-600": {
+        "arrivals": 689,
+        "n": 300,
+        "teams": 50,
+        "teams_by_seed": [
+          6,
+          36,
+          8
+        ]
+      },
+      "val-644": {
+        "arrivals": 603,
+        "n": 300,
+        "teams": 31,
+        "teams_by_seed": [
+          3,
+          20,
+          8
+        ]
+      },
+      "val-680": {
+        "arrivals": 555,
+        "n": 300,
+        "teams": 34,
+        "teams_by_seed": [
+          3,
+          30,
+          1
+        ]
+      },
+      "val-720": {
+        "arrivals": 536,
+        "n": 300,
+        "teams": 28,
+        "teams_by_seed": [
+          3,
+          24,
+          1
+        ]
+      },
+      "val-768": {
+        "arrivals": 558,
+        "n": 300,
+        "teams": 42,
+        "teams_by_seed": [
+          4,
+          36,
+          2
+        ]
+      },
+      "val-960": {
+        "arrivals": 422,
+        "n": 300,
+        "teams": 12,
+        "teams_by_seed": [
+          0,
+          12,
+          0
+        ]
+      }
+    },
+    "causes/off": {
+      "fresh-1200": {
+        "arrivals": 26,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 56,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 17,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 314,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          0,
+          3,
+          1
+        ]
+      },
+      "val-600": {
+        "arrivals": 173,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 89,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 71,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 44,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 43,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 24,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/retain": {
+      "fresh-1200": {
+        "arrivals": 1,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 248,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      },
+      "val-1200": {
+        "arrivals": 2,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 748,
+        "n": 300,
+        "teams": 51,
+        "teams_by_seed": [
+          11,
+          33,
+          7
+        ]
+      },
+      "val-600": {
+        "arrivals": 557,
+        "n": 300,
+        "teams": 22,
+        "teams_by_seed": [
+          2,
+          18,
+          2
+        ]
+      },
+      "val-644": {
+        "arrivals": 397,
+        "n": 300,
+        "teams": 7,
+        "teams_by_seed": [
+          0,
+          7,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 298,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 255,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 118,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 25,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/slow": {
+      "fresh-1200": {
+        "arrivals": 260,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 391,
+        "n": 300,
+        "teams": 6,
+        "teams_by_seed": [
+          0,
+          6,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 252,
+        "n": 300,
+        "teams": 3,
+        "teams_by_seed": [
+          0,
+          3,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 762,
+        "n": 300,
+        "teams": 64,
+        "teams_by_seed": [
+          10,
+          42,
+          12
+        ]
+      },
+      "val-600": {
+        "arrivals": 689,
+        "n": 300,
+        "teams": 50,
+        "teams_by_seed": [
+          6,
+          36,
+          8
+        ]
+      },
+      "val-644": {
+        "arrivals": 586,
+        "n": 300,
+        "teams": 22,
+        "teams_by_seed": [
+          2,
+          13,
+          7
+        ]
+      },
+      "val-680": {
+        "arrivals": 481,
+        "n": 300,
+        "teams": 11,
+        "teams_by_seed": [
+          2,
+          8,
+          1
+        ]
+      },
+      "val-720": {
+        "arrivals": 432,
+        "n": 300,
+        "teams": 5,
+        "teams_by_seed": [
+          0,
+          5,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 412,
+        "n": 300,
+        "teams": 8,
+        "teams_by_seed": [
+          0,
+          8,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 312,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          0,
+          1,
+          3
+        ]
+      }
+    },
+    "causes/smooth": {
+      "fresh-1200": {
+        "arrivals": 1,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 71,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 1,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 715,
+        "n": 300,
+        "teams": 57,
+        "teams_by_seed": [
+          10,
+          38,
+          9
+        ]
+      },
+      "val-600": {
+        "arrivals": 486,
+        "n": 300,
+        "teams": 22,
+        "teams_by_seed": [
+          0,
+          21,
+          1
+        ]
+      },
+      "val-644": {
+        "arrivals": 233,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 108,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 59,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 42,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 6,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/static": {
+      "fresh-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 58,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 734,
+        "n": 300,
+        "teams": 58,
+        "teams_by_seed": [
+          11,
+          38,
+          9
+        ]
+      },
+      "val-600": {
+        "arrivals": 491,
+        "n": 300,
+        "teams": 31,
+        "teams_by_seed": [
+          0,
+          30,
+          1
+        ]
+      },
+      "val-644": {
+        "arrivals": 258,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          0,
+          4,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 97,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 62,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 18,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/static_both": {
+      "fresh-1200": {
+        "arrivals": 4,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 62,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 280,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          0,
+          3,
+          1
+        ]
+      },
+      "val-600": {
+        "arrivals": 155,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 84,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 66,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 47,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 31,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 11,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/static_off": {
+      "fresh-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 46,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 294,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          0,
+          3,
+          1
+        ]
+      },
+      "val-600": {
+        "arrivals": 130,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 71,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 51,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 31,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 18,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 0,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "causes/static_target": {
+      "fresh-1200": {
+        "arrivals": 249,
+        "n": 300,
+        "teams": 3,
+        "teams_by_seed": [
+          0,
+          3,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 348,
+        "n": 300,
+        "teams": 13,
+        "teams_by_seed": [
+          0,
+          13,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 209,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 664,
+        "n": 300,
+        "teams": 43,
+        "teams_by_seed": [
+          5,
+          30,
+          8
+        ]
+      },
+      "val-600": {
+        "arrivals": 577,
+        "n": 300,
+        "teams": 35,
+        "teams_by_seed": [
+          1,
+          34,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 481,
+        "n": 300,
+        "teams": 19,
+        "teams_by_seed": [
+          0,
+          19,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 381,
+        "n": 300,
+        "teams": 11,
+        "teams_by_seed": [
+          0,
+          11,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 316,
+        "n": 300,
+        "teams": 6,
+        "teams_by_seed": [
+          0,
+          6,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 278,
+        "n": 300,
+        "teams": 6,
+        "teams_by_seed": [
+          0,
+          6,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 203,
+        "n": 300,
+        "teams": 3,
+        "teams_by_seed": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    "centering/center": {
+      "fresh-1200": {
+        "arrivals": 424,
+        "n": 600,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 1807,
+        "n": 600,
+        "teams": 271,
+        "teams_by_seed": [
+          59,
+          44,
+          59,
+          15,
+          39,
+          55
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 957,
+        "n": 600,
+        "teams": 28,
+        "teams_by_seed": [
+          4,
+          14,
+          0,
+          3,
+          0,
+          7
+        ]
+      },
+      "val-1200": {
+        "arrivals": 365,
+        "n": 600,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "val-240": {
+        "arrivals": 1006,
+        "n": 600,
+        "teams": 43,
+        "teams_by_seed": [
+          10,
+          0,
+          9,
+          18,
+          4,
+          2
+        ]
+      },
+      "val-360": {
+        "arrivals": 1431,
+        "n": 600,
+        "teams": 127,
+        "teams_by_seed": [
+          27,
+          0,
+          34,
+          35,
+          10,
+          21
+        ]
+      },
+      "val-480": {
+        "arrivals": 1864,
+        "n": 600,
+        "teams": 305,
+        "teams_by_seed": [
+          43,
+          27,
+          56,
+          65,
+          55,
+          59
+        ]
+      },
+      "val-512": {
+        "arrivals": 1819,
+        "n": 600,
+        "teams": 268,
+        "teams_by_seed": [
+          63,
+          43,
+          50,
+          18,
+          45,
+          49
+        ]
+      },
+      "val-600": {
+        "arrivals": 1633,
+        "n": 600,
+        "teams": 187,
+        "teams_by_seed": [
+          43,
+          44,
+          21,
+          4,
+          39,
+          36
+        ]
+      },
+      "val-720": {
+        "arrivals": 909,
+        "n": 600,
+        "teams": 18,
+        "teams_by_seed": [
+          0,
+          12,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      "val-960": {
+        "arrivals": 580,
+        "n": 600,
+        "teams": 3,
+        "teams_by_seed": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "discount/half": {
+      "fresh-1200": {
+        "arrivals": 228,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 169,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      },
+      "val-1200": {
+        "arrivals": 218,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 347,
+        "n": 300,
+        "teams": 2,
+        "teams_by_seed": [
+          1,
+          1,
+          0
+        ]
+      },
+      "val-600": {
+        "arrivals": 159,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 127,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 106,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 150,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 151,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 192,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "discount/zero": {
+      "fresh-1200": {
+        "arrivals": 223,
+        "n": 300,
+        "teams": 3,
+        "teams_by_seed": [
+          3,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 117,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 201,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 179,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-600": {
+        "arrivals": 79,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 76,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-680": {
+        "arrivals": 72,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 93,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-768": {
+        "arrivals": 98,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 143,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "multistep/multi": {
+      "fresh-1200": {
+        "arrivals": 77,
+        "n": 600,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 1806,
+        "n": 600,
+        "teams": 244,
+        "teams_by_seed": [
+          40,
+          34,
+          45,
+          41,
+          42,
+          42
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 350,
+        "n": 600,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 64,
+        "n": 600,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 1710,
+        "n": 600,
+        "teams": 184,
+        "teams_by_seed": [
+          27,
+          22,
+          40,
+          35,
+          38,
+          22
+        ]
+      },
+      "val-720": {
+        "arrivals": 300,
+        "n": 600,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "stability/continue": {
+      "fresh-1200": {
+        "arrivals": 5,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 909,
+        "n": 300,
+        "teams": 125,
+        "teams_by_seed": [
+          41,
+          42,
+          42
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 210,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      },
+      "val-1200": {
+        "arrivals": 13,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 878,
+        "n": 300,
+        "teams": 95,
+        "teams_by_seed": [
+          35,
+          38,
+          22
+        ]
+      },
+      "val-600": {
+        "arrivals": 620,
+        "n": 300,
+        "teams": 42,
+        "teams_by_seed": [
+          0,
+          6,
+          36
+        ]
+      },
+      "val-720": {
+        "arrivals": 263,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      },
+      "val-960": {
+        "arrivals": 64,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "stability/immediate": {
+      "fresh-1200": {
+        "arrivals": 2274,
+        "n": 600,
+        "teams": 524,
+        "teams_by_seed": [
+          81,
+          84,
+          90,
+          91,
+          97,
+          81
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 1806,
+        "n": 600,
+        "teams": 244,
+        "teams_by_seed": [
+          40,
+          34,
+          45,
+          41,
+          42,
+          42
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 1875,
+        "n": 600,
+        "teams": 303,
+        "teams_by_seed": [
+          68,
+          55,
+          71,
+          73,
+          25,
+          11
+        ]
+      },
+      "val-1200": {
+        "arrivals": 2196,
+        "n": 600,
+        "teams": 455,
+        "teams_by_seed": [
+          73,
+          77,
+          72,
+          69,
+          85,
+          79
+        ]
+      },
+      "val-512": {
+        "arrivals": 1710,
+        "n": 600,
+        "teams": 184,
+        "teams_by_seed": [
+          27,
+          22,
+          40,
+          35,
+          38,
+          22
+        ]
+      },
+      "val-600": {
+        "arrivals": 1462,
+        "n": 600,
+        "teams": 131,
+        "teams_by_seed": [
+          2,
+          7,
+          50,
+          45,
+          17,
+          10
+        ]
+      },
+      "val-720": {
+        "arrivals": 1774,
+        "n": 600,
+        "teams": 270,
+        "teams_by_seed": [
+          57,
+          60,
+          56,
+          63,
+          27,
+          7
+        ]
+      },
+      "val-960": {
+        "arrivals": 2096,
+        "n": 600,
+        "teams": 403,
+        "teams_by_seed": [
+          66,
+          59,
+          83,
+          67,
+          62,
+          66
+        ]
+      }
+    },
+    "stability/original": {
+      "fresh-1200": {
+        "arrivals": 29,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 241,
+        "n": 300,
+        "teams": 4,
+        "teams_by_seed": [
+          0,
+          2,
+          2
+        ]
+      },
+      "val-1200": {
+        "arrivals": 26,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-240": {
+        "arrivals": 318,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-360": {
+        "arrivals": 628,
+        "n": 300,
+        "teams": 30,
+        "teams_by_seed": [
+          7,
+          9,
+          14
+        ]
+      },
+      "val-480": {
+        "arrivals": 853,
+        "n": 300,
+        "teams": 107,
+        "teams_by_seed": [
+          32,
+          34,
+          41
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-600": {
+        "arrivals": 624,
+        "n": 300,
+        "teams": 41,
+        "teams_by_seed": [
+          2,
+          33,
+          6
+        ]
+      },
+      "val-720": {
+        "arrivals": 230,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 70,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "stability/plain": {
+      "fresh-1200": {
+        "arrivals": 393,
+        "n": 300,
+        "teams": 6,
+        "teams_by_seed": [
+          2,
+          0,
+          4
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 188,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 234,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      },
+      "val-1200": {
+        "arrivals": 349,
+        "n": 300,
+        "teams": 2,
+        "teams_by_seed": [
+          1,
+          0,
+          1
+        ]
+      },
+      "val-240": {
+        "arrivals": 77,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-360": {
+        "arrivals": 116,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-480": {
+        "arrivals": 136,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-512": {
+        "arrivals": 150,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-600": {
+        "arrivals": 164,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 203,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 273,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "stability/stronger": {
+      "fresh-1200": {
+        "arrivals": 1,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 608,
+        "n": 300,
+        "teams": 32,
+        "teams_by_seed": [
+          7,
+          23,
+          2
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 67,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-1200": {
+        "arrivals": 7,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-240": {
+        "arrivals": 477,
+        "n": 300,
+        "teams": 12,
+        "teams_by_seed": [
+          6,
+          3,
+          3
+        ]
+      },
+      "val-360": {
+        "arrivals": 796,
+        "n": 300,
+        "teams": 78,
+        "teams_by_seed": [
+          23,
+          25,
+          30
+        ]
+      },
+      "val-480": {
+        "arrivals": 644,
+        "n": 300,
+        "teams": 40,
+        "teams_by_seed": [
+          3,
+          34,
+          3
+        ]
+      },
+      "val-512": {
+        "arrivals": 525,
+        "n": 300,
+        "teams": 17,
+        "teams_by_seed": [
+          3,
+          14,
+          0
+        ]
+      },
+      "val-600": {
+        "arrivals": 169,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-720": {
+        "arrivals": 63,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-960": {
+        "arrivals": 11,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "stability/tenth_lr": {
+      "fresh-1200": {
+        "arrivals": 1071,
+        "n": 600,
+        "teams": 42,
+        "teams_by_seed": [
+          5,
+          14,
+          7,
+          1,
+          1,
+          14
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 1806,
+        "n": 600,
+        "teams": 244,
+        "teams_by_seed": [
+          40,
+          34,
+          45,
+          41,
+          42,
+          42
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 1743,
+        "n": 600,
+        "teams": 232,
+        "teams_by_seed": [
+          31,
+          41,
+          32,
+          27,
+          35,
+          66
+        ]
+      },
+      "val-1200": {
+        "arrivals": 1071,
+        "n": 600,
+        "teams": 41,
+        "teams_by_seed": [
+          4,
+          9,
+          0,
+          0,
+          2,
+          26
+        ]
+      },
+      "val-512": {
+        "arrivals": 1710,
+        "n": 600,
+        "teams": 184,
+        "teams_by_seed": [
+          27,
+          22,
+          40,
+          35,
+          38,
+          22
+        ]
+      },
+      "val-600": {
+        "arrivals": 1804,
+        "n": 600,
+        "teams": 246,
+        "teams_by_seed": [
+          37,
+          35,
+          44,
+          41,
+          49,
+          40
+        ]
+      },
+      "val-720": {
+        "arrivals": 1665,
+        "n": 600,
+        "teams": 205,
+        "teams_by_seed": [
+          21,
+          34,
+          28,
+          26,
+          41,
+          55
+        ]
+      },
+      "val-960": {
+        "arrivals": 1346,
+        "n": 600,
+        "teams": 101,
+        "teams_by_seed": [
+          4,
+          34,
+          9,
+          3,
+          11,
+          40
+        ]
+      }
+    },
+    "stability/weaker": {
+      "fresh-1200": {
+        "arrivals": 110,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 761,
+        "n": 300,
+        "teams": 71,
+        "teams_by_seed": [
+          21,
+          18,
+          32
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 838,
+        "n": 300,
+        "teams": 90,
+        "teams_by_seed": [
+          23,
+          35,
+          32
+        ]
+      },
+      "val-1200": {
+        "arrivals": 102,
+        "n": 300,
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "val-240": {
+        "arrivals": 232,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      },
+      "val-360": {
+        "arrivals": 459,
+        "n": 300,
+        "teams": 12,
+        "teams_by_seed": [
+          3,
+          2,
+          7
+        ]
+      },
+      "val-480": {
+        "arrivals": 664,
+        "n": 300,
+        "teams": 36,
+        "teams_by_seed": [
+          10,
+          8,
+          18
+        ]
+      },
+      "val-512": {
+        "arrivals": 690,
+        "n": 300,
+        "teams": 51,
+        "teams_by_seed": [
+          12,
+          7,
+          32
+        ]
+      },
+      "val-600": {
+        "arrivals": 828,
+        "n": 300,
+        "teams": 94,
+        "teams_by_seed": [
+          22,
+          25,
+          47
+        ]
+      },
+      "val-720": {
+        "arrivals": 785,
+        "n": 300,
+        "teams": 73,
+        "teams_by_seed": [
+          17,
+          33,
+          23
+        ]
+      },
+      "val-960": {
+        "arrivals": 307,
+        "n": 300,
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "tape/half": {
+      "fresh-1200": {
+        "arrivals": 932,
+        "n": 300,
+        "teams": 129,
+        "teams_by_seed": [
+          31,
+          46,
+          52
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 1063,
+        "n": 300,
+        "teams": 211,
+        "teams_by_seed": [
+          63,
+          69,
+          79
+        ]
+      },
+      "val-1200": {
+        "arrivals": 886,
+        "n": 300,
+        "teams": 126,
+        "teams_by_seed": [
+          37,
+          41,
+          48
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 914,
+        "n": 300,
+        "teams": 130,
+        "teams_by_seed": [
+          46,
+          41,
+          43
+        ]
+      },
+      "val-600": {
+        "arrivals": 978,
+        "n": 300,
+        "teams": 176,
+        "teams_by_seed": [
+          56,
+          58,
+          62
+        ]
+      },
+      "val-644": {
+        "arrivals": 942,
+        "n": 300,
+        "teams": 142,
+        "teams_by_seed": [
+          39,
+          48,
+          55
+        ]
+      },
+      "val-680": {
+        "arrivals": 976,
+        "n": 300,
+        "teams": 170,
+        "teams_by_seed": [
+          45,
+          60,
+          65
+        ]
+      },
+      "val-720": {
+        "arrivals": 1008,
+        "n": 300,
+        "teams": 178,
+        "teams_by_seed": [
+          47,
+          67,
+          64
+        ]
+      },
+      "val-768": {
+        "arrivals": 1023,
+        "n": 300,
+        "teams": 188,
+        "teams_by_seed": [
+          58,
+          71,
+          59
+        ]
+      },
+      "val-960": {
+        "arrivals": 970,
+        "n": 300,
+        "teams": 157,
+        "teams_by_seed": [
+          54,
+          46,
+          57
+        ]
+      }
+    },
+    "tape/zero": {
+      "fresh-1200": {
+        "arrivals": 929,
+        "n": 300,
+        "teams": 129,
+        "teams_by_seed": [
+          33,
+          43,
+          53
+        ]
+      },
+      "fresh-512": {
+        "arrivals": 897,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          40,
+          34,
+          45
+        ]
+      },
+      "fresh-720": {
+        "arrivals": 699,
+        "n": 300,
+        "teams": 37,
+        "teams_by_seed": [
+          6,
+          17,
+          14
+        ]
+      },
+      "val-1200": {
+        "arrivals": 876,
+        "n": 300,
+        "teams": 119,
+        "teams_by_seed": [
+          38,
+          39,
+          42
+        ]
+      },
+      "val-512": {
+        "arrivals": 832,
+        "n": 300,
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "val-552": {
+        "arrivals": 327,
+        "n": 300,
+        "teams": 2,
+        "teams_by_seed": [
+          0,
+          2,
+          0
+        ]
+      },
+      "val-600": {
+        "arrivals": 561,
+        "n": 300,
+        "teams": 28,
+        "teams_by_seed": [
+          15,
+          13,
+          0
+        ]
+      },
+      "val-644": {
+        "arrivals": 548,
+        "n": 300,
+        "teams": 15,
+        "teams_by_seed": [
+          10,
+          4,
+          1
+        ]
+      },
+      "val-680": {
+        "arrivals": 636,
+        "n": 300,
+        "teams": 27,
+        "teams_by_seed": [
+          5,
+          18,
+          4
+        ]
+      },
+      "val-720": {
+        "arrivals": 714,
+        "n": 300,
+        "teams": 44,
+        "teams_by_seed": [
+          6,
+          18,
+          20
+        ]
+      },
+      "val-768": {
+        "arrivals": 824,
+        "n": 300,
+        "teams": 78,
+        "teams_by_seed": [
+          23,
+          28,
+          27
+        ]
+      },
+      "val-960": {
+        "arrivals": 938,
+        "n": 300,
+        "teams": 137,
+        "teams_by_seed": [
+          42,
+          36,
+          59
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="title desc">
+<title id="title">Holding longer changed commands more than paths</title><desc id="desc">Both voting controllers finished 360 trials. The longer hold changed clean finishes from 120 to 149. A scripted memory rule scored 218.</desc>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100.00" height="480" rx="20" fill="#f4f8f8"/>
+<rect x="36" y="31" width="22.00" height="5" rx="2" fill="#167868"/>
+<text x="70" y="39" font-size="16" font-weight="700" fill="#08695f" text-anchor="start">M4    /    POGEMA</text>
+<text x="36" y="84" font-size="30" font-weight="700" fill="#142f39" text-anchor="start">Holding longer changed commands more than paths</text>
+<text x="36" y="120" font-size="18" font-weight="400" fill="#47636b" text-anchor="start">1,152 trials per controller   /   six frozen policies   /   one pause on encountering a peer</text>
+<text x="36" y="165" font-size="16" font-weight="700" fill="#47636b" text-anchor="start">CONTROLLER</text>
+<text x="358" y="165" font-size="16" font-weight="700" fill="#47636b" text-anchor="start">FINISHED TRIALS</text>
+<text x="880" y="165" font-size="16" font-weight="700" fill="#47636b" text-anchor="end">CLEAN</text>
+<text x="1064" y="165" font-size="16" font-weight="700" fill="#47636b" text-anchor="end">ALL FINISHES</text>
+<line x1="36" x2="1064" y1="180" y2="180" stroke="#c8d8dc" stroke-width="1.5" />
+<text x="36" y="218" font-size="19" font-weight="400" fill="#142f39" text-anchor="start">Original GRU</text>
+<rect x="358" y="199" width="395.58" height="22" rx="3" fill="#bccfd7"/>
+<rect x="358" y="199" width="26.22" height="22" rx="3" fill="#167868"/>
+<text x="880" y="218" font-size="21" font-weight="700" fill="#08695f" text-anchor="end">23</text>
+<text x="1064" y="218" font-size="21" font-weight="700" fill="#142f39" text-anchor="end">347</text>
+<text x="36" y="274" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">Reconsider every tick</text>
+<rect x="358" y="255" width="410.40" height="22" rx="3" fill="#bccfd7"/>
+<rect x="358" y="255" width="136.80" height="22" rx="3" fill="#167868"/>
+<text x="880" y="274" font-size="21" font-weight="700" fill="#08695f" text-anchor="end">120</text>
+<text x="1064" y="274" font-size="21" font-weight="700" fill="#142f39" text-anchor="end">360</text>
+<text x="36" y="330" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">Commit up to eight ticks</text>
+<rect x="358" y="311" width="410.40" height="22" rx="3" fill="#bccfd7"/>
+<rect x="358" y="311" width="169.86" height="22" rx="3" fill="#167868"/>
+<text x="880" y="330" font-size="21" font-weight="700" fill="#08695f" text-anchor="end">149</text>
+<text x="1064" y="330" font-size="21" font-weight="700" fill="#142f39" text-anchor="end">360</text>
+<text x="36" y="386" font-size="19" font-weight="400" fill="#142f39" text-anchor="start">Scripted exit memory</text>
+<rect x="358" y="367" width="412.68" height="22" rx="3" fill="#bccfd7"/>
+<rect x="358" y="367" width="248.52" height="22" rx="3" fill="#167868"/>
+<text x="880" y="386" font-size="21" font-weight="700" fill="#08695f" text-anchor="end">218</text>
+<text x="1064" y="386" font-size="21" font-weight="700" fill="#142f39" text-anchor="end">362</text>
+<line x1="36" x2="1064" y1="416" y2="416" stroke="#c8d8dc" stroke-width="1.5" />
+<rect x="36" y="439" width="17.00" height="17" rx="3" fill="#167868"/>
+<text x="64" y="454" font-size="18" font-weight="700" fill="#08695f" text-anchor="start">Clean finish</text>
+<rect x="255" y="439" width="17.00" height="17" rx="3" fill="#bccfd7"/>
+<text x="283" y="454" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Other team finish</text>
+<text x="1064" y="454" font-size="18" font-weight="700" fill="#47636b" text-anchor="end">26 of 29 gains had identical paths and rewards</text>
+</g></svg>

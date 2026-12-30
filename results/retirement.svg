@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="580" viewBox="0 0 1060 580" role="img" aria-labelledby="title desc">
+<title id="title">Four-agent team success under the same return objective</title>
+<desc id="desc">Six new training seeds. Success recovers on validation and is weakest in a one-cell passing bay.</desc>
+<rect width="1060" height="580" rx="14" fill="#f2f6f2"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="36" font-size="14" fill="#006954" font-weight="bold" text-anchor="start">FLEET MARL     /     LOCAL QMIX     /     NEW SEEDS 16–21</text>
+<text x="32" y="80" font-size="29" fill="#173539" font-weight="bold" text-anchor="start">Team completion recovers. Narrow corridors remain hard.</text>
+<text x="32" y="112" font-size="17" fill="#476466" font-weight="normal" text-anchor="start">Both policies train from scratch with the same reward, discount and one-step Double-Q update.</text>
+<rect x="22" y="135" width="1016" height="350" rx="12" fill="white"/>
+<text x="44" y="170" font-size="20" fill="#173539" font-weight="bold" text-anchor="start">Validation team success</text>
+<text x="44" y="196" font-size="14" fill="#476466" font-weight="normal" text-anchor="start">Same 100 starts per policy  ·  all four agents must arrive</text>
+<path d="M565 158 L565 465" fill="none" stroke="#dce8e5" stroke-width="1"/>
+<path d="M99.0 399.0 L509.0 399.0" fill="none" stroke="#dce8e5" stroke-width="1"/>
+<text x="87" y="403.0" font-size="13" fill="#476466" font-weight="normal" text-anchor="end">0%</text>
+<path d="M99.0 356.0 L509.0 356.0" fill="none" stroke="#dce8e5" stroke-width="1"/>
+<text x="87" y="360.0" font-size="13" fill="#476466" font-weight="normal" text-anchor="end">25%</text>
+<path d="M99.0 313.0 L509.0 313.0" fill="none" stroke="#dce8e5" stroke-width="1"/>
+<text x="87" y="317.0" font-size="13" fill="#476466" font-weight="normal" text-anchor="end">50%</text>
+<path d="M99.0 270.0 L509.0 270.0" fill="none" stroke="#dce8e5" stroke-width="1"/>
+<text x="87" y="274.0" font-size="13" fill="#476466" font-weight="normal" text-anchor="end">75%</text>
+<path d="M99.0 227.0 L509.0 227.0" fill="none" stroke="#dce8e5" stroke-width="1"/>
+<text x="87" y="231.0" font-size="13" fill="#476466" font-weight="normal" text-anchor="end">100%</text>
+<text x="99.0" y="422" font-size="12" fill="#476466" font-weight="normal" text-anchor="middle">512</text>
+<text x="144.16949152542372" y="422" font-size="12" fill="#476466" font-weight="normal" text-anchor="middle">720</text>
+<text x="196.28813559322032" y="422" font-size="12" fill="#476466" font-weight="normal" text-anchor="middle">960</text>
+<text x="248.40677966101694" y="422" font-size="12" fill="#476466" font-weight="normal" text-anchor="middle">1,200</text>
+<text x="335.271186440678" y="422" font-size="12" fill="#476466" font-weight="normal" text-anchor="middle">1,600</text>
+<text x="422.135593220339" y="422" font-size="12" fill="#476466" font-weight="normal" text-anchor="middle">2,000</text>
+<text x="509.0" y="422" font-size="12" fill="#476466" font-weight="normal" text-anchor="middle">2,400</text>
+<text x="296" y="461" font-size="14" fill="#476466" font-weight="normal" text-anchor="middle">Optimizer updates</text>
+<path d="M99.0 337.08 L99.0 276.88" fill="none" stroke="#006954" stroke-width="1.4"/>
+<path d="M144.16949152542372 352.56 L144.16949152542372 288.92" fill="none" stroke="#006954" stroke-width="1.4"/>
+<path d="M196.28813559322032 282.04 L196.28813559322032 256.24" fill="none" stroke="#006954" stroke-width="1.4"/>
+<path d="M248.40677966101694 280.32 L248.40677966101694 254.52" fill="none" stroke="#006954" stroke-width="1.4"/>
+<path d="M335.271186440678 259.68 L335.271186440678 244.2" fill="none" stroke="#006954" stroke-width="1.4"/>
+<path d="M422.135593220339 254.52 L422.135593220339 240.76" fill="none" stroke="#006954" stroke-width="1.4"/>
+<path d="M509.0 251.08 L509.0 244.2" fill="none" stroke="#006954" stroke-width="1.4"/>
+<path d="M99.0 308.7 L144.16949152542372 312.14" fill="none" stroke="#006954" stroke-width="3"/>
+<path d="M144.16949152542372 312.14 L196.28813559322032 269.71333333333337" fill="none" stroke="#006954" stroke-width="3"/>
+<path d="M196.28813559322032 269.71333333333337 L248.40677966101694 260.25333333333333" fill="none" stroke="#006954" stroke-width="3"/>
+<path d="M248.40677966101694 260.25333333333333 L335.271186440678 252.51333333333332" fill="none" stroke="#006954" stroke-width="3"/>
+<path d="M335.271186440678 252.51333333333332 L422.135593220339 245.63333333333333" fill="none" stroke="#006954" stroke-width="3"/>
+<path d="M422.135593220339 245.63333333333333 L509.0 247.35333333333332" fill="none" stroke="#006954" stroke-width="3"/>
+<circle cx="99.0" cy="308.7" r="4" fill="#006954"/>
+<circle cx="144.16949152542372" cy="312.14" r="4" fill="#006954"/>
+<circle cx="196.28813559322032" cy="269.71333333333337" r="4" fill="#006954"/>
+<circle cx="248.40677966101694" cy="260.25333333333333" r="4" fill="#006954"/>
+<circle cx="335.271186440678" cy="252.51333333333332" r="4" fill="#006954"/>
+<circle cx="422.135593220339" cy="245.63333333333333" r="4" fill="#006954"/>
+<circle cx="509.0" cy="247.35333333333332" r="4" fill="#006954"/>
+<text x="537" y="221" font-size="14" fill="#006954" font-weight="bold" text-anchor="end">Retirement-aware   529/600</text>
+<path d="M99.0 380.08 L99.0 295.8" fill="none" stroke="#ad3b20" stroke-width="1.4"/>
+<path d="M144.16949152542372 399.0 L144.16949152542372 397.28" fill="none" stroke="#ad3b20" stroke-width="1.4"/>
+<path d="M196.28813559322032 399.0 L196.28813559322032 399.0" fill="none" stroke="#ad3b20" stroke-width="1.4"/>
+<path d="M248.40677966101694 399.0 L248.40677966101694 399.0" fill="none" stroke="#ad3b20" stroke-width="1.4"/>
+<path d="M335.271186440678 399.0 L335.271186440678 399.0" fill="none" stroke="#ad3b20" stroke-width="1.4"/>
+<path d="M422.135593220339 399.0 L422.135593220339 399.0" fill="none" stroke="#ad3b20" stroke-width="1.4"/>
+<path d="M509.0 399.0 L509.0 399.0" fill="none" stroke="#ad3b20" stroke-width="1.4"/>
+<path d="M99.0 345.3933333333333 L144.16949152542372 398.4266666666667" fill="none" stroke="#ad3b20" stroke-width="3"/>
+<path d="M144.16949152542372 398.4266666666667 L196.28813559322032 399.0" fill="none" stroke="#ad3b20" stroke-width="3"/>
+<path d="M196.28813559322032 399.0 L248.40677966101694 399.0" fill="none" stroke="#ad3b20" stroke-width="3"/>
+<path d="M248.40677966101694 399.0 L335.271186440678 399.0" fill="none" stroke="#ad3b20" stroke-width="3"/>
+<path d="M335.271186440678 399.0 L422.135593220339 399.0" fill="none" stroke="#ad3b20" stroke-width="3"/>
+<path d="M422.135593220339 399.0 L509.0 399.0" fill="none" stroke="#ad3b20" stroke-width="3"/>
+<circle cx="99.0" cy="345.3933333333333" r="4" fill="#ad3b20"/>
+<circle cx="144.16949152542372" cy="398.4266666666667" r="4" fill="#ad3b20"/>
+<circle cx="196.28813559322032" cy="399.0" r="4" fill="#ad3b20"/>
+<circle cx="248.40677966101694" cy="399.0" r="4" fill="#ad3b20"/>
+<circle cx="335.271186440678" cy="399.0" r="4" fill="#ad3b20"/>
+<circle cx="422.135593220339" cy="399.0" r="4" fill="#ad3b20"/>
+<circle cx="509.0" cy="399.0" r="4" fill="#ad3b20"/>
+<text x="537" y="387" font-size="14" fill="#ad3b20" font-weight="bold" text-anchor="end">Original   0/600</text>
+<text x="590" y="170" font-size="20" fill="#173539" font-weight="bold" text-anchor="start">Conflict cases at 2,400 updates</text>
+<text x="590" y="196" font-size="14" fill="#476466" font-weight="normal" text-anchor="start">Retirement-aware actor  ·  no scripted actions</text>
+<text x="590" y="231" font-size="14" fill="#173539" font-weight="bold" text-anchor="start">Shelves · delay necessary</text>
+<text x="1010" y="231" font-size="14" fill="#173539" font-weight="bold" text-anchor="end">167/192   87.0%</text>
+<path d="M590 248 L1010 248" fill="none" stroke="#dce8e5" stroke-width="12"/>
+<path d="M590 248 L955.3125 248" fill="none" stroke="#006954" stroke-width="12"/>
+<text x="590" y="292" font-size="14" fill="#173539" font-weight="bold" text-anchor="start">Shelves · detour necessary</text>
+<text x="1010" y="292" font-size="14" fill="#173539" font-weight="bold" text-anchor="end">145/192   75.5%</text>
+<path d="M590 309 L1010 309" fill="none" stroke="#dce8e5" stroke-width="12"/>
+<path d="M590 309 L907.1875 309" fill="none" stroke="#006954" stroke-width="12"/>
+<text x="590" y="353" font-size="14" fill="#173539" font-weight="bold" text-anchor="start">Crossing · shared junction</text>
+<text x="1010" y="353" font-size="14" fill="#173539" font-weight="bold" text-anchor="end">34/48   70.8%</text>
+<path d="M590 370 L1010 370" fill="none" stroke="#dce8e5" stroke-width="12"/>
+<path d="M590 370 L887.5 370" fill="none" stroke="#306695" stroke-width="12"/>
+<text x="590" y="414" font-size="14" fill="#173539" font-weight="bold" text-anchor="start">Corridor · passing bay</text>
+<text x="1010" y="414" font-size="14" fill="#173539" font-weight="bold" text-anchor="end">8/48   16.7%</text>
+<path d="M590 431 L1010 431" fill="none" stroke="#dce8e5" stroke-width="12"/>
+<path d="M590 431 L660.0 431" fill="none" stroke="#306695" stroke-width="12"/>
+<text x="590" y="465" font-size="13" fill="#476466" font-weight="normal" text-anchor="start">32 shelf starts per group  ·  8 rotations/reflections per fixture</text>
+<text x="34" y="521" font-size="15" fill="#173539" font-weight="bold" text-anchor="start">Lines show the six-seed mean. Vertical marks show the range across training seeds.</text>
+<text x="34" y="551" font-size="14" fill="#476466" font-weight="normal" text-anchor="start">Cases repeat across seeds. All successful custom crossings and corridor swaps included at least one blocked move.</text>
+</g></svg>

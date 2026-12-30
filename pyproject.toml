@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["linux: needs writable /dev/shm", "ray: starts a local Ray cluster"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["snapshot", "controls"]
+
+[tool.ruff.lint.per-file-ignores]
+"verify.py" = ["E402"]
+"diagnose_teacher.py" = ["E402"]

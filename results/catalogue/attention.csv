@@ -1,0 +1,6 @@
+actor,starts,team_complete,clean,timely
+gru,384,215,56,41
+pool,384,200,48,38
+attention,384,203,45,34
+pool_refuge,384,211,45,35
+attention_refuge,384,207,56,45

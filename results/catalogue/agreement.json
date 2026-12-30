@@ -1,0 +1,7 @@
+{
+  "episodes_per_host": 13824,
+  "same_command_and_position_digest": 13480,
+  "pairs_per_host": 6912,
+  "changed_pair_outcomes": 13,
+  "episodes_without_clock_events_on_either_host": 13280
+}

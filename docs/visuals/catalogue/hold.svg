@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="479" viewBox="0 0 1100 479" role="img" aria-labelledby="title desc">
+<title id="title">HFO clean pairs doubled, but the holder waited longer</title><desc id="desc">A four-slot timer and a clearance rule were compared on matched futures. HFO clean pairs doubled from 102 to 204 of 288. Average through delay rose from 2.87 to 4.41 scheduled slots.</desc>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100.00" height="479" rx="20" fill="#f4f8f8"/>
+<rect x="36" y="31" width="22.00" height="5" rx="2" fill="#167868"/>
+<text x="70" y="39" font-size="16" font-weight="700" fill="#08695f" text-anchor="start">HOLD    /    MATCHED PAIRS</text>
+<text x="36" y="84" font-size="30" font-weight="700" fill="#142f39" text-anchor="start">HFO clean pairs doubled, but the holder waited longer</text>
+<text x="36" y="120" font-size="19" font-weight="400" fill="#47636b" text-anchor="start">A clean pair must finish both futures. Wait is measured only when the peer continues.</text>
+<text x="36" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="start">RUN</text>
+<text x="260" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="start">RULE</text>
+<text x="363" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="start">CLEAN PAIRS</text>
+<text x="883" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="end">EARLY EXITS</text>
+<text x="1064" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="end">WAIT (slots)</text>
+<line x1="36" y1="177" x2="1064" y2="177" stroke="#c8d8dc" stroke-width="1" />
+<text x="36" y="229" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">POGEMA · local</text>
+<text x="260" y="209" font-size="19" font-weight="700" fill="#4362a7" text-anchor="start">Timer</text>
+<rect x="363" y="194" width="232.00" height="18" rx="3" fill="#deeaeb"/>
+<rect x="363" y="194" width="150.84" height="18" rx="3" fill="#4362a7"/>
+<text x="611" y="209" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">749 / 1,152</text>
+<text x="865" y="209" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">296</text>
+<text x="1048" y="209" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">4.05</text>
+<text x="260" y="250" font-size="19" font-weight="700" fill="#08695f" text-anchor="start">Clear</text>
+<rect x="363" y="235" width="232.00" height="18" rx="3" fill="#deeaeb"/>
+<rect x="363" y="235" width="160.10" height="18" rx="3" fill="#08695f"/>
+<text x="611" y="250" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">795 / 1,152</text>
+<text x="865" y="250" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">8</text>
+<text x="1048" y="250" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">3.33</text>
+<line x1="36" y1="274" x2="1064" y2="274" stroke="#c8d8dc" stroke-width="1" />
+<text x="36" y="326" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">POGEMA · Colab</text>
+<text x="260" y="306" font-size="19" font-weight="700" fill="#4362a7" text-anchor="start">Timer</text>
+<rect x="363" y="291" width="232.00" height="18" rx="3" fill="#deeaeb"/>
+<rect x="363" y="291" width="151.04" height="18" rx="3" fill="#4362a7"/>
+<text x="611" y="306" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">750 / 1,152</text>
+<text x="865" y="306" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">300</text>
+<text x="1048" y="306" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">4.04</text>
+<text x="260" y="347" font-size="19" font-weight="700" fill="#08695f" text-anchor="start">Clear</text>
+<rect x="363" y="332" width="232.00" height="18" rx="3" fill="#deeaeb"/>
+<rect x="363" y="332" width="159.30" height="18" rx="3" fill="#08695f"/>
+<text x="611" y="347" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">791 / 1,152</text>
+<text x="865" y="347" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">8</text>
+<text x="1048" y="347" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">3.30</text>
+<line x1="36" y1="371" x2="1064" y2="371" stroke="#c8d8dc" stroke-width="1" />
+<text x="36" y="423" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">HFO · local</text>
+<text x="260" y="403" font-size="19" font-weight="700" fill="#4362a7" text-anchor="start">Timer</text>
+<rect x="363" y="388" width="232.00" height="18" rx="3" fill="#deeaeb"/>
+<rect x="363" y="388" width="82.17" height="18" rx="3" fill="#4362a7"/>
+<text x="611" y="403" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">102 / 288</text>
+<text x="865" y="403" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">92</text>
+<text x="1048" y="403" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">2.87</text>
+<text x="260" y="444" font-size="19" font-weight="700" fill="#08695f" text-anchor="start">Clear</text>
+<rect x="363" y="429" width="232.00" height="18" rx="3" fill="#deeaeb"/>
+<rect x="363" y="429" width="164.33" height="18" rx="3" fill="#08695f"/>
+<text x="611" y="444" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">204 / 288</text>
+<text x="865" y="444" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">0</text>
+<text x="1048" y="444" font-size="20" font-weight="500" fill="#142f39" text-anchor="end">4.41</text>
+</g></svg>

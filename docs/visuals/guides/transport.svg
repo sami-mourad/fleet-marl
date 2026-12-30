@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="502" viewBox="0 0 1160 502" role="img" aria-labelledby="title description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="title">Five paths deliver the same ordered learner inputs</title><desc id="description">Local calls, Python processes, and Ray actors supply episode batches to a driver. Only PS and RS use shared memory slots. Their credits return after validation and copying.</desc>
+<rect x="1" y="1" width="1158" height="500" rx="18" fill="#0b1929" stroke="#0b1929" stroke-width="1.5"/>
+<text x="35" y="37" font-size="16" fill="#54e0bf" font-weight="700" text-anchor="start">FLEET MARL    /    TRANSPORT</text>
+<text x="34" y="82" font-size="32" fill="#f5faff" font-weight="700" text-anchor="start">Five paths deliver the same ordered learner inputs</text>
+<rect x="34" y="109" width="260" height="55" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="54" y="144" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="start">L</text>
+<text x="98" y="144" font-size="19" fill="#f5faff" font-weight="400" text-anchor="start">Local call</text>
+<polyline points="303,137 345,137" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337,131 345,137 337,143" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="355" y="109" width="260" height="55" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="485" y="144" font-size="19" fill="#f5faff" font-weight="400" text-anchor="middle">NumPy array</text>
+<polyline points="623,137 663,137" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="655,131 663,137 655,143" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="34" y="181" width="260" height="55" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="54" y="216" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="start">P</text>
+<text x="98" y="216" font-size="19" fill="#f5faff" font-weight="400" text-anchor="start">Python process</text>
+<polyline points="303,209 345,209" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337,203 345,209 337,215" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="355" y="181" width="260" height="55" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="485" y="216" font-size="19" fill="#f5faff" font-weight="400" text-anchor="middle">Pipe with array</text>
+<polyline points="623,209 663,209" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="655,203 663,209 655,215" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="34" y="253" width="260" height="55" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="54" y="288" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="start">R</text>
+<text x="98" y="288" font-size="19" fill="#f5faff" font-weight="400" text-anchor="start">Ray actor</text>
+<polyline points="303,281 345,281" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="337,275 345,281 337,287" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="355" y="253" width="260" height="55" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="485" y="288" font-size="19" fill="#f5faff" font-weight="400" text-anchor="middle">Native Ray return</text>
+<polyline points="623,281 663,281" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="655,275 663,281 655,287" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="674" y="109" width="207" height="199" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="777" y="158" font-size="24" fill="#87c5ff" font-weight="700" text-anchor="middle">Driver</text>
+<text x="777" y="203" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Validate rows</text>
+<text x="777" y="238" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Copy in plan</text>
+<text x="777" y="262" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">order</text>
+<polyline points="891,209 931,209" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="923,203 931,209 923,215" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="941" y="109" width="185" height="199" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="1033" y="158" font-size="24" fill="#54e0bf" font-weight="700" text-anchor="middle">Learner</text>
+<text x="1033" y="203" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Same batch</text>
+<text x="1033" y="238" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Compare loss</text>
+<text x="1033" y="262" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">and state</text>
+<rect x="34" y="333" width="1092" height="82" rx="14" fill="#113739" stroke="#235856" stroke-width="1.5"/>
+<text x="54" y="368" font-size="21" fill="#54e0bf" font-weight="700" text-anchor="start">PS / RS</text>
+<text x="177" y="368" font-size="20" fill="#f5faff" font-weight="700" text-anchor="start">Grant slot</text>
+<polyline points="321,360 363,360" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="355,354 363,360 355,366" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="384" y="368" font-size="20" fill="#f5faff" font-weight="700" text-anchor="start">Write rows</text>
+<polyline points="535,360 577,360" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="569,354 577,360 569,366" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="597" y="368" font-size="20" fill="#f5faff" font-weight="700" text-anchor="start">Send descriptor</text>
+<polyline points="818,360 860,360" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="852,354 860,360 852,366" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="882" y="368" font-size="20" fill="#f5faff" font-weight="700" text-anchor="start">Driver copies</text>
+<text x="178" y="397" font-size="18" fill="#b5c9df" font-weight="400" text-anchor="start">PS uses a process and RS uses Ray. Both pass rows through shared memory.</text>
+<polyline points="776,330 776,312" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770,320 776,312 782,320" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="35,438 1125,438" stroke="#334c65" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="44" cy="469" r="6" fill="#54e0bf"/>
+<text x="64" y="476" font-size="19" fill="#f5faff" font-weight="400" text-anchor="start">A slot credit returns to its worker only after validation and copying. Each round ends at a barrier.</text>
+</svg>

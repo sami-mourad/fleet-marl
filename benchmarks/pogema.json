@@ -1,0 +1,33 @@
+{
+  "agents": 8,
+  "algorithm": "QMIX",
+  "approx_map": [
+    16,
+    16
+  ],
+  "batch": 32,
+  "environment_steps": 1000000,
+  "framework": "PyMARL2",
+  "generator": "Mazes",
+  "input": "Follower preprocessing, vectorized",
+  "learning_rate": 0.001,
+  "pages": [
+    27,
+    28,
+    29
+  ],
+  "pdf_sha256": "eb871bc2a41fce87594ff8027dadc26c1d4b4f8251a4bd9d027569a8551d56ce",
+  "reference": "https://arxiv.org/pdf/2407.14931v3#page=27",
+  "reported_mean_gpu_hours_per_algorithm": 5,
+  "rnn": 256,
+  "table": 9,
+  "unresolved": [
+    "exact code revision",
+    "replay settings",
+    "decay schedule",
+    "seed list",
+    "complete wrapper configuration",
+    "device occupancy",
+    "power trace"
+  ]
+}

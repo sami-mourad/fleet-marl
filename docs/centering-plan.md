@@ -1,0 +1,5 @@
+# Exploratory mixer intervention
+
+The paired finish probe found a negative continuation gap for arriving relative to waiting. After seeing that result, test whether a common offset shared by the five utilities is implicated. Subtract each agent's own across-action mean before mixing, on the online and delayed paths. Keep the original greedy actor outputs for rollouts. The transformation preserves action order for fixed weights and changes gradients during fitting. It also removes one possible baseline term from the critic. The state-dependent mixer can still change when an agent retires.
+
+Fit from initialization to avoid switching the critic's value convention in midrun. Use full shaping, unchanged gamma, replay, optimizer and hard synchronization, with the same seeds 10–15, 512, 720 and 1,200 checks and 100 validation starts. Compare every seed with the plain full-scale shaped controls. No other architecture search. This is a diagnostic variant of the mixer inputs. It cannot establish that the offset alone caused the failure. Keep the secondary split closed.

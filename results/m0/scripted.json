@@ -1,0 +1,418 @@
+{
+  "what": "development check only, no learning or runtime benchmark",
+  "platform": "Linux",
+  "python": "3.12.3",
+  "torch": "2.16.0+cpu",
+  "numpy": "2.5.5",
+  "pydantic": "2.14.4",
+  "gymnasium": "1.4.0",
+  "pogema": "2.0.0a",
+  "agents": 4,
+  "horizon": 24,
+  "split": "val",
+  "policy": "privileged single-agent BFS",
+  "cases": [
+    {
+      "stage": 0,
+      "episodes": 20,
+      "per_episode_bytes": 41184,
+      "digest": "acf4832255561d4b1d21e7d834545d04ded30cec71954990f0b24538e7b5916b",
+      "csr": 0.5,
+      "isr": 0.7125,
+      "mean_length": 16.35,
+      "capped_cost": 43.35,
+      "blocked_per_decision": 0.5859284890426759,
+      "bits_per_tick": 0.0,
+      "episode_log": [
+        {
+          "seed": 1000,
+          "ticks": 24,
+          "arrived": 1,
+          "blocked": 61
+        },
+        {
+          "seed": 1001,
+          "ticks": 9,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1002,
+          "ticks": 10,
+          "arrived": 4,
+          "blocked": 2
+        },
+        {
+          "seed": 1003,
+          "ticks": 8,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1004,
+          "ticks": 12,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1005,
+          "ticks": 24,
+          "arrived": 1,
+          "blocked": 63
+        },
+        {
+          "seed": 1006,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 46
+        },
+        {
+          "seed": 1007,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 42
+        },
+        {
+          "seed": 1008,
+          "ticks": 24,
+          "arrived": 1,
+          "blocked": 69
+        },
+        {
+          "seed": 1009,
+          "ticks": 7,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1010,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 42
+        },
+        {
+          "seed": 1011,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 40
+        },
+        {
+          "seed": 1012,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 46
+        },
+        {
+          "seed": 1013,
+          "ticks": 11,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1014,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 48
+        },
+        {
+          "seed": 1015,
+          "ticks": 5,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1016,
+          "ticks": 8,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1017,
+          "ticks": 5,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1018,
+          "ticks": 12,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1019,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 48
+        }
+      ]
+    },
+    {
+      "stage": 1,
+      "episodes": 20,
+      "per_episode_bytes": 41184,
+      "digest": "723c15b2d551ae747500636f9fa42e88bcc059dbd8bef92f08d04d2f7aeb7fc1",
+      "csr": 0.5,
+      "isr": 0.7375,
+      "mean_length": 17.05,
+      "capped_cost": 44.45,
+      "blocked_per_decision": 0.5253093363329584,
+      "bits_per_tick": 0.0,
+      "episode_log": [
+        {
+          "seed": 1000,
+          "ticks": 11,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1001,
+          "ticks": 10,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1002,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 48
+        },
+        {
+          "seed": 1003,
+          "ticks": 24,
+          "arrived": 1,
+          "blocked": 69
+        },
+        {
+          "seed": 1004,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 42
+        },
+        {
+          "seed": 1005,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 43
+        },
+        {
+          "seed": 1006,
+          "ticks": 5,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1007,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 40
+        },
+        {
+          "seed": 1008,
+          "ticks": 14,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1009,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 47
+        },
+        {
+          "seed": 1010,
+          "ticks": 12,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1011,
+          "ticks": 7,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1012,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 46
+        },
+        {
+          "seed": 1013,
+          "ticks": 9,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1014,
+          "ticks": 15,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1015,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 44
+        },
+        {
+          "seed": 1016,
+          "ticks": 11,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1017,
+          "ticks": 7,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1018,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 42
+        },
+        {
+          "seed": 1019,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 40
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "episodes": 20,
+      "per_episode_bytes": 41184,
+      "digest": "371b31444a83190714dc5b4f46b90f114ceb77da72506a898ba0208db3a25144",
+      "csr": 0.65,
+      "isr": 0.8125,
+      "mean_length": 15.1,
+      "capped_cost": 39.65,
+      "blocked_per_decision": 0.4073139974779319,
+      "bits_per_tick": 0.0,
+      "episode_log": [
+        {
+          "seed": 1000,
+          "ticks": 11,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1001,
+          "ticks": 16,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1002,
+          "ticks": 12,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1003,
+          "ticks": 8,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1004,
+          "ticks": 24,
+          "arrived": 1,
+          "blocked": 63
+        },
+        {
+          "seed": 1005,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 42
+        },
+        {
+          "seed": 1006,
+          "ticks": 5,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1007,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 38
+        },
+        {
+          "seed": 1008,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 44
+        },
+        {
+          "seed": 1009,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 46
+        },
+        {
+          "seed": 1010,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 37
+        },
+        {
+          "seed": 1011,
+          "ticks": 12,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1012,
+          "ticks": 24,
+          "arrived": 2,
+          "blocked": 46
+        },
+        {
+          "seed": 1013,
+          "ticks": 10,
+          "arrived": 4,
+          "blocked": 1
+        },
+        {
+          "seed": 1014,
+          "ticks": 14,
+          "arrived": 4,
+          "blocked": 2
+        },
+        {
+          "seed": 1015,
+          "ticks": 11,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1016,
+          "ticks": 6,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1017,
+          "ticks": 7,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1018,
+          "ticks": 10,
+          "arrived": 4,
+          "blocked": 0
+        },
+        {
+          "seed": 1019,
+          "ticks": 12,
+          "arrived": 4,
+          "blocked": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+suite,base,trial,n,wins,losses,team_gains,team_losses,same_path_wins,same_reward_wins,changed_actions,changed_paths,changed_rewards,changed_trigger,clean_delta,team_delta,clean_pp,signflip,loo_min,loo_max
+free,vote1,vote8,1152,29,0,0,0,26,26,129,28,28,0,29,0,2.5174,0.125,1.4583,3.0208

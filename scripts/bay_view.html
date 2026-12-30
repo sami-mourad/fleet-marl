@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Passing bays · Fleet MARL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#183438;background:#f1f5f1;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1060px;margin:auto;padding:18px 24px}
+header{background:#123237;color:#fff}
+header>div,.line,.transport,.summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header small,.eyebrow{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
+header small{color:#9be3ca}
+h1{font-size:clamp(25px,4vw,34px);letter-spacing:-.045em;line-height:1.15;margin:5px 0 0}
+p{margin:6px 0 12px;color:#415a5d}
+.filters,.pair,.actions,.options,.markers{display:grid;gap:12px;grid-template-columns:1.2fr 1.3fr .8fr}
+label{font-size:13px;font-weight:650;display:block}
+.filters label{color:#d5e5e2}
+select,button{width:100%;font:600 14px/1.3 system-ui,sans-serif;color:#123237;border:1px solid #94aaa6;border-radius:7px;padding:8px;background:white;cursor:pointer}
+select{margin-top:4px}
+button{width:auto;min-width:44px;min-height:40px;padding:7px 12px}
+button:enabled:hover{background:#e6f4ee}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #e9941e;outline-offset:3px}
+.transport{background:#fff;border:1px solid #d5e0db;border-radius:12px;padding:10px 14px;margin-bottom:14px}
+#play{background:#09624f;color:#fff;border-color:#09624f;min-width:82px}
+#play:hover{background:#104c40}
+input{flex:1;min-width:40px;accent-color:#09624f;cursor:pointer}
+#tick{min-width:98px;text-align:center;font-weight:700}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{background:white;padding:16px;border-radius:14px;border:1px solid #d5e0db;box-shadow:0 3px 8px #15373706}
+.line{position:relative}
+.line label{flex:1;min-width:0}
+.eyebrow{display:block;color:#146752}
+.end{position:absolute;right:0;top:0;font-size:13px;font-weight:600;color:#496161}
+svg{display:block;width:100%;max-height:clamp(240px,34vh,350px);margin:10px auto;border-radius:9px;background:#28494c}
+svg text{font:700 14px system-ui,sans-serif;text-anchor:middle}
+.actions{grid-template-columns:repeat(4,1fr);gap:4px;text-align:center;font-size:13px;font-weight:600}
+.actions b{display:block;border-bottom:2px solid currentColor;margin-bottom:4px}
+.stuck{color:#972d10}
+.summary{font-size:14px;border-top:1px solid #d9e4dd;margin-top:14px;padding-top:12px;gap:7px;justify-content:flex-start;flex-wrap:wrap}
+.summary b{padding:4px 8px;border-radius:5px;background:#faeadc;color:#813917}
+.summary b.ok{background:#d9f2e6;color:#095244}
+.totals{font-size:13px;color:#48605f;margin-top:6px}
+footer{font-size:14px;padding-top:10px}
+footer p{margin:4px 0}
+@media(max-width:860px){
+  header>div{display:block}
+  .filters{margin-top:12px}
+  article{padding:12px}
+  .actions{grid-template-columns:repeat(2,1fr)}
+  .actions b{display:inline-block;border:none;margin:0 6px 0 0}
+}
+@media(max-width:680px){
+  main,header>div{padding:12px}
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .filters{grid-template-columns:1fr 1fr;gap:6px}
+  .filters label:nth-child(2){grid-area:2/1/3/3}
+  .transport{flex-wrap:wrap;gap:6px;position:sticky;top:0;z-index:1}
+  input{order:1;flex-basis:100%}
+  .actions{grid-template-columns:repeat(2,1fr)}
+  #tick{min-width:0}
+}
+@media print{body,header{background:white;color:#183438}.filters label{color:inherit}.transport button,input{display:none}article{break-inside:avoid}}
+.options{grid-template-columns:1fr 1.25fr;gap:6px}
+.options label{min-width:0}
+select:disabled{background:#eef4f2;color:#4a6361;cursor:default;opacity:1}
+.markers{grid-template-columns:repeat(3,1fr);gap:5px;margin-top:12px}
+.markers button{font-size:13px;padding:6px 3px;border-color:#cad9d3}
+.markers button:disabled{opacity:1;background:#f5f7f6;color:#637572}
+.markers button.ok{color:#095244;background:#dbf4e8;border-color:#96cdb8}
+.markers button.warn{color:#813917;background:#fff1e6;border-color:#ebb890}
+.link{font-size:13px;font-weight:650;display:flex;gap:5px;align-items:center;justify-content:space-between;padding:5px 8px;background:#eff4f2;color:#435c5c;border-radius:6px;margin:8px 0 0}
+.link.alert{color:#0c4e7d;background:#dff2fd}
+.traffic{color:#692f86}
+.summary{margin:8px 0 0;padding-top:8px}
+@media(max-width:860px){.options{grid-template-columns:1fr}.markers button{font-size:12px}}
+@media(max-width:680px){
+  .filters{grid-template-columns:1.3fr 1fr}
+  .transport{gap:4px}
+  .link span:last-child{white-space:nowrap}
+  .markers button{font-size:11px}
+  #play{min-width:65px}
+  #tick{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header><div>
+  <div><small>Fleet MARL &nbsp; / &nbsp; Passing bays</small><h1>Who makes room?</h1></div>
+  <div class="filters">
+    <label>Layout<select id="family"></select></label>
+    <label>Orientation<select id="orientation"></select></label>
+    <label>Training seed<select id="seed"></select></label>
+  </div>
+</div></header>
+<main>
+<noscript>Enable local JavaScript to play the recorded traces.</noscript>
+<p>Can A and B pass before either gets blocked? Jump to an event below either map to compare the same tick.</p>
+<div class="transport" role="group" aria-label="Synchronized replay">
+  <button id="play">Play</button>
+  <button id="prev" aria-label="Previous tick" title="Previous tick">−</button>
+  <button id="next" aria-label="Next tick" title="Next tick">+</button>
+  <input type="range" id="time" min="0" value="0" step="1" aria-label="Replay tick">
+  <span id="tick"></span>
+</div>
+<div class="pair"></div>
+<template id="card">
+  <article>
+    <div class="line"><span class="eyebrow"></span><span class="end"></span></div>
+    <div class="options">
+      <label>Training · updates<select class="stage">
+        <option value="shelves">Shelves · 2,400</option>
+        <option value="practice">Practice · 2,912</option>
+        <option value="longer">Longer · 2,912</option>
+      </select></label>
+      <label>Policy<select class="policy">
+        <option value="plain">Plain GRU</option>
+        <option value="attention">Attention</option>
+        <option value="radio">Radio</option>
+        <option value="radio-muted">Radio · muted</option>
+        <option value="both">Attention + radio</option>
+        <option value="both-muted">Attention + radio · muted</option>
+        <option value="rule">Local rule</option>
+        <option value="witness">Witness · joint plan</option>
+      </select></label>
+    </div>
+    <div class="link"></div>
+    <svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324 324"></svg>
+    <div class="actions"></div>
+    <div class="markers"></div>
+    <div class="summary"></div>
+    <div class="totals"></div>
+  </article>
+</template>
+<footer>
+  <p><strong>Reading the map</strong> &nbsp; Circles are active agents. Matching squares mark goals. A check marks retirement. Gold marks the bay entrance. Red rings show wall hits and purple rings show traffic blocks. A wait is an explicit stay command.</p>
+  <p><strong>Timing</strong> &nbsp; Entry and passage turn green only if they precede the first block of A or B. A same-tick tie fails. Passage requires the pair to swap order while one shelters in the bay. The primary result requires early entry and all four arrivals. A clean finish requires all four arrivals with zero pair blocks. Shorter runs hold their last frame.</p>
+  <p><strong>Messages</strong> &nbsp; The alert lists agents that see an opposite heading one or two cells ahead before the next move. The bit count covers the full run. Muting the same actor removes the link at evaluation.</p>
+  <p><strong>Comparisons</strong> &nbsp; After 2,400 shelf updates, Longer continues on shelves and Practice mixes shelves with new passing bays. Gap labels give the initial separation between A and B on transfer layouts. The local rule uses only the current view. The witness follows a joint solution. Both references ignore training and seed.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const data=/*TRACES*/;
+const el=id=>document.getElementById(id);
+const colors=["#095eb1","#b44013","#097156","#7040a0"];
+const names=["wait","up","down","left","right"], arrows=["","↑","↓","←","→"];
+const delta=[0,-9,9,-1,1];
+const x=n=>(n%9)*36+18, y=n=>Math.floor(n/9)*36+18;
+const place=n=>"row "+(Math.floor(n/9)+1)+", column "+(n%9+1);
+const clock=el("time");
+let timer, board;
+for(const family of new Set(data.maps.map(m=>m.family))){
+  const label=family==="pocket"?"Original pocket":family.replace("gap","Gap ").replace("_"," · ");
+  el("family").add(new Option(label,family));
+}
+for(const suffix of new Set(data.maps.map(m=>m.orientation))){
+  const label=suffix.replace("mirror-","Mirrored · ").replace(/r([0-9]+)/,"$1°");
+  el("orientation").add(new Option(label,suffix));
+}
+for(const seed of Object.keys(data.runs)) el("seed").add(new Option(seed,seed));
+const panels=["shelves","practice"].map((stage,i)=>{
+  const pane=el("card").content.firstElementChild.cloneNode(true);
+  const get=selector=>pane.querySelector(selector);
+  const title="Trace "+(i+1);
+  pane.setAttribute("aria-label",title);
+  get(".eyebrow").textContent=title;
+  get(".stage").value=stage;
+  get(".policy").value="both";
+  document.querySelector(".pair").append(pane);
+  return {get};
+});
+function decode(record){
+  const [encoded,arrivals,entry,pass,block,early,passed,walls,blocked,waits,bits]=record;
+  const bytes=atob(encoded), path=[board.starts], moves=[], signals=[];
+  for(let t=0;t<bytes.length;t+=8){
+    const frame=[0,2,4,6].map(i=>bytes.charCodeAt(t+i+1));
+    path.push([0,2,4,6].map(i=>bytes.charCodeAt(t+i)));
+    moves.push(frame.map(n=>n&7));
+    signals.push(frame.map((n,i)=>n&8?"ABCD"[i]:"").filter(Boolean).join(", "));
+  }
+  return {arrivals,entry,pass,block,early,passed,walls,blocked,waits,bits,path,moves,signals};
+}
+function selectTraces(){
+  pause();
+  const index=data.maps.findIndex(m=>m.family===el("family").value && m.orientation===el("orientation").value);
+  board=data.maps[index];
+  for(const panel of panels){
+    const get=panel.get, choice=get(".policy").value, stage=get(".stage");
+    stage.disabled=choice==="witness" || choice==="rule";
+    const source=stage.disabled?data[choice]:data.runs[el("seed").value][stage.value+"/"+choice];
+    const trace=panel.trace=decode(data.catalog[source[index]]);
+    const count=a=>a.filter(t=>t!==null).length;
+    const pair=count(trace.arrivals.slice(0,2)), team=count(trace.arrivals);
+    const badge=(name,ok)=>'<b class="'+(ok?"ok":"")+'">'+name+'</b>';
+    get(".summary").innerHTML=badge("Pair "+pair+"/2",pair===2)+badge("Team "+team+"/4",team===4)
+      +badge("Primary "+(team===4 && trace.early?"yes":"no"),team===4 && trace.early)
+      +badge("Clean "+(team===4 && !trace.block?"yes":"no"),team===4 && !trace.block);
+    const countLabel=(n,unit)=>n+" "+unit+(n===1?"":"s");
+    get(".totals").textContent=["A + B",countLabel(trace.waits,"wait"),countLabel(trace.walls,"wall hit"),
+      countLabel(trace.blocked-trace.walls,"traffic block")].join(" · ");
+    get(".markers").replaceChildren();
+    for(const [name,tick,ok] of [["Entry",trace.entry,trace.early],["Pass",trace.pass,trace.passed],["First block",trace.block,false]]){
+      const button=document.createElement("button");
+      button.textContent=name+" "+(tick??"—");
+      button.disabled=tick===null;
+      if(tick!==null) button.className=ok?"ok":"warn";
+      button.onclick=()=>{pause();seek(tick)};
+      get(".markers").append(button);
+    }
+  }
+  clock.max=Math.max(...panels.map(p=>p.trace.moves.length));
+  seek(0);
+}
+function draw({get,trace},time){
+  const t=Math.min(time,trace.moves.length), complete=t===trace.moves.length;
+  const signal=trace.signals[t];
+  const link=!trace.bits?"Radio off":complete?"No next move":"Alerts for tick "+(t+1)+" · "+(signal||"none");
+  get(".link").classList.toggle("alert",Boolean(signal));
+  get(".link").innerHTML="<span>"+link+"</span><span>"+trace.bits+" bits total</span>";
+  let map="",agents="",events="";
+  const description=["Tick "+t+". Junction at "+place(board.junction)+". Bay at "+place(board.pocket)+".",link+"."];
+  for(let n=0;n<81;n++){
+    const fill=n===board.junction?"#f8cf75":board.open.includes(n)?"#f7faf6":"#34585b";
+    map+='<rect x="'+(x(n)-17)+'" y="'+(y(n)-17)+'" width="34" height="34" rx="4" fill="'+fill+'"/>';
+  }
+  board.goals.forEach((goal,i)=>{
+    const label="ABCD"[i], color=colors[i], at=trace.path[t][i], arrival=trace.arrivals[i];
+    const done=arrival!==null && arrival<=t;
+    const move=t?trace.moves[t-1][i]:0;
+    const blocked=!done && move!==0 && at===trace.path[t-1][i];
+    const wall=blocked && (!board.open.includes(at+delta[move]) || Math.abs(x(at+delta[move])-x(at))>36);
+    const text=(p,s,c)=>'<text x="'+x(p)+'" y="'+(y(p)+5)+'" fill="'+c+'">'+s+'</text>';
+    map+='<rect x="'+(x(goal)-14)+'" y="'+(y(goal)-14)+'" width="28" height="28" rx="4" fill="'+(done?color:"white")+'" stroke="'+color+'" stroke-width="2.5"/>';
+    map+=text(goal,done?label+"✓":label,done?"white":color);
+    if(!done){
+      if(blocked) agents+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="16" fill="none" stroke="'+(wall?"#ab2908":"#712e90")+'" stroke-width="2.5" stroke-dasharray="4 2"/>';
+      agents+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="12" fill="'+color+'"/>'+text(at,label,"white");
+    }
+    const result=done?"Arrived "+arrival:!t?"Start":wall?"Wall":blocked?"Traffic":move?"Moved":"Wait";
+    const command=t && (!done || t===arrival)?names[move]:"";
+    const info=label+" at "+place(at)+", goal at "+place(goal)+". "+command+" "+result+".";
+    description.push(info);
+    events+='<div title="'+info+'" class="'+(wall?"stuck":blocked?"traffic":"")+'"><b style="color:'+color+'">'+label+'</b>'+(command?arrows[move]+" ":"")+result+"</div>";
+  });
+  get("svg").innerHTML=map+agents;
+  get("svg").setAttribute("aria-label",description.join(" "));
+  get(".actions").innerHTML=events;
+  get(".end").textContent=complete?(trace.arrivals.includes(null)?"Timeout":"Complete")+" · "+t:"Tick "+t;
+}
+function seek(t){
+  clock.value=t;
+  el("tick").textContent="Tick "+t+" / "+clock.max;
+  el("prev").disabled=t===0;
+  el("next").disabled=t===+clock.max;
+  panels.forEach(p=>draw(p,t));
+  if(t===+clock.max) pause();
+}
+function pause(){
+  clearInterval(timer);
+  timer=null;
+  el("play").textContent="Play";
+}
+el("play").onclick=()=>{
+  if(timer) return pause();
+  if(clock.value===clock.max) seek(0);
+  el("play").textContent="Pause";
+  timer=setInterval(()=>seek(+clock.value+1),650);
+};
+el("prev").onclick=()=>{pause();seek(+clock.value-1)};
+el("next").onclick=()=>{pause();seek(+clock.value+1)};
+clock.oninput=()=>{pause();seek(+clock.value)};
+document.querySelectorAll("select").forEach(s=>s.onchange=selectTraces);
+document.addEventListener("visibilitychange",()=>{if(document.hidden) pause()});
+selectTraces();
+</script>
+</body>
+</html>

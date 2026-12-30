@@ -1,0 +1,3 @@
+host,slots,cutoff_32ms,over_40ms,completion_p50_ms,completion_p95_ms,completion_p99_ms,completion_max_ms
+local_cpu,20736,119,135,6.117277,13.964676,32.391935,211.082084
+colab_cpu,20736,16,15,4.661231,7.757491,9.69441,145.66152

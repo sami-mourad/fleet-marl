@@ -1,0 +1,349 @@
+--- a/HFO/CMakeLists.txt
++++ b/HFO/CMakeLists.txt
+@@ -13,68 +13,11 @@
+ find_package(FLEX REQUIRED)
+ include_directories(${Boost_INCLUDE_DIRS})
+ 
+-ExternalProject_Add(rcssserver
+-  GIT_REPOSITORY "https://github.com/mhauskn/rcssserver.git"
+-  GIT_TAG "master"
+-  CMAKE_ARGS -DCMAKE_BUILD_TYPE=MinSizeRel
+-  UPDATE_COMMAND ""
+-  INSTALL_COMMAND "")
+-ExternalProject_Get_Property(rcssserver SOURCE_DIR)
+-include_directories(${SOURCE_DIR}/rcssbase ${SOURCE_DIR}/src)
+-ExternalProject_Get_Property(rcssserver BINARY_DIR)
+-set(RCSSSERVER_BINARY_DIR ${BINARY_DIR}/bin)
+-
+-ExternalProject_Add(librcsc
+-  GIT_REPOSITORY "https://github.com/mhauskn/librcsc.git"
+-  GIT_TAG "master"
+-  CMAKE_ARGS -DCMAKE_BUILD_TYPE=${CMAKE_BUILD_TYPE}
+-  UPDATE_COMMAND ""
+-  INSTALL_COMMAND "")
+-ExternalProject_Get_Property(librcsc SOURCE_DIR)
+-include_directories(${SOURCE_DIR})
+-set(LIBRCSC_INCLUDE_DIR ${SOURCE_DIR})
+-ExternalProject_Get_Property(librcsc BINARY_DIR)
+-link_directories(${BINARY_DIR}/lib)
+-set(LIBRCSC_LINK_DIR ${BINARY_DIR}/lib)
+-
+-if(BUILD_SOCCERWINDOW)
+-  find_package(Qt4 REQUIRED COMPONENTS QTCORE QTGUI QTNETWORK)
+-  if(NOT Qt4_FOUND)
+-    message(FATAL_ERROR "Qt4 is needed for soccerwindow2 visualizer. Install Qt4 or disable soccerwindow2: \"cmake -DBUILD_SOCCERWINDOW=False\"")
+-  endif()
+-  ExternalProject_Add(soccerwindow2
+-    DEPENDS librcsc
+-    GIT_REPOSITORY "https://github.com/mhauskn/soccerwindow2.git"
+-    GIT_TAG "master"
+-    CMAKE_ARGS -DCMAKE_BUILD_TYPE=MinSizeRel -DLIBRCSC_INCLUDE_DIR=${LIBRCSC_INCLUDE_DIR} -DLIBRCSC_LINK_DIR=${LIBRCSC_LINK_DIR}
+-    UPDATE_COMMAND ""
+-    INSTALL_COMMAND "")
+-  ExternalProject_Get_Property(soccerwindow2 BINARY_DIR)
+-  set(SOCCERWINDOW2_BINARY_DIR ${BINARY_DIR}/bin)
+-  install(DIRECTORY ${SOCCERWINDOW2_BINARY_DIR} DESTINATION ${CMAKE_CURRENT_SOURCE_DIR} USE_SOURCE_PERMISSIONS)
+-endif()
+-
+-if(INSTALL_ADDITIONAL_TEAMS)
+-  if(${CMAKE_SYSTEM_NAME} MATCHES "Linux")
+-    ExternalProject_Add(hfo-teams
+-      GIT_REPOSITORY "https://github.com/mhauskn/hfo-teams.git"
+-      GIT_TAG "master"
+-      CONFIGURE_COMMAND ""
+-      BUILD_COMMAND ""
+-      UPDATE_COMMAND ""
+-      INSTALL_COMMAND "")
+-    ExternalProject_Get_Property(hfo-teams SOURCE_DIR)
+-    set(TEAMS_SOURCE_DIR ${SOURCE_DIR}/teams)
+-    install(DIRECTORY ${TEAMS_SOURCE_DIR} DESTINATION ${CMAKE_CURRENT_SOURCE_DIR}/bin USE_SOURCE_PERMISSIONS)
+-  else()
+-    MESSAGE("Additional team binaries only supported in Linux. Skipping Install.")
+-  endif()
+-endif()
+-
+-if(APPLE)
+-  set(CMAKE_SHARED_LIBRARY_SUFFIX ".so")
+-endif()
+-
++# Use only the sibling pinned trees.
++add_subdirectory(../librcsc pinned-librcsc EXCLUDE_FROM_ALL)
++add_subdirectory(../rcssserver pinned-server EXCLUDE_FROM_ALL)
++include_directories(../rcssserver/rcssbase ../rcssserver/src ../librcsc)
++add_custom_target(librcsc DEPENDS rcsc_agent)
+ set(SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/src)
+ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY bin)
+ include_directories(${SOURCE_DIR} ${SOURCE_DIR}/chain_action)
+@@ -142,41 +85,3 @@
+ target_link_libraries(hfo-lib ${RCSC_LINK_LIBS} player_chain_action)
+ target_link_libraries(hfo-c-lib ${RCSC_LINK_LIBS} player_chain_action)
+ 
+-link_directories(${CMAKE_CURRENT_SOURCE_DIR}/lib)
+-add_executable(hfo_example_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/hfo_example_agent.cpp)
+-set_target_properties(hfo_example_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(hfo_example_agent hfo-lib)
+-add_executable(low_level_random_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/low_level_random_agent.cpp)
+-set_target_properties(low_level_random_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(low_level_random_agent hfo-lib)
+-add_executable(high_level_random_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/high_level_random_agent.cpp)
+-set_target_properties(high_level_random_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(high_level_random_agent hfo-lib)
+-
+-add_executable(hand_coded_defense_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/hand_coded_defense_agent.cpp)
+-set_target_properties(hand_coded_defense_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(hand_coded_defense_agent hfo-lib)
+-
+-add_executable(mid_level_move_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/mid_level_move_agent.cpp)
+-set_target_properties(mid_level_move_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(mid_level_move_agent hfo-lib)
+-
+-add_executable(mid_level_kick_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/mid_level_kick_agent.cpp)
+-set_target_properties(mid_level_kick_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(mid_level_kick_agent hfo-lib)
+-
+-add_executable(mid_level_dribble_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/mid_level_dribble_agent.cpp)
+-set_target_properties(mid_level_dribble_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(mid_level_dribble_agent hfo-lib)
+-
+-add_executable(communication_agent ${CMAKE_CURRENT_SOURCE_DIR}/example/communication_agent.cpp)
+-set_target_properties(communication_agent PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(communication_agent hfo-lib)
+-
+-add_executable(thread_agents ${CMAKE_CURRENT_SOURCE_DIR}/example/thread_agents.cpp)
+-set_target_properties(thread_agents PROPERTIES RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example)
+-target_link_libraries(thread_agents hfo-lib pthread)
+-
+-install(DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/example DESTINATION ${CMAKE_CURRENT_SOURCE_DIR} USE_SOURCE_PERMISSIONS)
+-install(DIRECTORY ${RCSSSERVER_BINARY_DIR} DESTINATION ${CMAKE_CURRENT_SOURCE_DIR} USE_SOURCE_PERMISSIONS)
+-install(DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/teams DESTINATION ${CMAKE_CURRENT_SOURCE_DIR}/bin USE_SOURCE_PERMISSIONS)
+--- a/HFO/src/feature_extractor.cpp
++++ b/HFO/src/feature_extractor.cpp
+@@ -1,3 +1,4 @@
++#include <limits>
+ #ifdef HAVE_CONFIG_H
+ #include <config.h>
+ #endif
+--- a/HFO/src/agent.h
++++ b/HFO/src/agent.h
+@@ -79,6 +79,7 @@
+ 
+   inline void setFeatureSet(hfo::feature_set_t fset) { feature_set = fset; }
+   inline std::vector<float>* mutable_params() { return &params; }
++  int fleetRequested() const { return requested_action; }
+   inline void setAction(hfo::action_t a) { requested_action = a; }
+   inline void setSayMsg(const std::string& message) { say_msg = message; }
+ 
+--- a/HFO/src/HFO.cpp
++++ b/HFO/src/HFO.cpp
+@@ -16,6 +16,25 @@
+ #include <rcsc/player/world_model.h>
+ 
+ using namespace hfo;
++
++#include <cstdio>
++#include <cstdlib>
++#include <ctime>
++static long long fleet_time() {
++    struct timespec ts;
++    clock_gettime(CLOCK_MONOTONIC, &ts);
++    return (long long) ts.tv_sec * 1000000000 + ts.tv_nsec;
++}
++
++static thread_local int fleet_depth = 0;
++int HFOEnvironment::fleetSide() const { return agent->world().ourSide(); }
++void HFOEnvironment::fleetTrace(const char* kind, int depth, int status) {
++  if (!std::getenv("FLEET_TRACE")) return;
++  std::fprintf(stderr, "FM %s %lld %d %d %ld %ld %d %d %d\n", kind, fleet_time(),
++    agent->getUnum(), depth, current_cycle, agent->statusUpdateTime(),
++    agent->fleetRequested(), status, (int)ready_for_action);
++}
++
+ 
+ #define MAX_STEPS 100
+ 
+@@ -128,6 +147,8 @@
+ }
+ 
+ status_t HFOEnvironment::step() {
++  const int depth = fleet_depth++;
++  fleetTrace("enter", depth, agent->getGameStatus());
+   // Execute the action
+   agent->executeAction();
+ 
+@@ -135,6 +156,8 @@
+   do {
+     ready_for_action = client->runStep(agent);
+     if (!client->isServerAlive() || agent->getGameStatus() == SERVER_DOWN) {
++      fleetTrace("down", depth, SERVER_DOWN);
++      --fleet_depth;
+       return SERVER_DOWN;
+     }
+     agent->ProcessTrainerMessages();
+@@ -144,6 +167,7 @@
+   agent->preAction();
+   current_cycle = agent->currentTime().cycle();
+   status_t status = agent->getGameStatus();
++  fleetTrace("observed", depth, status);
+   // If the episode is over, take three NOOPs to refresh state features
+   if (status != IN_GAME && status != SERVER_DOWN) {
+     for (int i = 0; i < 3; ++i) {
+@@ -151,5 +175,7 @@
+       step();
+     }
+   }
++  fleetTrace("leave", depth, status);
++  --fleet_depth;
+   return status;
+ }
+--- a/HFO/src/HFO.hpp
++++ b/HFO/src/HFO.hpp
+@@ -61,6 +61,9 @@
+   // Indicates the agent is done and the environment should
+   // progress. Returns the game status after the step
+   virtual status_t step();
++  long fleetCycle() const { return current_cycle; }
++  int fleetSide() const;
++  void fleetTrace(const char* kind, int depth, int status);
+ 
+  private:
+   rcsc::BasicClient* client;
+--- a/HFO/hfo/hfo_c_wrapper.h
++++ b/HFO/hfo/hfo_c_wrapper.h
+@@ -7,6 +7,8 @@
+ #include <common.hpp>
+ 
+ extern "C" {
++  long fleetCycle(hfo::HFOEnvironment *hfo) { return hfo->fleetCycle(); }
++  int fleetSide(hfo::HFOEnvironment *hfo) { return hfo->fleetSide(); }
+   hfo::HFOEnvironment* HFO_new() { return new hfo::HFOEnvironment(); }
+   void HFO_del(hfo::HFOEnvironment *hfo) { delete hfo; }
+   void connectToServer(hfo::HFOEnvironment *hfo,
+--- a/librcsc/rcsc/common/basic_client.cpp
++++ b/librcsc/rcsc/common/basic_client.cpp
+@@ -34,6 +34,16 @@
+ #endif
+ 
+ #include "basic_client.h"
++
++#include <cstdio>
++#include <cstdlib>
++#include <ctime>
++static long long fleet_time() {
++    struct timespec ts;
++    clock_gettime(CLOCK_MONOTONIC, &ts);
++    return (long long) ts.tv_sec * 1000000000 + ts.tv_nsec;
++}
++
+ 
+ #include "soccer_agent.h"
+ 
+@@ -399,6 +409,8 @@
+ int
+ BasicClient::sendMessage( const char * msg )
+ {
++    if (std::getenv("FLEET_TRACE"))
++        std::fprintf(stderr, "FM tx %lld %s\n", fleet_time(), msg);
+     if ( clientMode() != ONLINE )
+     {
+         return 1;
+--- a/rcssserver/CMakeLists.txt
++++ b/rcssserver/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required (VERSION 2.8.12)
+-add_definitions(-std=c++03)
++add_definitions(-std=c++11)
+ project(rcssserver)
+ 
+ find_package(Boost COMPONENTS system filesystem REQUIRED)
+--- a/rcssserver/src/rule.cpp
++++ b/rcssserver/src/rule.cpp
+@@ -286,7 +286,7 @@
+           i != getDirs().end();
+           ++i )
+     {
+-        out << (*i)->printPretty( out, lineheader + " -" );
++        (*i)->printPretty( out, lineheader + " -" );
+     }
+     return out;
+ }
+@@ -380,7 +380,7 @@
+           i != getRules().end();
+           ++i )
+     {
+-        out << (*i)->printPretty( out, lineheader + " -" );
++        (*i)->printPretty( out, lineheader + " -" );
+     }
+     return out;
+ }
+@@ -432,7 +432,7 @@
+                          const std::string & lineheader ) const
+ {
+     out << lineheader << "IDList Rule:\n";
+-    return out << M_rids.printPretty( out, lineheader + " -" );
++    return M_rids.printPretty( out, lineheader + " -" );
+ }
+ 
+ std::auto_ptr< Rule >
+--- a/rcssserver/rcssbase/net/addr.cpp
++++ b/rcssserver/rcssbase/net/addr.cpp
+@@ -57,7 +57,7 @@
+ namespace net {
+ 
+ const Addr::HostType Addr::BROADCAST = INADDR_BROADCAST;
+-const Addr::HostType Addr::ANY = INADDR_ANY;
++const Addr::HostType Addr::ANY = INADDR_LOOPBACK;
+ 
+ class AddrImpl {
+ private:
+--- a/rcssserver/src/player.cpp
++++ b/rcssserver/src/player.cpp
+@@ -24,6 +24,16 @@
+ #endif
+ 
+ #include "player.h"
++
++#include <cstdio>
++#include <cstdlib>
++#include <ctime>
++static long long fleet_time() {
++    struct timespec ts;
++    clock_gettime(CLOCK_MONOTONIC, &ts);
++    return (long long) ts.tv_sec * 1000000000 + ts.tv_nsec;
++}
++
+ 
+ #include "coach.h"
+ #include "stadium.h"
+@@ -475,6 +485,11 @@
+         }
+         command[ len ] = 0;
+     }
++    if (std::getenv("FLEET_TRACE"))
++        std::fprintf(stderr, "FM rx %lld %d %d %d %.8f %.8f %s\n", fleet_time(),
++            M_stadium.time(), (int)side(), unum(), pos().x, pos().y, command);
++    const int fleet_dashes = M_dash_count, fleet_turns = M_turn_count;
++    const bool fleet_busy = M_command_done;
+     M_stadium.logger().writePlayerLog( *this, command, RECV );
+ 
+     /** Call the PlayerCommandParser */
+@@ -490,6 +505,10 @@
+         send( "(error illegal_command_form)" );
+         std::cerr << "Error parsing >" << command << "<\n";
+     }
++    if (std::getenv("FLEET_TRACE"))
++        std::fprintf(stderr, "FM parsed %lld %d %d %d %d %d %d\n", fleet_time(),
++            M_stadium.time(), (int)side(), unum(), (int)fleet_busy,
++            M_dash_count - fleet_dashes, M_turn_count - fleet_turns);
+ }
+ 
+ bool
+@@ -1749,6 +1768,9 @@
+ void
+ Player::done()
+ {
++    if (std::getenv("FLEET_TRACE"))
++        std::fprintf(stderr, "FM done %lld %d %d %d %d %d\n", fleet_time(),
++            M_stadium.time(), (int)side(), unum(), M_dash_count, M_turn_count);
+     M_done_received = true;
+ }
+ 

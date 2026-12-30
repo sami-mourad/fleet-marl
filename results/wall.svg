@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="865" viewBox="0 0 1184 865" role="img" aria-labelledby="title desc">
+<title id="title">Passing-bay outcomes under different wall rules</title>
+<desc id="desc">Each layout repeats in eight orientations across six seeds. Bars show shares of all cases. Labels give counts. Raw keeps all five actions. Wait replaces moves into walls with waits. Mask excludes wall moves before selection. Bridge uses Mask for greedy actions. For exploration it draws from all five actions and applies the Wait rule. Team. All four robots finish. Clean yield. All four finish. The pair reverses order while one shelters in the bay. Neither passing robot is blocked. Unaided. A clean yield in which neither member of the pair proposes a move into a static wall. Original pocket, 48 cases. Counts in order of team, clean yield and unaided. Trained from scratch. Train raw, execute raw, 39, 0, 0. Train wait, execute wait, 1, 0, 0. Train mask, execute mask, 42, 28, 0. Train bridge, execute mask, 43, 30, 0. Execution-only controls with the original raw weights. Train raw, execute wait, 32, 22, 0. Train raw, execute mask, 12, 4, 0. Fresh layouts, 384 cases. Counts in order of team, clean yield and unaided. Trained from scratch. Train raw, execute raw, 141, 0, 0. Train wait, execute wait, 2, 0, 0. Train mask, execute mask, 208, 61, 0. Train bridge, execute mask, 212, 76, 0. Execution-only controls with the original raw weights. Train raw, execute wait, 116, 53, 0. Train raw, execute mask, 47, 13, 0.</desc>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1184" height="865" rx="14" fill="#f2f6f2"/>
+<text x="34" y="33" fill="#006954" font-size="14" font-weight="bold" text-anchor="start">FLEET MARL     /     LOCAL QMIX     /     SEEDS 16–21</text>
+<text x="32" y="74" fill="#173539" font-size="30" font-weight="bold" text-anchor="start">Passing-bay outcomes under different wall rules</text>
+<text x="34" y="105" fill="#476466" font-size="17" font-weight="normal" text-anchor="start">Each layout repeats in eight orientations across six seeds. Bars show shares of all cases. Labels give counts.</text>
+<rect x="22" y="126" width="1140" height="574" rx="12" fill="white"/>
+<text x="42" y="164" fill="#173539" font-size="16" font-weight="bold" text-anchor="start">Train</text>
+<text x="127" y="164" fill="#173539" font-size="16" font-weight="bold" text-anchor="start">Execute</text>
+<text x="42" y="190" fill="#476466" font-size="14" font-weight="normal" text-anchor="start">Wall handling rule</text>
+<text x="332" y="163" fill="#173539" font-size="20" font-weight="bold" text-anchor="start">Original pocket</text>
+<text x="718" y="163" fill="#476466" font-size="16" font-weight="bold" text-anchor="end">48 cases</text>
+<text x="332" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">0%</text>
+<rect x="332" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="416" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">25%</text>
+<rect x="416" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="500" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">50%</text>
+<rect x="500" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="584" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">75%</text>
+<rect x="584" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="668" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">100%</text>
+<rect x="668" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="748" y="163" fill="#173539" font-size="20" font-weight="bold" text-anchor="start">Fresh layouts</text>
+<text x="1134" y="163" fill="#476466" font-size="16" font-weight="bold" text-anchor="end">384 cases</text>
+<text x="748" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">0%</text>
+<rect x="748" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="832" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">25%</text>
+<rect x="832" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="916" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">50%</text>
+<rect x="916" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="1000" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">75%</text>
+<rect x="1000" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<text x="1084" y="194" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">100%</text>
+<rect x="1084" y="244" width="1" height="439" rx="0" fill="#e3ebe9"/>
+<rect x="733" y="144" width="1" height="540" rx="0" fill="#e3ebe9"/>
+<rect x="34" y="211" width="1116" height="30" rx="4" fill="#e8f2ee"/>
+<text x="43" y="231" fill="#173539" font-size="14" font-weight="bold" text-anchor="start">Trained from scratch</text>
+<text x="42" y="283" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Raw</text>
+<text x="127" y="283" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Raw</text>
+<text x="305" y="264" fill="#325d91" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<rect x="332" y="255" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="255" width="273.0" height="8" rx="0" fill="#325d91"/>
+<text x="718" y="264" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">39</text>
+<rect x="748" y="255" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="255" width="123.375" height="8" rx="0" fill="#325d91"/>
+<text x="1134" y="264" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">141</text>
+<text x="305" y="283" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Clean yield</text>
+<rect x="332" y="272" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<text x="718" y="283" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="272" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="283" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<text x="305" y="302" fill="#9c4017" font-size="14" font-weight="bold" text-anchor="end">Unaided</text>
+<rect x="332" y="293" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="718" y="302" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="293" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="302" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="42" y="312" width="1100" height="1" rx="0" fill="#e3ebe9"/>
+<text x="42" y="352" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Wait</text>
+<text x="127" y="352" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Wait</text>
+<text x="305" y="333" fill="#325d91" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<rect x="332" y="324" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="324" width="7.0" height="8" rx="0" fill="#325d91"/>
+<text x="718" y="333" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">1</text>
+<rect x="748" y="324" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="324" width="1.75" height="8" rx="0" fill="#325d91"/>
+<text x="1134" y="333" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">2</text>
+<text x="305" y="352" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Clean yield</text>
+<rect x="332" y="341" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<text x="718" y="352" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="341" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="352" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<text x="305" y="371" fill="#9c4017" font-size="14" font-weight="bold" text-anchor="end">Unaided</text>
+<rect x="332" y="362" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="718" y="371" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="362" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="371" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="42" y="381" width="1100" height="1" rx="0" fill="#e3ebe9"/>
+<text x="42" y="421" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Mask</text>
+<text x="127" y="421" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Mask</text>
+<text x="305" y="402" fill="#325d91" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<rect x="332" y="393" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="393" width="294.0" height="8" rx="0" fill="#325d91"/>
+<text x="718" y="402" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">42</text>
+<rect x="748" y="393" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="393" width="182.0" height="8" rx="0" fill="#325d91"/>
+<text x="1134" y="402" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">208</text>
+<text x="305" y="421" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Clean yield</text>
+<rect x="332" y="410" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="410" width="196.0" height="12" rx="0" fill="#006954"/>
+<text x="718" y="421" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">28</text>
+<rect x="748" y="410" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="410" width="53.375" height="12" rx="0" fill="#006954"/>
+<text x="1134" y="421" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">61</text>
+<text x="305" y="440" fill="#9c4017" font-size="14" font-weight="bold" text-anchor="end">Unaided</text>
+<rect x="332" y="431" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="718" y="440" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="431" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="440" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="42" y="450" width="1100" height="1" rx="0" fill="#e3ebe9"/>
+<text x="42" y="490" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Bridge</text>
+<text x="127" y="490" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Mask</text>
+<text x="305" y="471" fill="#325d91" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<rect x="332" y="462" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="462" width="301.0" height="8" rx="0" fill="#325d91"/>
+<text x="718" y="471" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">43</text>
+<rect x="748" y="462" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="462" width="185.5" height="8" rx="0" fill="#325d91"/>
+<text x="1134" y="471" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">212</text>
+<text x="305" y="490" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Clean yield</text>
+<rect x="332" y="479" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="479" width="210.0" height="12" rx="0" fill="#006954"/>
+<text x="718" y="490" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">30</text>
+<rect x="748" y="479" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="479" width="66.5" height="12" rx="0" fill="#006954"/>
+<text x="1134" y="490" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">76</text>
+<text x="305" y="509" fill="#9c4017" font-size="14" font-weight="bold" text-anchor="end">Unaided</text>
+<rect x="332" y="500" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="718" y="509" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="500" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="509" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="34" y="519" width="1116" height="30" rx="4" fill="#e8f2ee"/>
+<text x="43" y="539" fill="#173539" font-size="14" font-weight="bold" text-anchor="start">Execution-only controls with the original raw weights</text>
+<text x="42" y="591" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Raw</text>
+<text x="127" y="591" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Wait</text>
+<text x="305" y="572" fill="#325d91" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<rect x="332" y="563" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="563" width="224.0" height="8" rx="0" fill="#325d91"/>
+<text x="718" y="572" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">32</text>
+<rect x="748" y="563" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="563" width="101.5" height="8" rx="0" fill="#325d91"/>
+<text x="1134" y="572" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">116</text>
+<text x="305" y="591" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Clean yield</text>
+<rect x="332" y="580" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="580" width="154.0" height="12" rx="0" fill="#006954"/>
+<text x="718" y="591" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">22</text>
+<rect x="748" y="580" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="580" width="46.375" height="12" rx="0" fill="#006954"/>
+<text x="1134" y="591" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">53</text>
+<text x="305" y="610" fill="#9c4017" font-size="14" font-weight="bold" text-anchor="end">Unaided</text>
+<rect x="332" y="601" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="718" y="610" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="601" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="610" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="42" y="620" width="1100" height="1" rx="0" fill="#e3ebe9"/>
+<text x="42" y="660" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Raw</text>
+<text x="127" y="660" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Mask</text>
+<text x="305" y="641" fill="#325d91" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<rect x="332" y="632" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="632" width="84.0" height="8" rx="0" fill="#325d91"/>
+<text x="718" y="641" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">12</text>
+<rect x="748" y="632" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="632" width="41.125" height="8" rx="0" fill="#325d91"/>
+<text x="1134" y="641" fill="#325d91" font-size="15" font-weight="bold" text-anchor="end">47</text>
+<text x="305" y="660" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Clean yield</text>
+<rect x="332" y="649" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="332" y="649" width="28.0" height="12" rx="0" fill="#006954"/>
+<text x="718" y="660" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">4</text>
+<rect x="748" y="649" width="336" height="12" rx="0" fill="#e3ebe9"/>
+<rect x="748" y="649" width="11.375" height="12" rx="0" fill="#006954"/>
+<text x="1134" y="660" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">13</text>
+<text x="305" y="679" fill="#9c4017" font-size="14" font-weight="bold" text-anchor="end">Unaided</text>
+<rect x="332" y="670" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="718" y="679" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="748" y="670" width="336" height="8" rx="0" fill="#e3ebe9"/>
+<text x="1134" y="679" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<text x="34" y="729" fill="#325d91" font-size="15" font-weight="bold" text-anchor="start">Team</text>
+<text x="150" y="729" fill="#173539" font-size="15" font-weight="normal" text-anchor="start">All four robots finish.</text>
+<text x="34" y="753" fill="#006954" font-size="15" font-weight="bold" text-anchor="start">Clean yield</text>
+<text x="150" y="753" fill="#173539" font-size="15" font-weight="normal" text-anchor="start">All four finish. The pair reverses order while one shelters in the bay. Neither passing robot is blocked.</text>
+<text x="34" y="777" fill="#9c4017" font-size="15" font-weight="bold" text-anchor="start">Unaided</text>
+<text x="150" y="777" fill="#173539" font-size="15" font-weight="normal" text-anchor="start">A clean yield in which neither member of the pair proposes a move into a static wall.</text>
+<text x="34" y="813" fill="#476466" font-size="15" font-weight="normal" text-anchor="start">Raw keeps all five actions. Wait replaces moves into walls with waits. Mask excludes wall moves before selection.</text>
+<text x="34" y="837" fill="#476466" font-size="15" font-weight="normal" text-anchor="start">Bridge uses Mask for greedy actions. For exploration it draws from all five actions and applies the Wait rule.</text>
+</g></svg>

@@ -1,0 +1,23 @@
+{
+  "repositories": {
+    "HFO": {
+      "owner": "LARG",
+      "commit": "b8b2a1d462823c6732f4d5581aa7fe2e371d55cb",
+      "sha256": "55f2021e74ae3c72383f60c42d67c4ede48f65a9ac5eadca53530fbcbe2d0528",
+      "bytes": 743681
+    },
+    "librcsc": {
+      "owner": "mhauskn",
+      "commit": "d2227580bdb56c4a6bee2b7f020b1bd2c52f4612",
+      "sha256": "3855dd86a13a8e60eb6d23cc2946256d146bb8b5bb8da7a3be5cfb5e5544a5d4",
+      "bytes": 1274471
+    },
+    "rcssserver": {
+      "owner": "mhauskn",
+      "commit": "82212ee4523f21038ae8263c2bb598a604a55171",
+      "sha256": "afbf496cc478670c4eef433c9d984dae82ccf280bd7af41c4545e7f12e6ad05e",
+      "bytes": 794646
+    }
+  },
+  "patch_sha256": "6f54a341e7ae2cb8afc4b3a121bbca5688ff022681a4e900eeda6ad449b432cf"
+}

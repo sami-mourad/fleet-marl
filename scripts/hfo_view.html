@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>When teammates change rank · Fleet MARL</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#123439;--pine:#006751;--muted:#476164;--line:#d6e1de;--paper:#f1f6f2;font:15px/1.45 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--paper)}
+header{background:var(--ink);color:white}
+header>div,main{max-width:1136px;padding:16px 24px;margin:auto}
+header>div,.row,.toolbar,.buttons,.key,.timing,.callhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+small,.tag{font:700 12px/1.45 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}
+small{color:#a0e2cb}
+h1,h2,p{margin:0}
+h1{margin:3px 0 0;font-size:clamp(25px,3.2vw,34px);letter-spacing:-.04em;line-height:1.18}
+h2{font-size:18px;line-height:1.3;letter-spacing:-.02em}
+p{color:var(--muted)}
+label{font-size:13px;font-weight:650;color:#daeee9}
+select,button,input{font:600 14px/1.4 system-ui,sans-serif;cursor:pointer;accent-color:var(--pine)}
+button,select{border:1px solid #a3b9b3;background:white;min-height:38px;padding:7px 12px;color:var(--ink);border-radius:7px}
+select{display:block;margin-top:4px}
+button:hover:enabled{background:#e3f2ec;border-color:#25735e}
+button:disabled{background:#f1f6f4;cursor:default;color:#607572;border-color:var(--line)}
+:focus-visible{outline:3px solid #eb9f34;outline-offset:2px}
+.toolbar,.box{background:white;border:1px solid var(--line);border-radius:13px}
+.toolbar{margin:0 0 14px;padding:10px 12px}
+.buttons{gap:6px}
+#play{background:var(--pine);color:white;border-color:var(--pine);min-width:80px}
+#play:hover{background:#054b40}
+#prev,#next{min-width:39px;padding:6px}
+#cycle{min-width:84px;text-align:center;font-weight:700;white-space:nowrap}
+#timeline{flex:1;min-width:30px}
+#time{display:block;width:100%;height:25px;margin:0}
+#strip{height:6px;border-radius:4px;margin:0 7px;display:flex;overflow:hidden;background:#d6deda}
+#strip span{flex:1}
+.columns{display:grid;grid-template-columns: .94fr 1.06fr;gap:14px}
+.box{padding:18px;min-width:0}
+#arena{display:flex;flex-direction:column;background:#103c39;color:white;border-color:#193f3e;padding:12px 14px}
+#arena h2{font-size:15px}
+#observerName{color:#ceebe2;font-size:14px}
+#field{display:block;width:100%;margin:auto;max-height:415px}
+#field text{font:700 19px system-ui,sans-serif;text-anchor:middle;fill:white}
+.key{flex-wrap:wrap;justify-content:center;font-size:13px;color:#e5f4ef;gap:4px 16px}
+.key i{display:inline-block;vertical-align:middle;margin-right:6px}
+.ring{border:2px solid #ffe17d;width:13px;height:13px;border-radius:50%}
+.link{width:22px;height:3px;background:#ffe17d}
+.ball{width:12px;height:12px;border-radius:50%;border:3px solid white;background:#102e35}
+.tag{letter-spacing:.03em;padding:4px 8px;border-radius:5px;color:#335356;background:#edf3ef;white-space:nowrap}
+.tag.active{color:#075642;background:#d5f4e8}
+.tag.reset{color:#8a4312;background:#fff1d7}
+#order{margin:11px 0 6px}
+.heading,.tracks{display:grid;grid-template-columns:minmax(78px,1fr) 1.3fr minmax(35px,.7fr) 1.3fr;text-align:center;align-items:center}
+.heading{color:var(--muted);font-size:13px;font-weight:650;border-bottom:1px solid var(--line);padding-bottom:6px}
+.heading :first-child{text-align:left}
+#before{grid-column:2}
+#after{grid-column:4}
+.tracks{margin-top:6px}
+#routes{width:100%;height:84px}
+.labels,.slots{display:grid;grid-template-rows:repeat(2,42px);align-items:center}
+.labels{font-weight:650;text-align:left}
+.labels span{font-size:13px}
+.chip{height:34px;border-radius:7px;background:var(--hue);display:flex;align-items:center;justify-content:center;gap:8px;color:white}
+.chip b{font-size:16px}
+.chip span{font-size:12px}
+.chip.missing{background:#e9eeec;color:#4f6462;font-family:ui-monospace,monospace}
+#note{background:#eef6f2;padding:9px 11px;min-height:56px;margin:7px 0 15px;border-radius:7px;color:#204b43;font-size:14px}
+#note.reset{color:#6f411b;background:#fff4df}
+.caption{color:var(--muted);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;margin-top:8px}
+th,td{border-top:1px solid var(--line);padding:6px 3px}
+th:first-child{text-align:left}
+thead{color:var(--muted);font-size:12px}
+tbody th b{display:inline-block;border-radius:5px;min-width:40px;padding:2px 5px;text-align:center;color:white;background:var(--hue);margin-right:5px}
+#roster .who{font-size:12px;color:var(--muted);font-weight:500}
+#roster .missing{font:13px ui-monospace,monospace;color:#5b706c}
+#call{margin-top:14px;padding:14px 18px}
+.callhead{margin-bottom:10px}
+#sequence{color:var(--muted);font-size:14px}
+.timing{align-items:stretch;gap:6px;justify-content:flex-start}
+.timing>div{flex:1;background:#eef4f1;min-width:0;border-radius:7px;padding:7px 10px}
+.timing b,.timing span{display:block}
+.timing span{font-size:12px;font-weight:650;color:var(--muted)}
+.timing .noops{background:#fff2d9;color:#6f411b}
+.timing .noops span{color:#86501e}
+#callout{font-size:14px;margin-top:9px}
+details{margin:12px 0 8px;color:var(--muted);font-size:14px}
+summary{color:var(--pine);font-weight:650;cursor:pointer}
+details p{margin-top:9px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:995px){
+  .toolbar{flex-wrap:wrap}
+  #timeline{min-width:220px}
+  .toolbar .jumps{flex-basis:100%;justify-content:flex-start}
+  .columns{grid-template-columns:.88fr 1.12fr}
+  .box{padding:12px}
+  .chip{gap:4px}
+  .chip b,.timing b{font-size:14px}
+  .chip span{font-size:11px}
+  .timing>div{padding:6px}
+}
+@media(max-width:825px){
+  .columns{grid-template-columns:minmax(0,1fr)}
+  #field{max-height:310px}
+  .toolbar{position:sticky;z-index:1;top:0;gap:5px;padding:7px}
+  .toolbar .jumps{justify-content:center}
+  #timeline{min-width:20px}
+  .timing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  header>div,main{padding:11px}
+  header>div{display:block}
+  label{display:flex;align-items:center;gap:8px;margin-top:10px}
+  select{margin:0;flex:1;min-width:0}
+  #cycle{min-width:65px;font-size:13px}
+  .buttons,.jumps{gap:4px}
+  button{font-size:13px;min-height:34px;padding:5px 8px}
+  #play{min-width:57px}
+  #next,#prev{min-width:32px}
+  #arena,#call{padding:10px}
+  .row{gap:4px}
+  .tag{font-size:11px}
+  .key{gap:6px 10px;font-size:12px}
+  .heading,.tracks{grid-template-columns:76px 1.4fr .5fr 1.4fr}
+  .heading,.labels span{font-size:12px}
+  .chip{height:40px;flex-direction:column;gap:0;line-height:1.2}
+  .slots,.labels{grid-template-rows:repeat(2,46px)}
+  #routes{height:92px}
+  .caption{font-size:12px}
+  .callhead{display:block}
+  #sequence{font-size:13px}
+  .timing{grid-template-columns:repeat(2,minmax(0,1fr))}
+  h2{font-size:16px}
+  table{font-size:12px}
+  th,td{padding:6px 2px}
+  #roster .who{font-size:11px}
+}
+@media(max-width:380px){.row{flex-wrap:wrap}.caption{flex-basis:100%}.key{gap:6px}#roster .who{display:block}.toolbar .jumps{flex-wrap:wrap}#timeline{order:1;flex-basis:100%}#roster th b{margin:0}}
+</style>
+</head>
+<body>
+<header><div>
+  <div><small>FLEET MARL &nbsp; / &nbsp; HALF FIELD OFFENSE &nbsp; / &nbsp; <span id="seed"></span></small>
+    <h1>When teammates change rank</h1>
+  </div>
+  <label>Observer<select id="observer"></select></label>
+</div></header>
+<main>
+<noscript>Enable local JavaScript to replay the recorded observations.</noscript>
+<div class="toolbar" role="group" aria-label="Replay controls">
+  <div class="buttons">
+    <button id="play">Play</button>
+    <button id="prev" aria-label="Previous observation" title="Previous observation">−</button>
+    <button id="next" aria-label="Next observation" title="Next observation">+</button>
+  </div>
+  <div id="timeline">
+    <input id="time" type="range" min="0" step="1" value="0" aria-label="Recorded observation">
+    <div id="strip" aria-hidden="true" title="Color of the first raw slot over time"></div>
+  </div>
+  <span id="cycle"></span>
+  <div class="buttons jumps">
+    <button id="start">Start</button>
+    <button id="first">First swap</button>
+    <button id="swap">Next swap</button>
+    <button id="terminal" title="Jump to the next terminal return">Terminal</button>
+  </div>
+</div>
+
+<div class="columns">
+  <section class="box" id="arena" aria-label="Recorded pitch">
+    <div class="row"><h2>Attacking half</h2><span id="observerName"></span></div>
+    <svg id="field" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 514" role="img">
+      <defs>
+        <pattern id="grass" width="504" height="77.7" patternUnits="userSpaceOnUse" y="62.75">
+          <rect width="504" height="77.7" fill="#21745d"/>
+          <rect width="504" height="38.85" fill="#1d6b58"/>
+        </pattern>
+        <pattern id="net" width="8" height="8" patternUnits="userSpaceOnUse">
+          <path d="M0 8V0H8" fill="none" stroke="#a6d8c1" opacity=".6" stroke-width="2"/>
+        </pattern>
+      </defs>
+      <g stroke="#b4decd" stroke-width="2.2" fill="none">
+        <rect x="248" y="45" width="104" height="18" fill="url(#net)"/>
+        <rect x="48.4" y="62.75" width="503.2" height="388.5" fill="url(#grass)"/>
+        <path d="M151 63V185H449V63M232 63V103H368V63M246 185Q300 239 354 185"/>
+        <path d="M232.3 451.25a67.7 67.7 0 0 1 135.4 0"/>
+        <circle cx="300" cy="144" r="2.5" fill="#b4decd"/>
+      </g>
+      <g id="movement"></g>
+    </svg>
+    <div class="key"><span><i class="ring"></i>Observer</span><span><i class="link"></i>Raw slot 0</span><span><i class="ball"></i>Ball</span></div>
+  </section>
+
+  <section class="box" aria-label="Identity comparison">
+    <div class="row"><h2>Raw distance order</h2><span class="tag" id="event"></span></div>
+    <div id="order" role="group" aria-label="Distance rank before and after">
+      <div class="heading"><span>Raw slot</span><span id="before"></span><span id="after"></span></div>
+      <div class="tracks">
+        <div class="labels"><span>0 · First</span><span>1 · Second</span></div>
+        <div class="slots" id="previous"></div>
+        <svg xmlns="http://www.w3.org/2000/svg" id="routes" aria-hidden="true" viewBox="0 0 100 84" preserveAspectRatio="none"></svg>
+        <div class="slots" id="current"></div>
+      </div>
+    </div>
+    <p id="note"></p>
+    <div class="row"><h2>Fixed identities</h2><span class="caption">Normalized x and y</span></div>
+    <table>
+      <caption class="sr">The observer and ball followed by teammates in fixed uniform order</caption>
+      <thead><tr><th scope="col">Identity</th><th scope="col">Client</th><th scope="col">Raw slot</th><th scope="col">x</th><th scope="col">y</th></tr></thead>
+      <tbody id="roster"></tbody>
+    </table>
+  </section>
+</div>
+
+<section class="box" id="call" aria-label="Native cycle accounting">
+  <div class="callhead"><h2 id="stepTitle">Inside one Python step</h2><span id="sequence"></span></div>
+  <div class="timing" id="stages"></div>
+  <p id="callout"></p>
+</section>
+<details>
+  <summary>Reading the trace and the reset boundary</summary>
+  <p><strong>Rank and identity</strong> are separate. The raw observation lists teammates by distance. A recurrent policy that keeps history by raw slot could attach one player's history to another. The fixed roster uses team side and uniform number for this observer and session. Client numbers come from registration. A missing report stays null.</p>
+  <p><strong>Distances</strong> beside each uniform are estimates in pitch units from this observer's full-state features. HFO scales the two axes differently. The viewer uses 31.5 units per normalized x and 37.4 per normalized y. The attack runs upward, with positive y to the right. Where labels overlap, a line points to the recorded position. Reported ranks retain their original order even if rounded distances look equal.</p>
+  <p><strong>Playback</strong> advances one recorded observation at a time. The thin strip tracks the uniform in raw slot 0. Trails follow recent observations. A swap requires two fully identified teammates trading places between consecutive cycles within a trial. No swap or trail connects across a reset. A terminal return includes the old status and refreshed features.</p>
+  <p><strong>Native events</strong> come from the client trace inside each Python call. A NOOP is a high-level no-op. A server <code>done</code> marker indicates that the server processed an end-of-cycle marker for that player. It cannot by itself prove that a particular move took effect.</p>
+</details>
+<div class="sr" id="announce" role="status"></div>
+</main>
+<script>
+"use strict";
+const data=/*TRACE*/;
+const el=id=>document.getElementById(id);
+const screenTime=el("time"), observer=el("observer");
+const colors=["#164a9c","#a53b10","#702d89"];
+const hue=u=>colors[data.roster.indexOf(u)];
+const statusName=["In game","Goal","Defense capture","Out of bounds","Out of time"];
+const uniform=u=>u===null?"null":"#"+u;
+let who, peers, frames, swaps, ends, timer;
+el("seed").textContent="Seed "+data.seed;
+for(const u of data.roster) observer.add(new Option("Uniform "+uniform(u)+" · Client "+data.owners[u],u));
+
+function continuous(a,b){
+  return Boolean(a && b && !b.status && b.cycle===a.cycle+1);
+}
+function swapped(a,b){
+  return continuous(a,b) && !a.raw_ids.includes(null) && !b.raw_ids.includes(null)
+    && a.raw_ids[0]===b.raw_ids[1] && a.raw_ids[1]===b.raw_ids[0];
+}
+function point(frame,u){
+  return u===who?frame.self:frame.players[peers.indexOf(u)];
+}
+function distance(frame,u){
+  const p=point(frame,u);
+  return !p || !frame.self?null:Math.hypot(31.5*(p[0]-frame.self[0]),37.4*(p[1]-frame.self[1]));
+}
+function slots(frame){
+  if(!frame) return '<div class="chip missing">—</div>'.repeat(2);
+  return frame.raw_ids.map(u=>{
+    if(u===null) return '<div class="chip missing">null</div>';
+    const d=distance(frame,u);
+    const value=d===null?"":'<span><span class="sr">Distance </span>'+d.toFixed(2)+'</span>';
+    return '<div class="chip" style="--hue:'+hue(u)+'"><b>'+uniform(u)+'</b>'+value+'</div>';
+  }).join("");
+}
+function ranking(index){
+  const a=frames[index-1], b=frames[index], adjacent=continuous(a,b);
+  const changed=swaps.indexOf(index);
+  el("before").textContent=a?"Cycle "+a.cycle:"Previous";
+  el("after").textContent="Cycle "+b.cycle;
+  el("previous").innerHTML=slots(a);
+  el("current").innerHTML=slots(b);
+  let routes="";
+  if(adjacent) a.raw_ids.forEach((u,i)=>{
+    const j=b.raw_ids.indexOf(u);
+    if(u===null || j<0)return;
+    const y=21+i*42, z=21+j*42;
+    routes+='<path d="M0 '+y+' C44 '+y+' 56 '+z+' 100 '+z+'" fill="none" stroke="'+hue(u)+'" stroke-width="3" vector-effect="non-scaling-stroke"/>';
+  });
+  el("routes").innerHTML=routes;
+  const tag=el("event"), note=el("note");
+  tag.className="tag";note.className="";
+  if(b.status){
+    tag.textContent="Reset";tag.classList.add("reset");note.className="reset";
+    note.textContent="The trial ended at cycle "+b.observed+". The view at "+b.cycle+" is refreshed. Do not carry player history across this boundary.";
+  }else if(b.raw_ids.includes(null)){
+    tag.textContent="Missing";
+    note.textContent=(b.ids.some(u=>u!==null)?"Only one teammate is visible.":"Neither teammate is visible.")+" Unseen teammates have no coordinates or source slot.";
+  }else if(changed>=0){
+    tag.textContent="Swap "+(changed+1)+" of "+swaps.length;tag.classList.add("active");
+    note.textContent=uniform(b.raw_ids[0])+" replaces "+uniform(a.raw_ids[0])+" in raw slot 0. A history stored by slot would now follow a different teammate.";
+  }else if(!a || a.raw_ids.includes(null)){
+    tag.textContent="First view";
+    note.textContent="Both teammates are visible. Fixed slots follow uniforms "+uniform(peers[0])+" and "+uniform(peers[1])+" regardless of distance.";
+  }else if(!adjacent){
+    tag.textContent="Cycle gap";
+    note.textContent="The observations are separated by more than one cycle. No swap is counted here.";
+  }else{
+    tag.textContent="No swap";
+    note.textContent=uniform(b.raw_ids[0])+" remains in raw slot 0. The fixed slots still belong to "+uniform(peers[0])+" and "+uniform(peers[1])+".";
+  }
+  const decimal=v=>v.toFixed(3).replace("-","−");
+  const row=(u,label,p,slot)=>{
+    const name=u===null?"Ball":'<b style="--hue:'+hue(u)+'">'+uniform(u)+'</b>';
+    const absent='<td class="missing">null</td>';
+    return '<tr><th scope="row">'+name+'<span class="who">'+label+'</span></th><td>'+(u===null?"—":data.owners[u])+'</td>'
+      +(slot===null?absent:"<td>"+slot+"</td>")+(p?p.map(v=>"<td>"+decimal(v)+"</td>").join(""):absent.repeat(2))+"</tr>";
+  };
+  el("roster").innerHTML=row(who,"Self",b.self,"—")+row(null,"",b.ball,"—")
+    +peers.map((u,i)=>row(u,"Fixed "+i,b.players[i],b.source_slots[i])).join("");
+}
+
+// The pinned offensive extractor includes padding beyond all four pitch edges.
+const project=p=>[300+7.4*37.4*p[1],257-7.4*31.5*p[0]];
+function field(index){
+  const f=frames[index];
+  const players=[who,...peers].filter(u=>point(f,u)).map(u=>({u,pos:project(point(f,u))}));
+  const ball=f.ball&&project(f.ball);
+  const notes=["Cycle "+f.cycle+" viewed by "+uniform(who)+"."];
+  let lines="", pins="", badges="";
+  const circle=([x,y],r,fill,stroke="none",w=0)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'"/>';
+  const segment=(a,b,c,w)=>'<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+  const sep=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+  const labels=[];
+  for(const {u,pos} of players){
+    const path=[pos];
+    for(let k=index;k>0 && k>index-12;k--){
+      if(!continuous(frames[k-1],frames[k]) || !point(frames[k-1],u))break;
+      path.push(project(point(frames[k-1],u)));
+    }
+    if(path.length>1){
+      const trail='<polyline points="'+path.map(p=>p.join(",")).join(" ")+'" stroke-linecap="round" stroke-linejoin="round" fill="none" ';
+      lines+=trail+'stroke="white" opacity=".6" stroke-width="6"/>'+trail+'stroke="'+hue(u)+'" stroke-width="4"/>';
+    }
+    const rank=f.raw_ids.indexOf(u);
+    if(f.self && rank===0) lines+=segment(project(f.self),pos,"#ffe17d",3);
+    notes.push(uniform(u)+(u===who?" is the observer.":" occupies raw slot "+rank+"."));
+    // Preserve exact positions with leader lines if numbered circles would overlap.
+    let label=pos;
+    search: for(const radius of [0,36,54,72,90]){
+      for(let j=0;j<12;j++){
+        const angle=(j-3)*Math.PI/6;
+        const p=[pos[0]+radius*Math.cos(angle),pos[1]+radius*Math.sin(angle)];
+        if(p[0]<22 || p[0]>578 || p[1]<22 || p[1]>492 || (ball&&sep(p,ball)<(u===who?33:27)))continue;
+        if(labels.some(q=>sep(p,q)<47))continue;
+        if(players.some(other=>u!==other.u && sep(p,other.pos)<31))continue;
+        label=p;break search;
+      }
+    }
+    labels.push(label);
+    if(label!==pos && sep(label,pos)>0){
+      pins+=segment(pos,label,"#ebfff7",2.2)+circle(pos,5,hue(u),"white",2);
+    }
+    if(u===who) badges+=circle(label,21,"none","#ffe17d",3.5);
+    badges+=circle(label,16,hue(u),"white",2)+'<text x="'+label[0]+'" y="'+(label[1]+6.5)+'">'+u+'</text>';
+  }
+  if(ball) pins+=circle(ball,8.5,"white","#123439",2.5)+circle(ball,3.5,"#123439");
+  const absent=peers.filter(u=>!point(f,u));
+  if(absent.length)notes.push("No observation for "+absent.map(uniform).join(" and ")+".");
+  el("field").setAttribute("aria-label",notes.join(" "));
+  el("movement").innerHTML=lines+pins+badges;
+}
+function call(index){
+  const f=frames[index], a=frames[index-1];
+  const stage=(name,value,cls="")=>'<div class="'+cls+'"><span>'+name+'</span><b>'+value+'</b></div>';
+  el("stepTitle").textContent=a?"Inside one Python step":"Starting observation";
+  if(!a){
+    el("sequence").textContent="Cycle "+f.cycle;
+    el("stages").innerHTML="";
+    el("callout").textContent=(f.kind==="warmup"?"Last warmup observation.":"Connection observation.")+" The first measured action comes next.";
+    return;
+  }
+  el("sequence").textContent="Step "+f.seq+" · Epoch "+f.epoch+" · Decision "+f.decision;
+  const action=({1:"TURN",5:"MOVE_TO",13:"NOOP"})[f.command[0]]||"Action "+f.command[0];
+  const status=statusName[f.status]+" ("+f.status+")";
+  let stages=stage(action,"Cycle "+a.cycle)+stage(status,"Cycle "+f.observed);
+  f.noops.forEach(([x,y],i)=>stages+=stage("NOOP "+(i+1),x+" → "+y,"noops"));
+  el("stages").innerHTML=stages+stage("Python return","Cycle "+f.cycle);
+  const done=f.done.length?"The server logged done for "+uniform(who)+" at "+(f.done.length===1?"cycle ":"cycles ")+f.done.join(", ")+".":"No matching server done marker.";
+  const detail=f.status?"The outer call kept the terminal status through three native NOOPs. Python received no intermediate views. ":
+    f.observed===a.cycle+1?"The call advanced one cycle. ":"The call advanced "+(f.observed-a.cycle)+" cycles. ";
+  el("callout").textContent=detail+done;
+}
+
+function pause(){
+  clearInterval(timer);timer=null;
+  el("play").textContent="Play";
+}
+function seek(index){
+  screenTime.value=index;
+  const f=frames[index];
+  el("cycle").textContent="Cycle "+f.cycle;
+  screenTime.setAttribute("aria-valuetext","Cycle "+f.cycle);
+  el("prev").disabled=index===0;
+  el("next").disabled=index===frames.length-1;
+  if(el("next").disabled)pause();
+  field(index);ranking(index);call(index);
+  el("announce").textContent=timer?"":"Cycle "+f.cycle+". "+el("note").textContent;
+}
+function select(initial=false){
+  pause();
+  who=+observer.value;
+  peers=data.roster.filter(u=>u!==who);
+  frames=data.views[who];
+  swaps=[];ends=[];
+  frames.forEach((f,i)=>{
+    if(swapped(frames[i-1],f))swaps.push(i);
+    if(f.status)ends.push(i);
+  });
+  el("observerName").textContent="Observer "+uniform(who);
+  el("first").disabled=el("swap").disabled=!swaps.length;
+  el("terminal").disabled=!ends.length;
+  el("strip").innerHTML=frames.map(f=>'<span style="background:'+(f.raw_ids[0]===null?"#bccbc9":hue(f.raw_ids[0]))+'"></span>').join("");
+  screenTime.max=frames.length-1;
+  seek(initial?(swaps[0]??0):+screenTime.value);
+}
+function jump(list){
+  pause();
+  seek(list.find(index=>index>+screenTime.value)??list[0]);
+}
+el("start").onclick=()=>{pause();seek(0)};
+el("prev").onclick=()=>{pause();seek(+screenTime.value-1)};
+el("next").onclick=()=>{pause();seek(+screenTime.value+1)};
+el("first").onclick=()=>{pause();seek(swaps[0])};
+el("swap").onclick=()=>jump(swaps);
+el("terminal").onclick=()=>jump(ends);
+el("play").onclick=()=>{
+  if(timer)return pause();
+  if(screenTime.value===screenTime.max)seek(0);
+  el("play").textContent="Pause";
+  timer=setInterval(()=>seek(+screenTime.value+1),230);
+};
+screenTime.oninput=()=>{pause();seek(+screenTime.value)};
+observer.onchange=()=>select();
+document.addEventListener("visibilitychange",()=>{if(document.hidden)pause()});
+select(true);
+</script>
+</body>
+</html>

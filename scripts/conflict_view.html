@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Four-agent conflicts · Fleet MARL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#183438;background:#f1f5f1;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1060px;margin:auto;padding:18px 24px}
+header{background:#123237;color:#fff}
+header>div,.line,.transport,.summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header small,.eyebrow{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase}
+header small{color:#9be3ca}
+h1{font-size:clamp(25px,4vw,34px);letter-spacing:-.045em;line-height:1.15;margin:5px 0 0}
+p{margin:6px 0 12px;color:#415a5d}
+.filters,.pair,.actions{display:grid;gap:12px;grid-template-columns:1fr 1.3fr 1fr}
+label{font-size:13px;font-weight:650;display:block}
+.filters label{color:#d5e5e2}
+select,button{width:100%;font:600 14px/1.3 system-ui,sans-serif;color:#123237;border:1px solid #94aaa6;border-radius:7px;padding:8px;background:white;cursor:pointer}
+select{margin-top:4px}
+button{width:auto;min-width:44px;min-height:40px;padding:7px 12px}
+button:enabled:hover{background:#e6f4ee}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #e9941e;outline-offset:3px}
+.transport{background:#fff;border:1px solid #d5e0db;border-radius:12px;padding:10px 14px;margin-bottom:14px}
+#play{background:#09624f;color:#fff;border-color:#09624f;min-width:82px}
+#play:hover{background:#104c40}
+input{flex:1;min-width:40px;accent-color:#09624f;cursor:pointer}
+#tick{min-width:98px;text-align:center;font-weight:700}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{background:white;padding:16px;border-radius:14px;border:1px solid #d5e0db;box-shadow:0 3px 8px #15373706}
+.line{position:relative}
+.line label{flex:1;min-width:0}
+.eyebrow{display:block;color:#146752}
+.end{position:absolute;right:0;top:0;font-size:13px;font-weight:600;color:#496161}
+svg{display:block;width:100%;max-height:clamp(265px,39vh,385px);margin:10px auto;border-radius:9px;background:#28494c}
+svg text{font:700 14px system-ui,sans-serif;text-anchor:middle}
+.actions{grid-template-columns:repeat(4,1fr);gap:4px;text-align:center;font-size:13px;font-weight:600}
+.actions b{display:block;border-bottom:2px solid currentColor;margin-bottom:4px}
+.stuck{color:#972d10}
+.summary{font-size:14px;border-top:1px solid #d9e4dd;margin-top:14px;padding-top:12px;gap:7px;justify-content:flex-start;flex-wrap:wrap}
+.summary b{padding:4px 8px;border-radius:5px;background:#faeadc;color:#813917}
+.summary b.ok{background:#d9f2e6;color:#095244}
+.totals{font-size:13px;color:#48605f;margin-top:6px}
+footer{font-size:14px;padding-top:10px}
+footer p{margin:4px 0}
+@media(max-width:860px){
+  header>div{display:block}
+  .filters{margin-top:12px}
+  article{padding:12px}
+  .actions{grid-template-columns:repeat(2,1fr)}
+  .actions b{display:inline-block;border:none;margin:0 6px 0 0}
+}
+@media(max-width:680px){
+  main,header>div{padding:12px}
+  .pair{grid-template-columns:minmax(0,1fr)}
+  .filters{grid-template-columns:1fr 1fr;gap:6px}
+  .filters label:nth-child(2){grid-area:2/1/3/3}
+  .transport{flex-wrap:wrap;gap:6px;position:sticky;top:0;z-index:1}
+  input{order:1;flex-basis:100%}
+  .actions{grid-template-columns:repeat(2,1fr)}
+  #tick{min-width:0}
+}
+@media print{body,header{background:white;color:#183438}.filters label{color:inherit}.transport button,input{display:none}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div>
+  <div><small>Fleet MARL &nbsp; / &nbsp; Conflict replay</small><h1>Who yields first?</h1></div>
+  <div class="filters">
+    <label>Family<select id="family"><option value="crossing">Crossing</option><option value="pocket">Pocket</option></select></label>
+    <label>Orientation<select id="orientation"></select></label>
+    <label>Training seed<select id="seed"></select></label>
+  </div>
+</div></header>
+<main>
+<noscript>Enable JavaScript to inspect the recorded trajectories offline.</noscript>
+<p id="question"></p>
+<div class="transport" role="group" aria-label="Synchronized replay">
+  <button id="play">Play</button>
+  <button id="prev" aria-label="Previous tick" title="Previous tick">−</button>
+  <button id="next" aria-label="Next tick" title="Next tick">+</button>
+  <input type="range" id="time" min="0" value="0" step="1" aria-label="Replay tick">
+  <span id="tick"></span>
+</div>
+<div class="pair"></div>
+<template id="card">
+  <article>
+    <div class="line">
+      <label><span class="eyebrow"></span><select>
+        <option value="control-512">Baseline · 512 updates</option>
+        <option value="control-1200">Baseline · 1,200 updates</option>
+        <option value="anchor-1200">Anchor · 1,200 updates</option>
+        <option value="anchor-2400">Anchor · 2,400 updates</option>
+        <option value="witness">Witness · joint plan</option>
+      </select></label>
+      <span class="end"></span>
+    </div>
+    <svg role="img" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div class="actions"></div>
+    <div class="summary"></div>
+    <div class="totals"></div>
+  </article>
+</template>
+<footer>
+  <p><strong>Reading the map</strong> &nbsp; Circles move toward matching square goals. A check marks arrival and retirement. Gold marks the junction. A red ring indicates a blocked move.</p>
+  <p>The pair is A and B. The team includes C and D. Final counts cover the whole episode. Shorter traces hold their final frame. A wait is a chosen stay. A blocked move leaves the agent in place.</p>
+  <p>Both policies use local observations and memory. The witness is a scripted joint plan that shows a solution exists. It is independent of the training seed.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const data=/*TRACES*/;
+const el=id=>document.getElementById(id);
+const colors=["#095eb1","#b44013","#097156","#7040a0"];
+const names=["wait","up","down","left","right"], arrows=["","↑","↓","←","→"];
+const size=data.size, units=size*36;
+const row=n=>Math.floor(n/size), col=n=>n%size;
+const x=n=>col(n)*36+18, y=n=>row(n)*36+18;
+const place=n=>"row "+(row(n)+1)+", column "+(col(n)+1);
+const clock=el("time");
+let timer, board;
+for(const key of Object.keys(data.maps)){
+  if(!key.startsWith("crossing-")) continue;
+  const suffix=key.slice("crossing-".length);
+  const label=suffix.replace("mirror-","Mirrored · ").replace(/r([0-9]+)/,"$1°");
+  el("orientation").add(new Option(label,suffix));
+}
+for(const seed of Object.keys(data.runs)) el("seed").add(new Option(seed,seed));
+const panels=["anchor-1200","witness"].map((choice,i)=>{
+  const pane=el("card").content.firstElementChild.cloneNode(true);
+  const get=selector=>pane.querySelector(selector);
+  const title="Trace "+(i+1);
+  pane.setAttribute("aria-label",title);
+  get(".eyebrow").textContent=title;
+  get("select").value=choice;
+  get("svg").setAttribute("viewBox","0 0 "+units+" "+units);
+  document.querySelector(".pair").append(pane);
+  return {get};
+});
+function selectTraces(){
+  pause();
+  const family=el("family").value;
+  el("question").textContent=family==="crossing"
+    ?"A and B approach the same junction. Can they take turns entering the crossing?"
+    :"A and B need to pass in a narrow corridor. Can one step away from its goal into the side pocket?";
+  const key=family+"-"+el("orientation").value;
+  board=data.maps[key];
+  for(const panel of panels){
+    const choice=panel.get("select").value;
+    const source=choice==="witness"?data.witness:data.runs[el("seed").value][choice];
+    const trace=panel.trace=source[key];
+    const count=a=>a.filter(t=>t!==null).length;
+    const pair=count(trace.arrivals.slice(0,2)), team=count(trace.arrivals);
+    const badge=(name,n,d)=>'<b class="'+(n===d?"ok":"")+'">'+name+" "+n+"/"+d+"</b>";
+    panel.get(".summary").innerHTML="<strong>Final arrivals</strong>"+badge("Pair",pair,2)+badge("Team",team,4);
+    panel.get(".totals").textContent="A + B combined · "+trace.waits+" waits · "+trace.blocked+" blocked moves";
+  }
+  clock.max=Math.max(...panels.map(p=>p.trace.moves.length));
+  seek(0);
+}
+function draw({get,trace},time){
+  const t=Math.min(time,trace.moves.length);
+  let map="",agents="",events="";
+  const description=["Tick "+t+". Gold junction at "+place(board.junction)+"."];
+  if(board.pocket!==null) description.push("Pocket at "+place(board.pocket)+".");
+  for(let n=0;n<size*size;n++){
+    const fill=n===board.junction?"#f8cf75":board.open.includes(n)?"#f7faf6":"#34585b";
+    map+='<rect x="'+(x(n)-17)+'" y="'+(y(n)-17)+'" width="34" height="34" rx="4" fill="'+fill+'"/>';
+  }
+  board.goals.forEach((goal,i)=>{
+    const label="ABCD"[i], color=colors[i], at=trace.path[t][i], arrival=trace.arrivals[i];
+    const done=arrival!==null && arrival<=t;
+    const move=t?trace.moves[t-1][i]:0;
+    const blocked=!done && move!==0 && at===trace.path[t-1][i];
+    const text=(p,s,c)=>'<text x="'+x(p)+'" y="'+(y(p)+5)+'" fill="'+c+'">'+s+'</text>';
+    map+='<rect x="'+(x(goal)-14)+'" y="'+(y(goal)-14)+'" width="28" height="28" rx="4" fill="'+(done?color:"white")+'" stroke="'+color+'" stroke-width="2.5"/>';
+    map+=text(goal,done?label+"✓":label,done?"white":color);
+    if(!done){
+      if(blocked) agents+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="16" fill="none" stroke="#ab2908" stroke-width="2" stroke-dasharray="4 2"/>';
+      agents+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="12" fill="'+color+'"/>'+text(at,label,"white");
+    }
+    const result=done?"Arrived "+arrival:!t?"Start":blocked?"Blocked":move?"Moved":"Wait";
+    const command=t && (!done || t===arrival)?names[move]:"";
+    const info=label+" at "+place(at)+", goal at "+place(goal)+". "+command+" "+result+".";
+    description.push(info);
+    events+='<div title="'+info+'" class="'+(blocked?"stuck":"")+'"><b style="color:'+color+'">'+label+'</b>'+(command?arrows[move]+" ":"")+result+"</div>";
+  });
+  get("svg").innerHTML=map+agents;
+  get("svg").setAttribute("aria-label",description.join(" "));
+  get(".actions").innerHTML=events;
+  get(".end").textContent=t===trace.moves.length?(trace.arrivals.includes(null)?"Timeout":"Complete")+" · "+t:"Tick "+t;
+}
+function seek(t){
+  clock.value=t;
+  el("tick").textContent="Tick "+t+" / "+clock.max;
+  el("prev").disabled=t===0;
+  el("next").disabled=t===+clock.max;
+  panels.forEach(p=>draw(p,t));
+  if(t===+clock.max) pause();
+}
+function pause(){
+  clearInterval(timer);
+  timer=null;
+  el("play").textContent="Play";
+}
+el("play").onclick=()=>{
+  if(timer) return pause();
+  if(clock.value===clock.max) seek(0);
+  el("play").textContent="Pause";
+  timer=setInterval(()=>seek(+clock.value+1),650);
+};
+el("prev").onclick=()=>{pause();seek(+clock.value-1)};
+el("next").onclick=()=>{pause();seek(+clock.value+1)};
+clock.oninput=()=>{pause();seek(+clock.value)};
+document.querySelectorAll("select").forEach(s=>s.onchange=selectTraces);
+document.addEventListener("visibilitychange",()=>{if(document.hidden) pause()});
+selectTraces();
+</script>
+</body>
+</html>

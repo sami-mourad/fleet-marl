@@ -1,0 +1,40 @@
+name: Fleet MARL controls
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      FLEET_TEST_RAY: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      RAY_USAGE_STATS_ENABLED: "0"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the Linux CPU environment
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
+          python -m pip install -r requirements-linux-cpu.lock
+          python -m pip check
+      - name: Verify original controls and integrity boundaries
+        run: |
+          ruff check .
+          ruff format --check .
+          python -B verify.py
+          python -I -B tools/check_preview.py
+          python -m pytest -q
+      - name: Exercise the CLI and a real recovery
+        run: |
+          python -m fleetbench train runs/control --updates 39
+          python -m fleetbench train runs/resumed --updates 39 --resume runs/control/checkpoint-37.pt
+          python -m fleetbench verify runs/resumed --against runs/control
+          python -m fleetbench bench runs/paired --arms L P PS R RS --updates 4 --warmup 1
+          python -m fleetbench verify runs/paired

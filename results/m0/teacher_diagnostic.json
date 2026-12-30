@@ -1,0 +1,335 @@
+[
+  {
+    "stage": 0,
+    "failures": 10,
+    "failed_static_last_4": 10,
+    "active_labels": 867,
+    "distinct_observations": 272,
+    "conflicting_observations": 0,
+    "minimum_exact_frame_errors": 0,
+    "cases": [
+      {
+        "seed": 1000,
+        "success": false,
+        "stationary_tail": 15
+      },
+      {
+        "seed": 1001,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1002,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1003,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1004,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1005,
+        "success": false,
+        "stationary_tail": 17
+      },
+      {
+        "seed": 1006,
+        "success": false,
+        "stationary_tail": 17
+      },
+      {
+        "seed": 1007,
+        "success": false,
+        "stationary_tail": 14
+      },
+      {
+        "seed": 1008,
+        "success": false,
+        "stationary_tail": 13
+      },
+      {
+        "seed": 1009,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1010,
+        "success": false,
+        "stationary_tail": 18
+      },
+      {
+        "seed": 1011,
+        "success": false,
+        "stationary_tail": 19
+      },
+      {
+        "seed": 1012,
+        "success": false,
+        "stationary_tail": 17
+      },
+      {
+        "seed": 1013,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1014,
+        "success": false,
+        "stationary_tail": 12
+      },
+      {
+        "seed": 1015,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1016,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1017,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1018,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1019,
+        "success": false,
+        "stationary_tail": 14
+      }
+    ]
+  },
+  {
+    "stage": 1,
+    "failures": 10,
+    "failed_static_last_4": 10,
+    "active_labels": 889,
+    "distinct_observations": 394,
+    "conflicting_observations": 1,
+    "minimum_exact_frame_errors": 2,
+    "cases": [
+      {
+        "seed": 1000,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1001,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1002,
+        "success": false,
+        "stationary_tail": 15
+      },
+      {
+        "seed": 1003,
+        "success": false,
+        "stationary_tail": 18
+      },
+      {
+        "seed": 1004,
+        "success": false,
+        "stationary_tail": 18
+      },
+      {
+        "seed": 1005,
+        "success": false,
+        "stationary_tail": 16
+      },
+      {
+        "seed": 1006,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1007,
+        "success": false,
+        "stationary_tail": 13
+      },
+      {
+        "seed": 1008,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1009,
+        "success": false,
+        "stationary_tail": 13
+      },
+      {
+        "seed": 1010,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1011,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1012,
+        "success": false,
+        "stationary_tail": 15
+      },
+      {
+        "seed": 1013,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1014,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1015,
+        "success": false,
+        "stationary_tail": 22
+      },
+      {
+        "seed": 1016,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1017,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1018,
+        "success": false,
+        "stationary_tail": 16
+      },
+      {
+        "seed": 1019,
+        "success": false,
+        "stationary_tail": 16
+      }
+    ]
+  },
+  {
+    "stage": 2,
+    "failures": 7,
+    "failed_static_last_4": 7,
+    "active_labels": 793,
+    "distinct_observations": 400,
+    "conflicting_observations": 2,
+    "minimum_exact_frame_errors": 2,
+    "cases": [
+      {
+        "seed": 1000,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1001,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1002,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1003,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1004,
+        "success": false,
+        "stationary_tail": 18
+      },
+      {
+        "seed": 1005,
+        "success": false,
+        "stationary_tail": 18
+      },
+      {
+        "seed": 1006,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1007,
+        "success": false,
+        "stationary_tail": 11
+      },
+      {
+        "seed": 1008,
+        "success": false,
+        "stationary_tail": 12
+      },
+      {
+        "seed": 1009,
+        "success": false,
+        "stationary_tail": 12
+      },
+      {
+        "seed": 1010,
+        "success": false,
+        "stationary_tail": 18
+      },
+      {
+        "seed": 1011,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1012,
+        "success": false,
+        "stationary_tail": 16
+      },
+      {
+        "seed": 1013,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1014,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1015,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1016,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1017,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1018,
+        "success": true,
+        "stationary_tail": 0
+      },
+      {
+        "seed": 1019,
+        "success": true,
+        "stationary_tail": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="655" viewBox="0 0 1060 655" role="img" aria-labelledby="title desc">
+<title id="title">Shaped QMIX data and bootstrap interventions</title>
+<desc id="desc">Holding replay fixed failed to preserve team completion. Paired comparisons show a continuation penalty for arriving larger than the immediate reward.</desc>
+<rect width="1060" height="655" rx="14" fill="#f4f6f1"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="40" y="39" font-size="14" font-weight="bold" fill="#006a55" text-anchor="start">FLEET MARL    /    CPU ABLATIONS    /    PRE-M2</text>
+<text x="40" y="82" font-size="32" font-weight="bold" fill="#172f35" text-anchor="start">The learned target favors waiting over finishing</text>
+<text x="40" y="114" font-size="16" font-weight="normal" fill="#455f64" text-anchor="start">All branches start at the same shaped QMIX checkpoints. Only the last row below changes the objective.</text>
+<rect x="26" y="138" width="1008" height="390" rx="12" fill="white"/>
+<text x="45" y="174" font-size="20" font-weight="bold" fill="#172f35" text-anchor="start">Team completions over training</text>
+<text x="45" y="200" font-size="14" font-weight="normal" fill="#455f64" text-anchor="start">Per 300 evaluations  ·  seeds 10–12</text>
+<path d="M88 417.0 L530 417.0" stroke="#d7e2df" stroke-width="1"/>
+<text x="76" y="422.0" font-size="13" font-weight="normal" fill="#455f64" text-anchor="end">0</text>
+<path d="M88 369.0 L530 369.0" stroke="#d7e2df" stroke-width="1"/>
+<text x="76" y="374.0" font-size="13" font-weight="normal" fill="#455f64" text-anchor="end">25</text>
+<path d="M88 321.0 L530 321.0" stroke="#d7e2df" stroke-width="1"/>
+<text x="76" y="326.0" font-size="13" font-weight="normal" fill="#455f64" text-anchor="end">50</text>
+<path d="M88 273.0 L530 273.0" stroke="#d7e2df" stroke-width="1"/>
+<text x="76" y="278.0" font-size="13" font-weight="normal" fill="#455f64" text-anchor="end">75</text>
+<path d="M88 225.0 L530 225.0" stroke="#d7e2df" stroke-width="1"/>
+<text x="76" y="230.0" font-size="13" font-weight="normal" fill="#455f64" text-anchor="end">100</text>
+<text x="88.0" y="438" font-size="13" font-weight="normal" fill="#455f64" text-anchor="middle">512</text>
+<text x="144.53488372093022" y="438" font-size="13" font-weight="normal" fill="#455f64" text-anchor="middle">600</text>
+<text x="221.62790697674419" y="438" font-size="13" font-weight="normal" fill="#455f64" text-anchor="middle">720</text>
+<text x="375.8139534883721" y="438" font-size="13" font-weight="normal" fill="#455f64" text-anchor="middle">960</text>
+<text x="530.0" y="438" font-size="13" font-weight="normal" fill="#455f64" text-anchor="middle">1200</text>
+<polyline points="88.0,246.12 113.69767441860465,290.28 144.53488372093022,338.28 172.80232558139534,409.32 195.93023255813955,415.08 221.62790697674419,417.0 252.46511627906978,415.08 375.8139534883721,417.0 530.0,417.0" stroke="#a13a21" stroke-width="3" fill="none"/>
+<circle cx="88.0" cy="246.12" r="3.4" fill="#a13a21"/>
+<circle cx="113.69767441860465" cy="290.28" r="3.4" fill="#a13a21"/>
+<circle cx="144.53488372093022" cy="338.28" r="3.4" fill="#a13a21"/>
+<circle cx="172.80232558139534" cy="409.32" r="3.4" fill="#a13a21"/>
+<circle cx="195.93023255813955" cy="415.08" r="3.4" fill="#a13a21"/>
+<circle cx="221.62790697674419" cy="417.0" r="3.4" fill="#a13a21"/>
+<circle cx="252.46511627906978" cy="415.08" r="3.4" fill="#a13a21"/>
+<circle cx="375.8139534883721" cy="417.0" r="3.4" fill="#a13a21"/>
+<circle cx="530.0" cy="417.0" r="3.4" fill="#a13a21"/>
+<path d="M59 460 L80 460" stroke="#a13a21" stroke-width="3"/>
+<text x="87" y="465" font-size="13" font-weight="bold" fill="#a13a21" text-anchor="start">Original</text>
+<polyline points="88.0,246.12 113.69767441860465,305.64 144.53488372093022,357.48 172.80232558139534,409.32 195.93023255813955,417.0 221.62790697674419,417.0 252.46511627906978,417.0 375.8139534883721,417.0 530.0,417.0" stroke="#2959ae" stroke-width="3" fill="none" stroke-dasharray="4 5"/>
+<circle cx="88.0" cy="246.12" r="3.4" fill="#2959ae"/>
+<circle cx="113.69767441860465" cy="305.64" r="3.4" fill="#2959ae"/>
+<circle cx="144.53488372093022" cy="357.48" r="3.4" fill="#2959ae"/>
+<circle cx="172.80232558139534" cy="409.32" r="3.4" fill="#2959ae"/>
+<circle cx="195.93023255813955" cy="417.0" r="3.4" fill="#2959ae"/>
+<circle cx="221.62790697674419" cy="417.0" r="3.4" fill="#2959ae"/>
+<circle cx="252.46511627906978" cy="417.0" r="3.4" fill="#2959ae"/>
+<circle cx="375.8139534883721" cy="417.0" r="3.4" fill="#2959ae"/>
+<circle cx="530.0" cy="417.0" r="3.4" fill="#2959ae"/>
+<path d="M184 460 L205 460" stroke="#2959ae" stroke-width="3"/>
+<text x="212" y="465" font-size="13" font-weight="bold" fill="#2959ae" text-anchor="start">Frozen replay</text>
+<polyline points="88.0,246.12 113.69767441860465,294.12 144.53488372093022,330.6 172.80232558139534,349.8 195.93023255813955,334.44 221.62790697674419,359.4 252.46511627906978,328.68 375.8139534883721,321.0 530.0,351.72" stroke="#006a55" stroke-width="3" fill="none"/>
+<circle cx="88.0" cy="246.12" r="3.4" fill="#006a55"/>
+<circle cx="113.69767441860465" cy="294.12" r="3.4" fill="#006a55"/>
+<circle cx="144.53488372093022" cy="330.6" r="3.4" fill="#006a55"/>
+<circle cx="172.80232558139534" cy="349.8" r="3.4" fill="#006a55"/>
+<circle cx="195.93023255813955" cy="334.44" r="3.4" fill="#006a55"/>
+<circle cx="221.62790697674419" cy="359.4" r="3.4" fill="#006a55"/>
+<circle cx="252.46511627906978" cy="328.68" r="3.4" fill="#006a55"/>
+<circle cx="375.8139534883721" cy="321.0" r="3.4" fill="#006a55"/>
+<circle cx="530.0" cy="351.72" r="3.4" fill="#006a55"/>
+<path d="M357 460 L378 460" stroke="#006a55" stroke-width="3"/>
+<text x="385" y="465" font-size="13" font-weight="bold" fill="#006a55" text-anchor="start">Frozen target¹</text>
+<text x="51" y="497" font-size="13" font-weight="normal" fill="#455f64" text-anchor="start">¹ Same control experience. All 34 final wins came from one seed.</text>
+<path d="M559 164 L559 498" stroke="#d7e2df" stroke-width="1"/>
+<text x="582" y="174" font-size="20" font-weight="bold" fill="#172f35" text-anchor="start">Finish minus wait at 1,200 updates</text>
+<text x="582" y="200" font-size="14" font-weight="normal" fill="#455f64" text-anchor="start">Mean over 256 matched starts × six fits</text>
+<text x="582" y="260" font-size="14" font-weight="bold" fill="#172f35" text-anchor="start">Immediate</text>
+<path d="M849 254 L925.6187500295928 254" stroke="#006a55" stroke-width="23"/>
+<text x="1008" y="260" font-size="15" font-weight="bold" fill="#006a55" text-anchor="end">+0.374</text>
+<text x="582" y="322" font-size="14" font-weight="bold" fill="#172f35" text-anchor="start">Future value</text>
+<path d="M849 316 L709.2906520755496 316" stroke="#a13a21" stroke-width="23"/>
+<text x="1008" y="322" font-size="15" font-weight="bold" fill="#a13a21" text-anchor="end">-0.682</text>
+<text x="582" y="384" font-size="14" font-weight="bold" fill="#172f35" text-anchor="start">Total target</text>
+<path d="M849 378 L785.9094021051424 378" stroke="#a13a21" stroke-width="23"/>
+<text x="1008" y="384" font-size="15" font-weight="bold" fill="#a13a21" text-anchor="end">-0.308</text>
+<path d="M849 223 L849 406" stroke="#90a6a3" stroke-width="1.6"/>
+<text x="583" y="442" font-size="15" font-weight="bold" fill="#172f35" text-anchor="start">Waiting had the higher target in 1,534 / 1,536 pairs.</text>
+<text x="583" y="469" font-size="14" font-weight="normal" fill="#455f64" text-anchor="start">The other three agents waited in both cases.</text>
+<text x="583" y="493" font-size="14" font-weight="normal" fill="#455f64" text-anchor="start">These are model predictions on the training map.</text>
+<text x="40" y="568" font-size="18" font-weight="bold" fill="#172f35" text-anchor="start">Same recorded inputs, reduced bootstrap</text>
+<text x="40" y="597" font-size="15" font-weight="normal" fill="#455f64" text-anchor="start">Team completions at 1,200 updates from 300 validation evaluations, with the same progress rewards.</text>
+<text x="40" y="633" font-size="18" font-weight="bold" fill="#a13a21" text-anchor="start">Full bootstrap     0 / 300</text>
+<text x="365" y="633" font-size="18" font-weight="bold" fill="#006a55" text-anchor="start">Half bootstrap     126 / 300</text>
+<text x="696" y="633" font-size="18" font-weight="bold" fill="#006a55" text-anchor="start">No bootstrap     119 / 300</text>
+</g></svg>

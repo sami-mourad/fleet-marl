@@ -1,0 +1,13 @@
+panel,actuation,start_distance_m,starts,timed,clean
+paced,passive,mixed,48,48,11
+unpaced,passive,2.05,48,47,1
+unpaced,passive,2.6,48,47,16
+unpaced,passive,3.15,48,48,33
+paced,brake,mixed,48,48,31
+unpaced,brake,2.05,48,48,17
+unpaced,brake,2.6,48,47,36
+unpaced,brake,3.15,48,48,40
+paced,feedback,mixed,48,48,35
+unpaced,feedback,2.05,48,47,17
+unpaced,feedback,2.6,48,48,45
+unpaced,feedback,3.15,48,48,45

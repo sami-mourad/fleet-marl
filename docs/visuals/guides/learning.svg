@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="491" viewBox="0 0 1160 491" role="img" aria-labelledby="title description" font-family="DejaVu Sans, Arial, sans-serif">
+<title id="title">Local action selection, joint credit assignment</title><desc id="description">A shared recurrent agent maps a patch and its previous action to five utilities. The training mixer combines active utilities with global state. The retirement-aware variant learns a correction to a route baseline.</desc>
+<rect x="1" y="1" width="1158" height="489" rx="18" fill="#0b1929" stroke="#0b1929" stroke-width="1.5"/>
+<text x="35" y="37" font-size="16" fill="#54e0bf" font-weight="700" text-anchor="start">FLEET MARL    /    LEARNING</text>
+<text x="34" y="82" font-size="32" fill="#f5faff" font-weight="700" text-anchor="start">Local action selection, joint credit assignment</text>
+<text x="35" y="126" font-size="16" fill="#87c5ff" font-weight="700" text-anchor="start">EXECUTION    /    PER AGENT</text>
+<rect x="34" y="144" width="265" height="96" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="166.5" y="182" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="middle">Local inputs</text>
+<text x="166.5" y="215" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">5 × 5 patch + last action</text>
+<rect x="343" y="144" width="205" height="96" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="445.5" y="182" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="middle">Shared GRU</text>
+<text x="445.5" y="215" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">32 hidden units</text>
+<rect x="592" y="144" width="235" height="96" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="709.5" y="182" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="middle">Five utilities</text>
+<text x="709.5" y="215" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Wait or move</text>
+<rect x="871" y="144" width="255" height="96" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="998.5" y="182" font-size="21" fill="#87c5ff" font-weight="700" text-anchor="middle">Greedy action</text>
+<text x="998.5" y="215" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Apply legal mask¹</text>
+<polyline points="306,192 335,192" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="327,186 335,192 327,198" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="555,192 584,192" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="576,186 584,192 576,198" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="834,192 863,192" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="855,186 863,192 855,198" stroke="#87c5ff" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="284" font-size="16" fill="#54e0bf" font-weight="700" text-anchor="start">TRAINING    /    CENTRALIZED MIXER</text>
+<polyline points="709,248 709,291" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="703,283 709,291 715,283" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="34" y="301" width="323" height="96" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="195.5" y="339" font-size="21" fill="#54e0bf" font-weight="700" text-anchor="middle">Global state</text>
+<text x="195.5" y="372" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Board, goals, agents, mask</text>
+<rect x="401" y="301" width="426" height="96" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="614.0" y="339" font-size="21" fill="#54e0bf" font-weight="700" text-anchor="middle">Monotonic team value</text>
+<text x="614.0" y="372" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Mix utilities of active agents only</text>
+<rect x="871" y="301" width="255" height="96" rx="14" fill="#132940" stroke="#334c65" stroke-width="1.5"/>
+<text x="998.5" y="339" font-size="21" fill="#54e0bf" font-weight="700" text-anchor="middle">One-step target</text>
+<text x="998.5" y="372" font-size="18" fill="#f5faff" font-weight="400" text-anchor="middle">Double-Q + Huber loss</text>
+<polyline points="364,349 393,349" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="385,343 393,349 385,355" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="834,349 863,349" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="855,343 863,349 855,355" stroke="#54e0bf" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="35,427 1125,427" stroke="#334c65" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="44" cy="458" r="6" fill="#54e0bf"/>
+<text x="64" y="465" font-size="19" fill="#f5faff" font-weight="400" text-anchor="start">¹ Masked policy shown. The retirement study adds a learned correction to a training-only route baseline.</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 548" role="img" aria-labelledby="t d">
+<title id="t">Clean yields and ordinary navigation on POGEMA</title>
+<desc id="d">Six paired training seeds. QMIX led VDN in each pair. An exploratory additive model with a state value narrowed the gap.</desc>
+<g font-family="DejaVu Sans, sans-serif" fill="#142f39">
+<rect x="0" y="0" width="1100.00" height="548" rx="16" fill="#f5f8f8"/>
+<text x="36" y="40" font-size="15" font-weight="700" fill="#08695f" text-anchor="start">M3    /    POGEMA     •     2,912 UPDATES PER FIT</text>
+<text x="36" y="84" font-size="31" font-weight="700" fill="#142f39" text-anchor="start">How often did a team finish with a clean pass?</text>
+<text x="36" y="119" font-size="19" font-weight="400" fill="#48616a" text-anchor="start">Eight new layouts × eight orientations per seed. Higher counts are better.</text>
+<text x="260" y="169" font-size="17" font-weight="700" fill="#142f39" text-anchor="start">Clean yields by training seed</text>
+<text x="782" y="169" font-size="17" font-weight="700" fill="#142f39" text-anchor="middle">Total</text>
+<text x="975" y="169" font-size="17" font-weight="700" fill="#142f39" text-anchor="middle">Validation</text>
+<text x="36" y="200" font-size="15" font-weight="400" fill="#48616a" text-anchor="start">Training method</text>
+<text x="294" y="200" font-size="16" font-weight="700" fill="#48616a" text-anchor="middle">16</text>
+<text x="370" y="200" font-size="16" font-weight="700" fill="#48616a" text-anchor="middle">17</text>
+<text x="446" y="200" font-size="16" font-weight="700" fill="#48616a" text-anchor="middle">18</text>
+<text x="522" y="200" font-size="16" font-weight="700" fill="#48616a" text-anchor="middle">19</text>
+<text x="598" y="200" font-size="16" font-weight="700" fill="#48616a" text-anchor="middle">20</text>
+<text x="674" y="200" font-size="16" font-weight="700" fill="#48616a" text-anchor="middle">21</text>
+<text x="782" y="200" font-size="15" font-weight="400" fill="#48616a" text-anchor="middle">out of 384</text>
+<text x="975" y="200" font-size="15" font-weight="400" fill="#48616a" text-anchor="middle">teams out of 600</text>
+<rect x="26" y="215" width="1048.00" height="68" rx="8" fill="white"/>
+<rect x="26" y="215" width="6.00" height="68" rx="3" fill="#08695f"/>
+<text x="46" y="255" font-size="18" font-weight="700" fill="#08695f" text-anchor="start">QMIX</text>
+<text x="294" y="247" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">11</text>
+<rect x="264" y="260" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="264" y="260" width="10.31" height="7" rx="2" fill="#08695f"/>
+<text x="370" y="247" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">5</text>
+<rect x="340" y="260" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="340" y="260" width="4.69" height="7" rx="2" fill="#08695f"/>
+<text x="446" y="247" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">28</text>
+<rect x="416" y="260" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="416" y="260" width="26.25" height="7" rx="2" fill="#08695f"/>
+<text x="522" y="247" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">12</text>
+<rect x="492" y="260" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="492" y="260" width="11.25" height="7" rx="2" fill="#08695f"/>
+<text x="598" y="247" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">1</text>
+<rect x="568" y="260" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="568" y="260" width="0.94" height="7" rx="2" fill="#08695f"/>
+<text x="674" y="247" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">8</text>
+<rect x="644" y="260" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="644" y="260" width="7.50" height="7" rx="2" fill="#08695f"/>
+<text x="782" y="246" font-size="24" font-weight="700" fill="#08695f" text-anchor="middle">65</text>
+<text x="782" y="268" font-size="15" font-weight="400" fill="#48616a" text-anchor="middle">16.93%</text>
+<text x="975" y="256" font-size="23" font-weight="700" fill="#142f39" text-anchor="middle">560</text>
+<rect x="26" y="291" width="1048.00" height="68" rx="8" fill="white"/>
+<rect x="26" y="291" width="6.00" height="68" rx="3" fill="#b24127"/>
+<text x="46" y="331" font-size="18" font-weight="700" fill="#b24127" text-anchor="start">VDN</text>
+<text x="294" y="323" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">1</text>
+<rect x="264" y="336" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="264" y="336" width="0.94" height="7" rx="2" fill="#b24127"/>
+<text x="370" y="323" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">0</text>
+<rect x="340" y="336" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<text x="446" y="323" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">0</text>
+<rect x="416" y="336" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<text x="522" y="323" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">0</text>
+<rect x="492" y="336" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<text x="598" y="323" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">0</text>
+<rect x="568" y="336" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<text x="674" y="323" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">0</text>
+<rect x="644" y="336" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<text x="782" y="322" font-size="24" font-weight="700" fill="#b24127" text-anchor="middle">1</text>
+<text x="782" y="344" font-size="15" font-weight="400" fill="#48616a" text-anchor="middle">0.26%</text>
+<text x="975" y="332" font-size="23" font-weight="700" fill="#142f39" text-anchor="middle">11</text>
+<rect x="26" y="367" width="1048.00" height="68" rx="8" fill="white"/>
+<rect x="26" y="367" width="6.00" height="68" rx="3" fill="#4f49a4"/>
+<text x="46" y="407" font-size="18" font-weight="700" fill="#4f49a4" text-anchor="start">Sum + state value</text>
+<text x="294" y="399" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">15</text>
+<rect x="264" y="412" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="264" y="412" width="14.06" height="7" rx="2" fill="#4f49a4"/>
+<text x="370" y="399" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">5</text>
+<rect x="340" y="412" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="340" y="412" width="4.69" height="7" rx="2" fill="#4f49a4"/>
+<text x="446" y="399" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">16</text>
+<rect x="416" y="412" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="416" y="412" width="15.00" height="7" rx="2" fill="#4f49a4"/>
+<text x="522" y="399" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">8</text>
+<rect x="492" y="412" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="492" y="412" width="7.50" height="7" rx="2" fill="#4f49a4"/>
+<text x="598" y="399" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">2</text>
+<rect x="568" y="412" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="568" y="412" width="1.88" height="7" rx="2" fill="#4f49a4"/>
+<text x="674" y="399" font-size="21" font-weight="700" fill="#142f39" text-anchor="middle">10</text>
+<rect x="644" y="412" width="60.00" height="7" rx="2" fill="#e4eaea"/>
+<rect x="644" y="412" width="9.38" height="7" rx="2" fill="#4f49a4"/>
+<text x="782" y="398" font-size="24" font-weight="700" fill="#4f49a4" text-anchor="middle">56</text>
+<text x="782" y="420" font-size="15" font-weight="400" fill="#48616a" text-anchor="middle">14.58%</text>
+<text x="975" y="408" font-size="23" font-weight="700" fill="#142f39" text-anchor="middle">569</text>
+<text x="36" y="475" font-size="16" font-weight="400" fill="#48616a" text-anchor="start">Each cell counts passes out of 64. A clean pass requires four arrivals and no blocks for the passing pair.</text>
+<text x="36" y="510" font-size="16" font-weight="400" fill="#48616a" text-anchor="start">The third row is exploratory. Its learned state value is independent of the chosen actions.</text>
+</g></svg>

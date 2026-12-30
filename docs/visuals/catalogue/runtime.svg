@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="399" viewBox="0 0 1100 399" role="img" aria-labelledby="title desc">
+<title id="title">A fast p99 still left missed deadlines</title><desc id="desc">Colab CPU p99 was 9.69 ms with 15 misses. Local CPU p99 was 32.39 ms with 135 misses. Each host executed 20,736 scheduled 16-world slots.</desc>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100.00" height="399" rx="20" fill="#f4f8f8"/>
+<rect x="36" y="31" width="22.00" height="5" rx="2" fill="#167868"/>
+<text x="70" y="39" font-size="16" font-weight="700" fill="#08695f" text-anchor="start">POGEMA    /    25 Hz HOST LOOP</text>
+<text x="36" y="84" font-size="30" font-weight="700" fill="#142f39" text-anchor="start">A fast p99 still left missed deadlines</text>
+<text x="36" y="120" font-size="19" font-weight="400" fill="#47636b" text-anchor="start">Completion from scheduled release, in milliseconds</text>
+<circle cx="673.00" cy="113" r="7" fill="#08695f"/>
+<text x="690" y="120" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">p99</text>
+<rect x="773" y="106" width="14.00" height="14" rx="2" fill="#b74a1f"/>
+<text x="798" y="120" font-size="18" font-weight="700" fill="#142f39" text-anchor="start">Maximum</text>
+<line x1="213.0" y1="164" x2="213.0" y2="321" stroke="#c8d8dc" stroke-width="1" />
+<text x="213.0" y="156" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">0</text>
+<line x1="337.8" y1="164" x2="337.8" y2="321" stroke="#b74a1f" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="337.8" y="156" font-size="16" font-weight="700" fill="#b74a1f" text-anchor="middle">40 ms</text>
+<line x1="462.6" y1="164" x2="462.6" y2="321" stroke="#c8d8dc" stroke-width="1" />
+<text x="462.6" y="156" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">80</text>
+<line x1="587.4000000000001" y1="164" x2="587.4000000000001" y2="321" stroke="#c8d8dc" stroke-width="1" />
+<text x="587.4000000000001" y="156" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">120</text>
+<line x1="712.2" y1="164" x2="712.2" y2="321" stroke="#c8d8dc" stroke-width="1" />
+<text x="712.2" y="156" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">160</text>
+<line x1="837.0" y1="164" x2="837.0" y2="321" stroke="#c8d8dc" stroke-width="1" />
+<text x="837.0" y="156" font-size="16" font-weight="400" fill="#47636b" text-anchor="middle">200</text>
+<text x="1063" y="156" font-size="15" font-weight="700" fill="#47636b" text-anchor="end">MISSES</text>
+<text x="36" y="206" font-size="20" font-weight="700" fill="#142f39" text-anchor="start">Local CPU</text>
+<line x1="213" y1="200" x2="314.0628372" y2="200" stroke="#08695f" stroke-width="5" />
+<line x1="314.0628372" y1="200" x2="871.57610208" y2="200" stroke="#c8d8dc" stroke-width="4" />
+<circle cx="314.06" cy="200" r="8" fill="#08695f"/>
+<rect x="864.57610208" y="193" width="14.00" height="14" rx="1" fill="#b74a1f"/>
+<text x="313.0628372" y="231" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">32.39</text>
+<text x="871.57610208" y="231" font-size="18" font-weight="700" fill="#b74a1f" text-anchor="middle">211.08</text>
+<text x="1060" y="207" font-size="23" font-weight="700" fill="#b74a1f" text-anchor="end">135</text>
+<text x="36" y="293" font-size="20" font-weight="700" fill="#142f39" text-anchor="start">Colab CPU</text>
+<line x1="213" y1="287" x2="243.2465592" y2="287" stroke="#08695f" stroke-width="5" />
+<line x1="243.2465592" y1="287" x2="667.4639424" y2="287" stroke="#c8d8dc" stroke-width="4" />
+<circle cx="243.25" cy="287" r="8" fill="#08695f"/>
+<rect x="660.4639424" y="280" width="14.00" height="14" rx="1" fill="#b74a1f"/>
+<text x="242.2465592" y="318" font-size="18" font-weight="700" fill="#08695f" text-anchor="middle">9.69</text>
+<text x="667.4639424" y="318" font-size="18" font-weight="700" fill="#b74a1f" text-anchor="middle">145.66</text>
+<text x="1060" y="294" font-size="23" font-weight="700" fill="#b74a1f" text-anchor="end">15</text>
+<line x1="36" y1="340" x2="1064" y2="340" stroke="#c8d8dc" stroke-width="1" />
+<text x="36" y="371" font-size="18" font-weight="400" fill="#47636b" text-anchor="start">20,736 slots per host   /   16 worlds per slot   /   3 local workers and 1 Colab worker</text>
+</g></svg>

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="698" viewBox="0 0 1176 698" role="img" aria-labelledby="title desc">
+<title id="title">Passing-bay outcomes by training schedule</title>
+<desc id="desc">Each policy faces the same eight orientations of one pocket across six fits, for 48 cases per schedule. Both continuations start at update 2,400. Bay practice replaces 256 of the next 512 shelf episodes with similar corridors. Team. All four robots reach their goals within 24 ticks. Early. The team finishes and a passing robot enters the bay before either passing robot is blocked. Clean. The team finishes with zero blocked moves by the passing pair. Waiting is allowed. Counts in order of team, early and clean. Shelf training, 2,400 updates. Plain GRU, 8, 6, 0. Attention, 11, 3, 0. Radio, 10, 3, 0. Attention + radio, 11, 5, 0. More shelves, 2,912 updates · shelf only. Plain GRU, 8, 4, 0. Attention, 13, 4, 0. Radio, 7, 3, 0. Attention + radio, 11, 6, 0. Bay practice, 2,912 updates · mixed practice. Plain GRU, 39, 25, 0. Attention, 36, 21, 0. Radio, 40, 20, 0. Attention + radio, 32, 18, 0.</desc>
+<rect width="1176" height="698" rx="14" fill="#f2f6f2"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="34" y="35" fill="#006954" font-size="14" font-weight="bold" text-anchor="start">FLEET MARL     /     LOCAL QMIX     /     SEEDS 16–21</text>
+<text x="32" y="78" fill="#173539" font-size="30" font-weight="bold" text-anchor="start">Passing-bay outcomes by training schedule</text>
+<text x="34" y="110" fill="#476466" font-size="17" font-weight="normal" text-anchor="start">Each policy faces the same eight orientations of one pocket across six fits, for 48 cases per schedule.</text>
+<rect x="22" y="134" width="1132" height="414" rx="12" fill="white"/>
+<text x="42" y="168" fill="#173539" font-size="19" font-weight="bold" text-anchor="start">Policy</text>
+<text x="42" y="192" fill="#476466" font-size="14" font-weight="normal" text-anchor="start">As trained</text>
+<text x="42" y="276" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Plain GRU</text>
+<text x="222" y="255" fill="#2e5c90" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<text x="222" y="276" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Early</text>
+<text x="222" y="297" fill="#9e3c19" font-size="14" font-weight="bold" text-anchor="end">Clean</text>
+<rect x="38" y="309" width="1100" height="1" rx="0" fill="#e3ebe9"/>
+<text x="42" y="353" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Attention</text>
+<text x="222" y="332" fill="#2e5c90" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<text x="222" y="353" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Early</text>
+<text x="222" y="374" fill="#9e3c19" font-size="14" font-weight="bold" text-anchor="end">Clean</text>
+<rect x="38" y="386" width="1100" height="1" rx="0" fill="#e3ebe9"/>
+<text x="42" y="430" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Radio</text>
+<text x="222" y="409" fill="#2e5c90" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<text x="222" y="430" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Early</text>
+<text x="222" y="451" fill="#9e3c19" font-size="14" font-weight="bold" text-anchor="end">Clean</text>
+<rect x="38" y="463" width="1100" height="1" rx="0" fill="#e3ebe9"/>
+<text x="42" y="499" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">Attention</text>
+<text x="42" y="518" fill="#173539" font-size="15" font-weight="bold" text-anchor="start">+ radio</text>
+<text x="222" y="486" fill="#2e5c90" font-size="14" font-weight="bold" text-anchor="end">Team</text>
+<text x="222" y="507" fill="#006954" font-size="14" font-weight="bold" text-anchor="end">Early</text>
+<text x="222" y="528" fill="#9e3c19" font-size="14" font-weight="bold" text-anchor="end">Clean</text>
+<text x="246" y="168" fill="#173539" font-size="19" font-weight="bold" text-anchor="start">Shelf training</text>
+<text x="246" y="192" fill="#476466" font-size="14" font-weight="normal" text-anchor="start">2,400 updates</text>
+<text x="246" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+<rect x="246" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="306" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">12</text>
+<rect x="306" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="366" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">24</text>
+<rect x="366" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="426" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">36</text>
+<rect x="426" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="486" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">48</text>
+<rect x="486" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="245" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="245" width="40" height="10" rx="0" fill="#2e5c90"/>
+<text x="522" y="255" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">8</text>
+<rect x="246" y="266" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="266" width="30" height="10" rx="0" fill="#006954"/>
+<text x="522" y="276" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">6</text>
+<rect x="246" y="287" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="522" y="297" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="246" y="322" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="322" width="55" height="10" rx="0" fill="#2e5c90"/>
+<text x="522" y="332" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">11</text>
+<rect x="246" y="343" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="343" width="15" height="10" rx="0" fill="#006954"/>
+<text x="522" y="353" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">3</text>
+<rect x="246" y="364" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="522" y="374" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="246" y="399" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="399" width="50" height="10" rx="0" fill="#2e5c90"/>
+<text x="522" y="409" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">10</text>
+<rect x="246" y="420" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="420" width="15" height="10" rx="0" fill="#006954"/>
+<text x="522" y="430" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">3</text>
+<rect x="246" y="441" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="522" y="451" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="246" y="476" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="476" width="55" height="10" rx="0" fill="#2e5c90"/>
+<text x="522" y="486" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">11</text>
+<rect x="246" y="497" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="246" y="497" width="25" height="10" rx="0" fill="#006954"/>
+<text x="522" y="507" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">5</text>
+<rect x="246" y="518" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="522" y="528" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="535" y="150" width="1" height="382" rx="0" fill="#e3ebe9"/>
+<text x="550" y="168" fill="#173539" font-size="19" font-weight="bold" text-anchor="start">More shelves</text>
+<text x="550" y="192" fill="#476466" font-size="14" font-weight="normal" text-anchor="start">2,912 updates · shelf only</text>
+<text x="550" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+<rect x="550" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="610" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">12</text>
+<rect x="610" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="670" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">24</text>
+<rect x="670" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="730" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">36</text>
+<rect x="730" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="790" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">48</text>
+<rect x="790" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="245" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="245" width="40" height="10" rx="0" fill="#2e5c90"/>
+<text x="826" y="255" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">8</text>
+<rect x="550" y="266" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="266" width="20" height="10" rx="0" fill="#006954"/>
+<text x="826" y="276" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">4</text>
+<rect x="550" y="287" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="826" y="297" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="550" y="322" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="322" width="65" height="10" rx="0" fill="#2e5c90"/>
+<text x="826" y="332" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">13</text>
+<rect x="550" y="343" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="343" width="20" height="10" rx="0" fill="#006954"/>
+<text x="826" y="353" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">4</text>
+<rect x="550" y="364" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="826" y="374" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="550" y="399" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="399" width="35" height="10" rx="0" fill="#2e5c90"/>
+<text x="826" y="409" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">7</text>
+<rect x="550" y="420" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="420" width="15" height="10" rx="0" fill="#006954"/>
+<text x="826" y="430" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">3</text>
+<rect x="550" y="441" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="826" y="451" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="550" y="476" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="476" width="55" height="10" rx="0" fill="#2e5c90"/>
+<text x="826" y="486" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">11</text>
+<rect x="550" y="497" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="550" y="497" width="30" height="10" rx="0" fill="#006954"/>
+<text x="826" y="507" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">6</text>
+<rect x="550" y="518" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="826" y="528" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="839" y="150" width="1" height="382" rx="0" fill="#e3ebe9"/>
+<text x="854" y="168" fill="#173539" font-size="19" font-weight="bold" text-anchor="start">Bay practice</text>
+<text x="854" y="192" fill="#476466" font-size="14" font-weight="normal" text-anchor="start">2,912 updates · mixed practice</text>
+<text x="854" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+<rect x="854" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="914" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">12</text>
+<rect x="914" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="974" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">24</text>
+<rect x="974" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="1034" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">36</text>
+<rect x="1034" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<text x="1094" y="222" fill="#476466" font-size="13" font-weight="normal" text-anchor="middle">48</text>
+<rect x="1094" y="231" width="1" height="302" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="245" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="245" width="195" height="10" rx="0" fill="#2e5c90"/>
+<text x="1130" y="255" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">39</text>
+<rect x="854" y="266" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="266" width="125" height="10" rx="0" fill="#006954"/>
+<text x="1130" y="276" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">25</text>
+<rect x="854" y="287" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="1130" y="297" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="854" y="322" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="322" width="180" height="10" rx="0" fill="#2e5c90"/>
+<text x="1130" y="332" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">36</text>
+<rect x="854" y="343" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="343" width="105" height="10" rx="0" fill="#006954"/>
+<text x="1130" y="353" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">21</text>
+<rect x="854" y="364" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="1130" y="374" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="854" y="399" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="399" width="200" height="10" rx="0" fill="#2e5c90"/>
+<text x="1130" y="409" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">40</text>
+<rect x="854" y="420" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="420" width="100" height="10" rx="0" fill="#006954"/>
+<text x="1130" y="430" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">20</text>
+<rect x="854" y="441" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="1130" y="451" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<rect x="854" y="476" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="476" width="160" height="10" rx="0" fill="#2e5c90"/>
+<text x="1130" y="486" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="end">32</text>
+<rect x="854" y="497" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<rect x="854" y="497" width="90" height="10" rx="0" fill="#006954"/>
+<text x="1130" y="507" fill="#006954" font-size="15" font-weight="bold" text-anchor="end">18</text>
+<rect x="854" y="518" width="240" height="10" rx="0" fill="#e3ebe9"/>
+<text x="1130" y="528" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="end">0</text>
+<text x="34" y="580" fill="#2e5c90" font-size="15" font-weight="bold" text-anchor="start">Team</text>
+<text x="104" y="580" fill="#173539" font-size="15" font-weight="normal" text-anchor="start">All four robots reach their goals within 24 ticks.</text>
+<text x="34" y="606" fill="#006954" font-size="15" font-weight="bold" text-anchor="start">Early</text>
+<text x="104" y="606" fill="#173539" font-size="15" font-weight="normal" text-anchor="start">The team finishes and a passing robot enters the bay before either passing robot is blocked.</text>
+<text x="34" y="632" fill="#9e3c19" font-size="15" font-weight="bold" text-anchor="start">Clean</text>
+<text x="104" y="632" fill="#173539" font-size="15" font-weight="normal" text-anchor="start">The team finishes with zero blocked moves by the passing pair. Waiting is allowed.</text>
+<text x="34" y="671" fill="#476466" font-size="15" font-weight="normal" text-anchor="start">Both continuations start at update 2,400. Bay practice replaces 256 of the next 512 shelf episodes with similar corridors.</text>
+</g></svg>

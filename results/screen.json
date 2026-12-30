@@ -1,0 +1,2121 @@
+{
+  "base_digests": {
+    "base-7": "75e621df917e97f790eb4d1b9c41f4906b74fdafb4a147e236a2116627084258",
+    "base-8": "a02263092189044f365d299f64aeddee1e023ef6c84f7ac2f2a51526ade2fbbc",
+    "base-9": "f5440fb2fbd55ec76d84e13e22fbd4de2f55f455d86a937e7942756457670f76"
+  },
+  "continuity": {
+    "digest": "912b4fd50dc6112a11c87ad12ef7ab5320671dd6cba835b1ddcfb9e1f10eeb02",
+    "exact_updates": 1200,
+    "key": "progress-10-1200"
+  },
+  "extension": {
+    "test": {
+      "base-1200": {
+        "active": 23103,
+        "any": 208,
+        "arrivals": 340,
+        "arrivals_by_seed": [
+          121,
+          58,
+          161
+        ],
+        "blocked": 7435,
+        "mean_capped_cost": 77.01,
+        "mean_success_makespan": 10.25,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              17,
+              50,
+              233
+            ],
+            "teams": [
+              1,
+              152,
+              147
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              37,
+              82,
+              181
+            ],
+            "teams": [
+              4,
+              266,
+              30
+            ]
+          },
+          "random": {
+            "arrivals": [
+              169,
+              113,
+              18
+            ],
+            "teams": [
+              4,
+              296,
+              0
+            ]
+          }
+        },
+        "teams": 4,
+        "teams_by_seed": [
+          1,
+          0,
+          3
+        ]
+      },
+      "base-512": {
+        "active": 26320,
+        "any": 114,
+        "arrivals": 142,
+        "arrivals_by_seed": [
+          63,
+          25,
+          54
+        ],
+        "blocked": 10540,
+        "mean_capped_cost": 87.7333,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              1,
+              39,
+              260
+            ],
+            "teams": [
+              0,
+              150,
+              150
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              6,
+              56,
+              238
+            ],
+            "teams": [
+              0,
+              270,
+              30
+            ]
+          },
+          "random": {
+            "arrivals": [
+              71,
+              180,
+              49
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "geometry-512": {
+        "active": 20777,
+        "any": 269,
+        "arrivals": 557,
+        "arrivals_by_seed": [
+          204,
+          189,
+          164
+        ],
+        "blocked": 9826,
+        "mean_capped_cost": 69.2567,
+        "mean_success_makespan": 15.375,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              54,
+              57,
+              189
+            ],
+            "teams": [
+              6,
+              154,
+              140
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              70,
+              116,
+              114
+            ],
+            "teams": [
+              11,
+              264,
+              25
+            ]
+          },
+          "random": {
+            "arrivals": [
+              241,
+              56,
+              3
+            ],
+            "teams": [
+              16,
+              284,
+              0
+            ]
+          }
+        },
+        "teams": 16,
+        "teams_by_seed": [
+          6,
+          7,
+          3
+        ]
+      },
+      "progress-1200": {
+        "active": 28519,
+        "any": 21,
+        "arrivals": 22,
+        "arrivals_by_seed": [
+          6,
+          12,
+          4
+        ],
+        "blocked": 8142,
+        "mean_capped_cost": 95.0633,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              1,
+              22,
+              277
+            ],
+            "teams": [
+              0,
+              150,
+              150
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              1,
+              33,
+              266
+            ],
+            "teams": [
+              0,
+              270,
+              30
+            ]
+          },
+          "random": {
+            "arrivals": [
+              15,
+              190,
+              95
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "progress-512": {
+        "active": 16421,
+        "any": 295,
+        "arrivals": 862,
+        "arrivals_by_seed": [
+          291,
+          271,
+          300
+        ],
+        "blocked": 5794,
+        "mean_capped_cost": 54.7367,
+        "mean_success_makespan": 15.5588,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              96,
+              101,
+              103
+            ],
+            "teams": [
+              40,
+              172,
+              88
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              175,
+              84,
+              41
+            ],
+            "teams": [
+              84,
+              204,
+              12
+            ]
+          },
+          "random": {
+            "arrivals": [
+              286,
+              12,
+              2
+            ],
+            "teams": [
+              102,
+              198,
+              0
+            ]
+          }
+        },
+        "teams": 102,
+        "teams_by_seed": [
+          34,
+          25,
+          43
+        ]
+      },
+      "spatial-512": {
+        "active": 20159,
+        "any": 286,
+        "arrivals": 638,
+        "arrivals_by_seed": [
+          195,
+          235,
+          208
+        ],
+        "blocked": 9684,
+        "mean_capped_cost": 67.1967,
+        "mean_success_makespan": 17.1923,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              57,
+              73,
+              170
+            ],
+            "teams": [
+              5,
+              166,
+              129
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              96,
+              114,
+              90
+            ],
+            "teams": [
+              21,
+              254,
+              25
+            ]
+          },
+          "random": {
+            "arrivals": [
+              264,
+              34,
+              2
+            ],
+            "teams": [
+              26,
+              274,
+              0
+            ]
+          }
+        },
+        "teams": 26,
+        "teams_by_seed": [
+          3,
+          16,
+          7
+        ]
+      }
+    },
+    "test_paired": {
+      "base-1200/base-512": {
+        "arrivals": [
+          150,
+          144,
+          6
+        ],
+        "teams": [
+          4,
+          296,
+          0
+        ]
+      },
+      "geometry-512/progress-512": {
+        "arrivals": [
+          36,
+          62,
+          202
+        ],
+        "teams": [
+          9,
+          196,
+          95
+        ]
+      },
+      "progress-1200/base-1200": {
+        "arrivals": [
+          10,
+          87,
+          203
+        ],
+        "teams": [
+          0,
+          296,
+          4
+        ]
+      },
+      "progress-1200/progress-512": {
+        "arrivals": [
+          0,
+          5,
+          295
+        ],
+        "teams": [
+          0,
+          198,
+          102
+        ]
+      },
+      "progress-512/base-512": {
+        "arrivals": [
+          280,
+          19,
+          1
+        ],
+        "teams": [
+          102,
+          198,
+          0
+        ]
+      },
+      "spatial-512/geometry-512": {
+        "arrivals": [
+          102,
+          157,
+          41
+        ],
+        "teams": [
+          17,
+          276,
+          7
+        ]
+      },
+      "spatial-512/progress-512": {
+        "arrivals": [
+          45,
+          72,
+          183
+        ],
+        "teams": [
+          15,
+          194,
+          91
+        ]
+      }
+    },
+    "training": {
+      "base-10-1200": {
+        "batch": 16,
+        "sampled_ticks": 460613,
+        "steps": 1200,
+        "ticks": 29137,
+        "train_s": 23.2705,
+        "worlds": 4
+      },
+      "base-10-512": {
+        "batch": 16,
+        "sampled_ticks": 196608,
+        "steps": 512,
+        "ticks": 12648,
+        "train_s": 9.7824,
+        "worlds": 4
+      },
+      "base-11-1200": {
+        "batch": 16,
+        "sampled_ticks": 460773,
+        "steps": 1200,
+        "ticks": 29157,
+        "train_s": 23.295,
+        "worlds": 4
+      },
+      "base-11-512": {
+        "batch": 16,
+        "sampled_ticks": 196608,
+        "steps": 512,
+        "ticks": 12648,
+        "train_s": 9.7526,
+        "worlds": 4
+      },
+      "base-12-1200": {
+        "batch": 16,
+        "sampled_ticks": 460121,
+        "steps": 1200,
+        "ticks": 29074,
+        "train_s": 23.3051,
+        "worlds": 4
+      },
+      "base-12-512": {
+        "batch": 16,
+        "sampled_ticks": 196608,
+        "steps": 512,
+        "ticks": 12648,
+        "train_s": 9.8074,
+        "worlds": 4
+      },
+      "geometry-10-512": {
+        "batch": 16,
+        "sampled_ticks": 194911,
+        "steps": 512,
+        "ticks": 12415,
+        "train_s": 37.5885,
+        "worlds": 4
+      },
+      "geometry-11-512": {
+        "batch": 16,
+        "sampled_ticks": 194267,
+        "steps": 512,
+        "ticks": 12336,
+        "train_s": 36.3204,
+        "worlds": 4
+      },
+      "geometry-12-512": {
+        "batch": 16,
+        "sampled_ticks": 195565,
+        "steps": 512,
+        "ticks": 12534,
+        "train_s": 36.9685,
+        "worlds": 4
+      },
+      "progress-10-1200": {
+        "batch": 16,
+        "sampled_ticks": 449466,
+        "steps": 1200,
+        "ticks": 28454,
+        "train_s": 30.9276,
+        "worlds": 4
+      },
+      "progress-10-512": {
+        "batch": 16,
+        "sampled_ticks": 193824,
+        "steps": 512,
+        "ticks": 12077,
+        "train_s": 11.1352,
+        "worlds": 4
+      },
+      "progress-11-1200": {
+        "batch": 16,
+        "sampled_ticks": 445961,
+        "steps": 1200,
+        "ticks": 28241,
+        "train_s": 32.329,
+        "worlds": 4
+      },
+      "progress-11-512": {
+        "batch": 16,
+        "sampled_ticks": 194806,
+        "steps": 512,
+        "ticks": 12240,
+        "train_s": 10.9867,
+        "worlds": 4
+      },
+      "progress-12-1200": {
+        "batch": 16,
+        "sampled_ticks": 447946,
+        "steps": 1200,
+        "ticks": 28351,
+        "train_s": 30.1213,
+        "worlds": 4
+      },
+      "progress-12-512": {
+        "batch": 16,
+        "sampled_ticks": 193965,
+        "steps": 512,
+        "ticks": 12066,
+        "train_s": 11.118,
+        "worlds": 4
+      },
+      "spatial-10-512": {
+        "batch": 16,
+        "sampled_ticks": 194369,
+        "steps": 512,
+        "ticks": 12390,
+        "train_s": 34.8464,
+        "worlds": 4
+      },
+      "spatial-11-512": {
+        "batch": 16,
+        "sampled_ticks": 193803,
+        "steps": 512,
+        "ticks": 12269,
+        "train_s": 34.7978,
+        "worlds": 4
+      },
+      "spatial-12-512": {
+        "batch": 16,
+        "sampled_ticks": 195401,
+        "steps": 512,
+        "ticks": 12482,
+        "train_s": 34.019,
+        "worlds": 4
+      }
+    },
+    "val": {
+      "base-1200": {
+        "active": 22940,
+        "any": 215,
+        "arrivals": 349,
+        "arrivals_by_seed": [
+          122,
+          60,
+          167
+        ],
+        "blocked": 7459,
+        "mean_capped_cost": 76.4667,
+        "mean_success_makespan": 16.5,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              16,
+              35,
+              249
+            ],
+            "teams": [
+              0,
+              140,
+              160
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              36,
+              53,
+              211
+            ],
+            "teams": [
+              2,
+              244,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              167,
+              115,
+              18
+            ],
+            "teams": [
+              2,
+              298,
+              0
+            ]
+          }
+        },
+        "teams": 2,
+        "teams_by_seed": [
+          1,
+          0,
+          1
+        ]
+      },
+      "base-512": {
+        "active": 26078,
+        "any": 121,
+        "arrivals": 150,
+        "arrivals_by_seed": [
+          59,
+          34,
+          57
+        ],
+        "blocked": 10777,
+        "mean_capped_cost": 86.9267,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              3,
+              13,
+              284
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              10,
+              33,
+              257
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              70,
+              187,
+              43
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "geometry-512": {
+        "active": 20896,
+        "any": 261,
+        "arrivals": 557,
+        "arrivals_by_seed": [
+          200,
+          180,
+          177
+        ],
+        "blocked": 10384,
+        "mean_capped_cost": 69.6533,
+        "mean_success_makespan": 18.1765,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              42,
+              54,
+              204
+            ],
+            "teams": [
+              4,
+              147,
+              149
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              57,
+              105,
+              138
+            ],
+            "teams": [
+              10,
+              243,
+              47
+            ]
+          },
+          "random": {
+            "arrivals": [
+              241,
+              56,
+              3
+            ],
+            "teams": [
+              17,
+              283,
+              0
+            ]
+          }
+        },
+        "teams": 17,
+        "teams_by_seed": [
+          8,
+          3,
+          6
+        ]
+      },
+      "progress-1200": {
+        "active": 28461,
+        "any": 26,
+        "arrivals": 26,
+        "arrivals_by_seed": [
+          6,
+          16,
+          4
+        ],
+        "blocked": 7507,
+        "mean_capped_cost": 94.87,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              0,
+              11,
+              289
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              1,
+              31,
+              268
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              16,
+              197,
+              87
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "progress-512": {
+        "active": 16097,
+        "any": 291,
+        "arrivals": 832,
+        "arrivals_by_seed": [
+          276,
+          267,
+          289
+        ],
+        "blocked": 5880,
+        "mean_capped_cost": 53.6567,
+        "mean_success_makespan": 14.2584,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              77,
+              93,
+              130
+            ],
+            "teams": [
+              31,
+              165,
+              104
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              140,
+              98,
+              62
+            ],
+            "teams": [
+              63,
+              209,
+              28
+            ]
+          },
+          "random": {
+            "arrivals": [
+              280,
+              18,
+              2
+            ],
+            "teams": [
+              89,
+              211,
+              0
+            ]
+          }
+        },
+        "teams": 89,
+        "teams_by_seed": [
+          27,
+          22,
+          40
+        ]
+      },
+      "spatial-512": {
+        "active": 19989,
+        "any": 281,
+        "arrivals": 650,
+        "arrivals_by_seed": [
+          202,
+          230,
+          218
+        ],
+        "blocked": 9891,
+        "mean_capped_cost": 66.63,
+        "mean_success_makespan": 17.2353,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              54,
+              70,
+              176
+            ],
+            "teams": [
+              7,
+              158,
+              135
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              81,
+              123,
+              96
+            ],
+            "teams": [
+              18,
+              244,
+              38
+            ]
+          },
+          "random": {
+            "arrivals": [
+              261,
+              37,
+              2
+            ],
+            "teams": [
+              34,
+              266,
+              0
+            ]
+          }
+        },
+        "teams": 34,
+        "teams_by_seed": [
+          7,
+          16,
+          11
+        ]
+      }
+    },
+    "val_paired": {
+      "base-1200/base-512": {
+        "arrivals": [
+          150,
+          140,
+          10
+        ],
+        "teams": [
+          2,
+          298,
+          0
+        ]
+      },
+      "geometry-512/progress-512": {
+        "arrivals": [
+          46,
+          69,
+          185
+        ],
+        "teams": [
+          9,
+          210,
+          81
+        ]
+      },
+      "progress-1200/base-1200": {
+        "arrivals": [
+          10,
+          89,
+          201
+        ],
+        "teams": [
+          0,
+          298,
+          2
+        ]
+      },
+      "progress-1200/progress-512": {
+        "arrivals": [
+          1,
+          10,
+          289
+        ],
+        "teams": [
+          0,
+          211,
+          89
+        ]
+      },
+      "progress-512/base-512": {
+        "arrivals": [
+          280,
+          17,
+          3
+        ],
+        "teams": [
+          89,
+          211,
+          0
+        ]
+      },
+      "spatial-512/geometry-512": {
+        "arrivals": [
+          112,
+          153,
+          35
+        ],
+        "teams": [
+          26,
+          265,
+          9
+        ]
+      },
+      "spatial-512/progress-512": {
+        "arrivals": [
+          60,
+          82,
+          158
+        ],
+        "teams": [
+          16,
+          213,
+          71
+        ]
+      }
+    }
+  },
+  "extension_training_seeds": [
+    10,
+    11,
+    12
+  ],
+  "paired_order": [
+    "first wins",
+    "tie",
+    "second wins"
+  ],
+  "plan_sha256": "ceabb745d83a4cfaa73bca546775f06a2ce20330611d53ee47427957dcddab07",
+  "references": {
+    "test": {
+      "bfs": {
+        "active": 4747,
+        "any": 93,
+        "arrivals": 275,
+        "blocked": 2676,
+        "mean_capped_cost": 47.47,
+        "mean_success_makespan": 9.8,
+        "n": 100,
+        "teams": 50
+      },
+      "goal_sign": {
+        "active": 5849,
+        "any": 90,
+        "arrivals": 207,
+        "blocked": 1972,
+        "mean_capped_cost": 58.49,
+        "mean_success_makespan": 10.6,
+        "n": 100,
+        "teams": 10
+      },
+      "random": {
+        "active": 9132,
+        "any": 34,
+        "arrivals": 37,
+        "blocked": 2724,
+        "mean_capped_cost": 91.32,
+        "mean_success_makespan": null,
+        "n": 100,
+        "teams": 0
+      }
+    },
+    "val": {
+      "bfs": {
+        "active": 4480,
+        "any": 98,
+        "arrivals": 294,
+        "blocked": 2285,
+        "mean_capped_cost": 44.8,
+        "mean_success_makespan": 10.3333,
+        "n": 100,
+        "teams": 54
+      },
+      "goal_sign": {
+        "active": 5629,
+        "any": 92,
+        "arrivals": 219,
+        "blocked": 1857,
+        "mean_capped_cost": 56.29,
+        "mean_success_makespan": 9.8889,
+        "n": 100,
+        "teams": 18
+      },
+      "random": {
+        "active": 9092,
+        "any": 32,
+        "arrivals": 38,
+        "blocked": 2741,
+        "mean_capped_cost": 90.92,
+        "mean_success_makespan": null,
+        "n": 100,
+        "teams": 0
+      }
+    }
+  },
+  "screen": {
+    "training": {
+      "base-7": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 68,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 12,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 15.4982,
+        "worlds": 1
+      },
+      "base-8": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 56,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 9,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 15.4716,
+        "worlds": 1
+      },
+      "base-9": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 45,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 7,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 15.555,
+        "worlds": 1
+      },
+      "fast-7": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 71,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 10,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 15.8913,
+        "worlds": 1
+      },
+      "fast-8": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 62,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 10,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 15.6237,
+        "worlds": 1
+      },
+      "fast-9": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 35,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 7,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 15.5075,
+        "worlds": 1
+      },
+      "progress-7": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 213,
+          "n": 100,
+          "teams": 14
+        },
+        "sampled_ticks": 91429,
+        "seen": {
+          "arrivals": 36,
+          "n": 20,
+          "teams": 1
+        },
+        "steps": 485,
+        "ticks": 11569,
+        "train_s": 16.6945,
+        "worlds": 1
+      },
+      "progress-8": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 295,
+          "n": 100,
+          "teams": 44
+        },
+        "sampled_ticks": 92481,
+        "seen": {
+          "arrivals": 51,
+          "n": 20,
+          "teams": 6
+        },
+        "steps": 485,
+        "ticks": 11587,
+        "train_s": 16.2881,
+        "worlds": 1
+      },
+      "progress-9": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 198,
+          "n": 100,
+          "teams": 5
+        },
+        "sampled_ticks": 92761,
+        "seen": {
+          "arrivals": 33,
+          "n": 20,
+          "teams": 1
+        },
+        "steps": 485,
+        "ticks": 11866,
+        "train_s": 16.7141,
+        "worlds": 1
+      },
+      "recipe-7": {
+        "batch": 32,
+        "fresh": {
+          "arrivals": 141,
+          "n": 100,
+          "teams": 3
+        },
+        "sampled_ticks": 360152,
+        "seen": {
+          "arrivals": 25,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 469,
+        "ticks": 11992,
+        "train_s": 130.7904,
+        "worlds": 1
+      },
+      "recipe-8": {
+        "batch": 32,
+        "fresh": {
+          "arrivals": 107,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 360192,
+        "seen": {
+          "arrivals": 13,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 469,
+        "ticks": 12000,
+        "train_s": 132.5284,
+        "worlds": 1
+      },
+      "recipe-9": {
+        "batch": 32,
+        "fresh": {
+          "arrivals": 92,
+          "n": 100,
+          "teams": 1
+        },
+        "sampled_ticks": 360192,
+        "seen": {
+          "arrivals": 10,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 469,
+        "ticks": 12000,
+        "train_s": 133.8978,
+        "worlds": 1
+      },
+      "scaled-7": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 113,
+          "n": 100,
+          "teams": 1
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 20,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 11983,
+        "train_s": 18.2931,
+        "worlds": 1
+      },
+      "scaled-8": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 93,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93114,
+        "seen": {
+          "arrivals": 13,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 11994,
+        "train_s": 18.3829,
+        "worlds": 1
+      },
+      "scaled-9": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 118,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 22,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 17.7421,
+        "worlds": 1
+      },
+      "slow-7": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 46,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 11,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 16.4262,
+        "worlds": 1
+      },
+      "slow-8": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 43,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 10,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 16.9416,
+        "worlds": 1
+      },
+      "slow-9": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 24,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 93120,
+        "seen": {
+          "arrivals": 4,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 485,
+        "ticks": 12000,
+        "train_s": 16.4132,
+        "worlds": 1
+      },
+      "wave1-7": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 62,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 92928,
+        "seen": {
+          "arrivals": 12,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 484,
+        "ticks": 11976,
+        "train_s": 16.8777,
+        "worlds": 1
+      },
+      "wave1-8": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 56,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 92928,
+        "seen": {
+          "arrivals": 9,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 484,
+        "ticks": 11976,
+        "train_s": 16.8868,
+        "worlds": 1
+      },
+      "wave1-9": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 42,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 92928,
+        "seen": {
+          "arrivals": 7,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 484,
+        "ticks": 11976,
+        "train_s": 16.8214,
+        "worlds": 1
+      },
+      "wave4-7": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 61,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 92928,
+        "seen": {
+          "arrivals": 11,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 484,
+        "ticks": 11976,
+        "train_s": 12.5083,
+        "worlds": 4
+      },
+      "wave4-8": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 63,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 92928,
+        "seen": {
+          "arrivals": 11,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 484,
+        "ticks": 11976,
+        "train_s": 12.8299,
+        "worlds": 4
+      },
+      "wave4-9": {
+        "batch": 8,
+        "fresh": {
+          "arrivals": 41,
+          "n": 100,
+          "teams": 0
+        },
+        "sampled_ticks": 92928,
+        "seen": {
+          "arrivals": 6,
+          "n": 20,
+          "teams": 0
+        },
+        "steps": 484,
+        "ticks": 11976,
+        "train_s": 13.0093,
+        "worlds": 4
+      }
+    },
+    "val": {
+      "base": {
+        "active": 26679,
+        "any": 110,
+        "arrivals": 131,
+        "arrivals_by_seed": [
+          48,
+          54,
+          29
+        ],
+        "blocked": 10995,
+        "mean_capped_cost": 88.93,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              2,
+              17,
+              281
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              3,
+              38,
+              259
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              57,
+              197,
+              46
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "fast": {
+        "active": 26532,
+        "any": 124,
+        "arrivals": 155,
+        "arrivals_by_seed": [
+          55,
+          53,
+          47
+        ],
+        "blocked": 11459,
+        "mean_capped_cost": 88.44,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              3,
+              22,
+              275
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              9,
+              39,
+              252
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              69,
+              191,
+              40
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "progress": {
+        "active": 18706,
+        "any": 275,
+        "arrivals": 665,
+        "arrivals_by_seed": [
+          175,
+          299,
+          191
+        ],
+        "blocked": 6037,
+        "mean_capped_cost": 62.3533,
+        "mean_success_makespan": 14.6604,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              67,
+              64,
+              169
+            ],
+            "teams": [
+              19,
+              153,
+              128
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              99,
+              89,
+              112
+            ],
+            "teams": [
+              33,
+              233,
+              34
+            ]
+          },
+          "random": {
+            "arrivals": [
+              256,
+              39,
+              5
+            ],
+            "teams": [
+              53,
+              247,
+              0
+            ]
+          }
+        },
+        "teams": 53,
+        "teams_by_seed": [
+          5,
+          44,
+          4
+        ]
+      },
+      "recipe": {
+        "active": 23648,
+        "any": 202,
+        "arrivals": 295,
+        "arrivals_by_seed": [
+          116,
+          102,
+          77
+        ],
+        "blocked": 8229,
+        "mean_capped_cost": 78.8267,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              9,
+              31,
+              260
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              22,
+              64,
+              214
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              154,
+              127,
+              19
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "scaled": {
+        "active": 23988,
+        "any": 205,
+        "arrivals": 297,
+        "arrivals_by_seed": [
+          111,
+          72,
+          114
+        ],
+        "blocked": 9081,
+        "mean_capped_cost": 79.96,
+        "mean_success_makespan": 14,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              11,
+              35,
+              254
+            ],
+            "teams": [
+              0,
+              139,
+              161
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              26,
+              61,
+              213
+            ],
+            "teams": [
+              1,
+              245,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              157,
+              116,
+              27
+            ],
+            "teams": [
+              1,
+              299,
+              0
+            ]
+          }
+        },
+        "teams": 1,
+        "teams_by_seed": [
+          0,
+          0,
+          1
+        ]
+      },
+      "slow": {
+        "active": 27079,
+        "any": 84,
+        "arrivals": 96,
+        "arrivals_by_seed": [
+          37,
+          40,
+          19
+        ],
+        "blocked": 13997,
+        "mean_capped_cost": 90.2633,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              2,
+              11,
+              287
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              4,
+              31,
+              265
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              42,
+              202,
+              56
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wave1": {
+        "active": 26653,
+        "any": 110,
+        "arrivals": 132,
+        "arrivals_by_seed": [
+          48,
+          55,
+          29
+        ],
+        "blocked": 10979,
+        "mean_capped_cost": 88.8433,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              2,
+              17,
+              281
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              3,
+              38,
+              259
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              58,
+              196,
+              46
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wave4": {
+        "active": 26515,
+        "any": 117,
+        "arrivals": 142,
+        "arrivals_by_seed": [
+          52,
+          65,
+          25
+        ],
+        "blocked": 10551,
+        "mean_capped_cost": 88.3833,
+        "mean_success_makespan": null,
+        "n": 300,
+        "paired": {
+          "bfs": {
+            "arrivals": [
+              3,
+              19,
+              278
+            ],
+            "teams": [
+              0,
+              138,
+              162
+            ]
+          },
+          "goal_sign": {
+            "arrivals": [
+              6,
+              39,
+              255
+            ],
+            "teams": [
+              0,
+              246,
+              54
+            ]
+          },
+          "random": {
+            "arrivals": [
+              67,
+              187,
+              46
+            ],
+            "teams": [
+              0,
+              300,
+              0
+            ]
+          }
+        },
+        "teams": 0,
+        "teams_by_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "val_paired": {
+      "fast/base": {
+        "arrivals": [
+          42,
+          236,
+          22
+        ],
+        "teams": [
+          0,
+          300,
+          0
+        ]
+      },
+      "progress/base": {
+        "arrivals": [
+          257,
+          35,
+          8
+        ],
+        "teams": [
+          53,
+          247,
+          0
+        ]
+      },
+      "recipe/base": {
+        "arrivals": [
+          139,
+          144,
+          17
+        ],
+        "teams": [
+          0,
+          300,
+          0
+        ]
+      },
+      "scaled/base": {
+        "arrivals": [
+          139,
+          144,
+          17
+        ],
+        "teams": [
+          1,
+          299,
+          0
+        ]
+      },
+      "slow/base": {
+        "arrivals": [
+          21,
+          228,
+          51
+        ],
+        "teams": [
+          0,
+          300,
+          0
+        ]
+      },
+      "wave4/wave1": {
+        "arrivals": [
+          23,
+          262,
+          15
+        ],
+        "teams": [
+          0,
+          300,
+          0
+        ]
+      }
+    }
+  },
+  "screen_training_seeds": [
+    7,
+    8,
+    9
+  ],
+  "secondary_files": {
+    "base-10-1200.json": "4868c9b7b55059613ec4f8026d675445e6013d9de22f1baaa2840c88f95d94c7",
+    "base-10-512.json": "b076d45485c1d86a8b36b8ffcee0c545d3d6db431c1fe053b1e590ea34531213",
+    "base-11-1200.json": "1f6a3dc9a4574f84683d8b39b489ef9f29eb74e6a27be23650a0da55fb564ed4",
+    "base-11-512.json": "e082456a69f8623e74f30eaa54eaf554f7799a9629eeb08bfd602120d5022866",
+    "base-12-1200.json": "d29f1e54c73db43f0826a7f123d82cfb1e3d23b1cab20e9c1a1f928f539fc253",
+    "base-12-512.json": "88f3f81b9ef498eb479999869175b3350d01821a56e22763a711507e78879efd",
+    "geometry-10-512.json": "834f3a4872fb554f11e47e5ba53704ef4b9c4961f287fc9afd91170306d590a9",
+    "geometry-11-512.json": "85a82fcd473432502f34dcd95489cf202f855e25d991f1d855fb349f7471347b",
+    "geometry-12-512.json": "33fde49e5b154bba7fc4359faf89d682e3eb942c01f7f822fdc6c8c44ec493fd",
+    "plan.json": "85af47374ff127c1f86e54b881c7706b8f76cbbf1d7fa4a00bcbd28289c6fa29",
+    "progress-10-1200.json": "0494147095d93051a367f74b9fe6dafd7514a73f7ad4648b54d9bf1a4f55dd50",
+    "progress-10-512.json": "05fe60661cb70437db6109d213f64f5ad016a0832548d0e989a6690b82da178d",
+    "progress-11-1200.json": "000e60e307db8aca8be4334f66c3dd0bffbee64b85b0dd7dccc0ea09bf883e47",
+    "progress-11-512.json": "bd92f0bc5a3c7b34e29c4266d3e6d228fceb80dc298a9c5c640056dd85503f86",
+    "progress-12-1200.json": "673311abf7ad9c443f8b58f39523a3d09a829faa1937dc26e53169f2b8c4b2a0",
+    "progress-12-512.json": "166880dd0d64d23df852c47a3c884dc6abf620ada74a0b76fb32ef1d44afcae2",
+    "references.json": "6ca08bf801a945bf47e227d7bf83a77d2c2c7c414113b70221ed3d6b9f51802b",
+    "run.json": "36cffeb70ce75166630be1e690c4a833ae738616d940a8121e9e0d6cf62e8624",
+    "spatial-10-512.json": "94bb186abb6ead090d0abd48033d9ba64e71c8a30e15fdbe443efa5021fb0c85",
+    "spatial-11-512.json": "a378923f361f0b6b5e5b930d7f77d1ba0cbd9535194fe9042d3bc038f6390eaa",
+    "spatial-12-512.json": "df67473bc72933496ba3107d112092c955f73f4262ca5f733b7576d5d8512153"
+  },
+  "test_scenarios": [
+    5000,
+    5099
+  ],
+  "val_scenarios": [
+    1000,
+    1099
+  ]
+}

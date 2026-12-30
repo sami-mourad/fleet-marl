@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Fleet MARL · Navigation and runtime</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4ef;color:#192e31;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header>div{max-width:1080px;padding:28px 5%;margin:auto}
+header{background:#122f34;color:#fff}header small,.tag,th{font:bold 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em}
+header small{color:#b5ebcb}h1{font-size:clamp(29px,4.4vw,52px);line-height:1.07;letter-spacing:-.045em;margin:18px 0}h2{letter-spacing:-.03em;line-height:1.12;font-size:26px;margin:6px 0 14px}p{margin:12px 0;color:#43595b}header p{color:#dcebe6;max-width:760px}section{background:#fff;border:1px solid #d9e3db;margin-bottom:20px;border-radius:14px;padding:clamp(16px,3vw,32px)}.tag{color:#08715b}label{display:block;color:#48605b;font-size:14px;font-weight:600;margin:12px 0}select,button{width:100%;border:1px solid #a4bbb1;background:white;padding:9px 11px;color:#162f32;border-radius:6px;font:inherit}button{width:auto;cursor:pointer}select:focus,button:focus,input:focus{outline:3px solid #e69936}select{margin-top:4px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.track{display:flex;gap:10px;align-items:center}input{accent-color:#08715b;width:100%;min-width:50px}svg{display:block;background:#edf2eb;border-radius:9px;width:100%}svg text{font:bold 11px system-ui;text-anchor:middle}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px 6px;text-align:right;border-bottom:1px solid #e1e7e1}th{color:#506560;font-size:11px}td:first-child,th:first-child{text-align:left}
+.scroll{overflow:auto}.teal{background:#e8f7ef}.bar{display:inline-block;vertical-align:middle;background:#129778;height:8px;border-radius:2px;margin-right:10px}.note{padding:12px 16px;background:#ffefda;border-left:3px solid #cd7129;font-size:14px}
+#frame{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;margin:12px 0}#status{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px}.agent{padding:8px 4px;font-size:14px;border-bottom:1px solid #e1e7e1}footer{padding:4px 0 20px;font-size:14px;color:#48605b}
+@media(max-width:740px){.grid{grid-template-columns:1fr;gap:14px}table{min-width:540px}.bar{display:none}main{padding:15px 3%}select{padding:6px 4px}}
+</style></head>
+<body>
+<header><div><small>Fleet MARL &nbsp; / &nbsp; Pre-M2 study &nbsp; / &nbsp; Local CPU</small>
+<h1>Four routes, one deadline</h1>
+<p>Giving QMIX a training signal for progress helped four agents reach their goals. Longer training erased those gains. Explore the trajectories, then see what it cost to move data and serve the policy.</p>
+</div></header>
+<main><noscript>Enable local JavaScript to use the controls. The release includes a text report in docs/findings.md.</noscript>
+<section><div class="tag">01 &nbsp; Navigation</div><h2>What changed when peers were visible?</h2>
+<div class="grid"><div>
+<p>Compare the same starting positions on a 9 × 9 shelf map. Each filled circle is an agent. The corresponding outlined square marks its goal. Agents retire on arrival.</p>
+<div class="pair"><label>Policy<select id="model"><option value="progress">Shaped GRU</option><option value="spatial">Spatial GRU</option></select></label>
+<label>Training seed<select id="fit"><option>10</option><option>11</option><option>12</option></select></label></div>
+<label>Validation scenario<select id="scenario"></select></label>
+<label>Peer control<select id="condition"><option value="1">Visible peers · shared map</option><option value="2">Hidden peers · shared map</option><option value="3">Four solo runs · overlaid</option></select></label>
+<div id="status"></div><p id="hint"></p>
+</div><div><svg id="world" viewBox="0 0 288 288" role="img" aria-label="Four recorded routes and goals"></svg>
+<div id="frame"><span id="tick"></span><span id="completed" aria-live="polite"></span></div>
+<div class="track"><button id="prev" aria-label="Previous tick">−</button><input type="range" min="0" max="24" value="6" id="time" aria-label="Decision tick"><button id="next" aria-label="Next tick">+</button></div></div></div>
+</section>
+<section><div class="tag">02 &nbsp; Learning</div><h2>More updates erased the early gain</h2>
+<label>Scenario set<select id="split"><option value="test">New starts on the previously used test layout · 5000–5099</option><option value="val">Validation · 1000–1099</option></select></label>
+<div class="scroll"><table><thead><tr><th>Policy · updates</th><th>Teams</th><th>Team rate</th><th>Individual rate</th><th>Capped cost</th></tr></thead><tbody id="learning"></tbody></table></div>
+<p>Each fit sees the same 100 scenarios. Counts across seeds 10–12 reuse these starts. Rules run once. Cost sums each agent’s time to goal and charges 24 ticks per failure. Lower is better. The shortest-path rule sees a full map. The learned actors see local patches.</p>
+<div class="note">By update 720 the shaped actor solved zero validation teams. Raising late exploration from 5% to 30% failed to prevent the decline. A matching uninterrupted run ruled out restart drift for seed 10.</div></section>
+<section><div class="tag">03 &nbsp; Live collection</div><h2>Can collection overlap with learning?</h2>
+<p>Two spawned workers, one learner and one wave of delayed weights. Each wave supplies eight complete episodes. A delivery contains two or four. The delivery clock includes simulation, transfer, checking and acknowledgement.</p>
+<div class="scroll"><table><thead><tr><th>Delivery · schedule</th><th>Median ticks/s</th><th>Worst p95</th><th>Late / total</th><th>Policy age p95¹</th></tr></thead><tbody id="pipe"></tbody></table></div>
+<p>¹ Worst seed for snapshot-to-update age. Policy age includes waiting for other deliveries. Across these five fresh seeds the four schedules consumed matching data and produced matching learner states within seed.</p>
+<div class="note">The four-episode pipeline exceeded 40 ms at p95 on all three seeds of an earlier run. Host load can shift the boundary. Recalibrate before increasing delivery size.</div></section>
+<section><div class="tag">04 &nbsp; Actor dispatch</div><h2>Where does attention cross 40 ms?</h2>
+<p>A separate stress test replays 16 source worlds in increasingly large batches. Each row compares the same number of four-agent worlds. Time runs from prepared host tensors through the returned action bytes. The actor runs on one CPU thread.</p>
+<label>Checkpoint at 512 updates<select id="deploySeed"><option>10</option><option>11</option><option>12</option></select></label>
+<div class="scroll"><table><thead><tr><th>Batch worlds</th><th>Shaped p95</th><th>Spatial p95</th><th>Spatial late / 96</th><th>Action bytes</th></tr></thead><tbody id="inference"></tbody></table></div>
+<p>Each sweep stops at the first p95 above 40 ms. A dash indicates an unmeasured batch. This is a local actor test. It excludes a field network, sensor acquisition, queueing, simulator steps and actuators.</p>
+</section>
+<footer>Offline report · No network requests · Prepared from recorded CPU runs. See docs/findings.md for methods, limitations and the Colab runbook.</footer>
+</main>
+<script>
+"use strict";
+const data=/*RECEIPTS*/;
+const el=id=>document.getElementById(id);
+const palette=["#1265ae","#b3421f","#147750","#7d44ac"];
+const eventNames={c:"contested",o:"occupied",w:"wall",m:"moved",s:"stayed"};
+const xy=n=>[16+(n%9)*32,16+Math.floor(n/9)*32];
+for(let i=1000;i<1100;i++) el("scenario").add(new Option(String(i),String(i)));
+function frame(){
+ const t=Number(el("time").value), mode=Number(el("condition").value);
+ const runs=data.routes[el("model").value+"-"+el("fit").value][el("scenario").value];
+ let board="", trails="", markers="", status="", done=0;
+ data.board.forEach((v,i)=>{const [x,y]=xy(i);board+='<rect x="'+(x-15)+'" y="'+(y-15)+'" width="30" height="30" rx="4" fill="'+(v?"#3a5053":"#fafbf8")+'"/>'});
+ runs.forEach((r,i)=>{
+  const c=palette[i], name="ABCD"[i], [gx,gy]=xy(r[0]), [path,events,finish]=r[mode];
+  const at=Math.min(t,path.length-1), [x,y]=xy(path[at]), arrived=finish!==null && finish<=t;
+  let state=arrived?"arrived · "+finish:t===0?"start":eventNames[events[at-1]];
+  if(arrived)done++;
+  trails+='<polyline fill="none" stroke="'+c+'" stroke-width="2" opacity=".6" points="'+path.slice(0,at+1).map(n=>xy(n).join(",")).join(" ")+'"/>';
+  trails+='<rect x="'+(gx-11)+'" y="'+(gy-11)+'" width="22" height="22" rx="4" fill="'+(arrived?c:"#fff")+'" stroke="'+c+'" stroke-width="2"/><text x="'+gx+'" y="'+(gy+4)+'" fill="'+(arrived?"white":c)+'">'+name+'</text>';
+  if(!arrived)markers+='<circle cx="'+x+'" cy="'+y+'" r="11" fill="'+c+'"/><text x="'+x+'" y="'+(y+4)+'" fill="white">'+name+'</text>';
+  status+='<div class="agent"><span class="dot" style="background:'+c+'"></span>'+name+" · "+state+'</div>';
+ });
+ el("world").innerHTML=board+trails+markers;
+ el("tick").textContent="Tick "+t+" / 24"; el("completed").textContent=done+" of 4 arrived";
+ el("status").innerHTML=status;
+ el("hint").textContent=["","Each agent sees nearby agents and obstacles.","Other agents still block motion. The actor sees only static geometry and its local goal.","Each route runs in its own environment. Markers can overlap in this view."][mode];
+}
+const row=(values,highlight=false)=>'<tr class="'+(highlight?"teal":"")+'">'+values.map(v=>"<td>"+v+"</td>").join("")+"</tr>";
+function learning(){
+ const s=el("split").value;
+ const entries=[["base-512","Plain GRU · 512"],["progress-512","Shaped GRU · 512"],["geometry-512","Wall attention · 512"],["spatial-512","Walls + peers · 512"],["base-1200","Plain GRU · 1,200"],["progress-1200","Shaped GRU · 1,200"],["goal_sign","Local goal rule"],["bfs","Full-map path rule"],["random","Random actions"]];
+ el("learning").innerHTML=entries.map(([k,name])=>{const v=data.learning[s][k]||data.ref[s][k];const pct=100*v.teams/v.n;
+ return row([name,v.teams+" / "+v.n,'<span class="bar" style="width:'+pct+'px"></span>'+pct.toFixed(1)+"%",(25*v.arrivals/v.n).toFixed(1)+"%",v.mean_capped_cost.toFixed(2)],k==="progress-512")}).join("");
+}
+function inference(){
+ const seed=el("deploySeed").value, flat=data.dispatch["progress-"+seed],sp=data.dispatch["spatial-"+seed];
+ el("inference").innerHTML=flat.map((v,i)=>{const a=sp[i];return row([v.worlds,v.warm_ms.p95.toFixed(2)+" ms",a?a.warm_ms.p95.toFixed(2)+" ms":"—",a?a.late+" / 96":"—",v.output_bytes],a&&a.warm_ms.p95>40)}).join("");
+}
+el("pipe").innerHTML=["K2_serial","K2_async","K4_serial","K4_async"].map(k=>{const v=data.pipeline[k]; return row([k[1]+" · "+(k.endsWith("async")?"overlap":"serial"),Math.round(v.median_ticks_per_s).toLocaleString("en-US"),v.worst_p95_ms.toFixed(2)+" ms",v.misses+" / "+v.deliveries,Math.max(...v.policy_p95_ms).toFixed(2)+" ms"],k==="K4_async")}).join("");
+for(const key of ["time","model","fit","scenario","condition"])el(key).oninput=frame;
+el("next").onclick=()=>{el("time").stepUp();frame()}; el("prev").onclick=()=>{el("time").stepDown();frame()};
+el("split").onchange=learning;el("deploySeed").onchange=inference;
+frame();learning();inference();
+</script></body></html>

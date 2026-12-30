@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Who chose to wait? · Fleet MARL</title>
+<style>
+*{box-sizing:border-box}
+:root{font:15px/1.4 system-ui,sans-serif;color:#163638;--ink:#123337;--pine:#006650;--muted:#455f60;--line:#cfddd8;--amber:#873519}
+body{margin:0;background:#f2f6f2;font-variant-numeric:tabular-nums}
+header{background:var(--ink);color:white}
+header>div,main{width:min(100%,1120px);margin:auto;padding:16px 24px}
+header>div,.controls,.top,.result,.keys{display:flex;align-items:center;justify-content:space-between;gap:12px}
+small{font:700 12px/1.4 ui-monospace,monospace;color:#9ae1c9;letter-spacing:.08em}
+h1{font-size:clamp(26px,3.8vw,34px);letter-spacing:-.045em;line-height:1.1;margin:4px 0 0}
+p{margin:4px 0 10px;color:var(--muted)}
+.options,.columns,.jumps{display:grid;gap:10px}
+.options{grid-template-columns:1.3fr 1.1fr .72fr}
+label{font-size:13px;font-weight:650;min-width:0}
+header label{color:#d9f0ea}
+select,button,input{font:600 14px/1.35 system-ui,sans-serif;accent-color:var(--pine);cursor:pointer}
+select,button{border-radius:7px;background:white;color:var(--ink);border:1px solid #9cb2ac;min-height:38px;padding:7px 10px}
+select{display:block;width:100%;margin-top:4px}
+button:disabled{background:#f2f5f4;color:#506768;cursor:default;opacity:1}
+button:enabled:hover{background:#e2f2ec;border-color:var(--pine)}
+input{min-width:35px;flex:1}
+:focus-visible{outline:3px solid #ed9a26;outline-offset:2px}
+.controls,article{border:1px solid var(--line);background:white;border-radius:12px}
+.controls{padding:9px 12px;margin-bottom:14px;gap:8px}
+.controls button{min-width:42px}
+#play{min-width:80px;background:var(--pine);color:white;border-color:var(--pine)}
+#play:hover{background:#054d42}
+#tick{font-weight:700;min-width:97px;text-align:center}
+.columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{padding:14px;min-width:0}
+.top{align-items:end}
+.top label{flex:1}
+.end{font-size:13px;color:var(--muted);font-weight:650;margin-bottom:10px;min-width:103px;text-align:right}
+svg{display:block;width:100%;height:clamp(150px,20vh,205px);border-radius:8px;background:#26494c;margin:10px 0 0}
+svg.tall{height:clamp(275px,34vh,335px)}
+svg text{font:700 15px system-ui,sans-serif;text-anchor:middle}
+table{border-spacing:0;width:100%;text-align:left;font-size:14px;table-layout:fixed;margin:8px 0}
+th,td{padding:3px 6px}
+th:first-child{width:14%}
+th:last-child{width:34%}
+thead{font-size:12px;color:var(--muted)}
+tbody td,tbody th{border-top:1px solid #e6eeea}
+td span{font-weight:650}
+.changed{color:#70401a;background:#fff2d7}
+.block{color:#912e17;background:#fff0e9}
+.native{color:#075843;background:#e6f6ee}
+.retired{color:#546565}
+.jumps{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.jumps button{font-size:13px;padding:5px 2px;border-color:var(--line);min-height:34px}
+.jumps button[aria-current=true]{background:#164d48;color:white}
+.result{justify-content:flex-start;font-size:13px;gap:5px;flex-wrap:wrap;margin:12px 0 6px}
+.result span{font-weight:650;border-radius:5px;background:#eff2f1;color:#465b5b;padding:4px 7px}
+.result span.yes{background:#daf3e9;color:#095747}
+.hold{font-size:14px;min-height:1.4em;font-weight:600}
+.keys{justify-content:flex-start;color:var(--muted);flex-wrap:wrap;font-size:13px;gap:8px 15px;margin:11px 0 8px}
+.keys span{white-space:nowrap}
+.keys i{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px}
+.keys b{color:var(--amber);font-size:17px}
+.examples{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0;font-size:13px}
+.examples button{font-size:13px;min-height:34px;border-color:#afc6bc;color:#075843}
+details{margin:7px 0 14px;color:var(--muted);font-size:14px}
+summary{cursor:pointer;color:var(--pine);font-weight:700}
+details p{margin:8px 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:910px){header>div{display:block}.options{margin-top:12px}article{padding:10px}table{font-size:13px}.columns{gap:10px}th,td{padding:4px 2px}.end{min-width:0}.top{gap:6px}.jumps button{font-size:12px}}
+@media(max-width:740px){
+  header>div,main{padding:12px}
+  .columns{grid-template-columns:minmax(0,1fr)}
+  .controls{flex-wrap:wrap;position:sticky;top:0;z-index:1;padding:7px;gap:5px}
+  input{flex-basis:100%;order:1}
+  .options{grid-template-columns:1.4fr 1fr;gap:6px}
+  .options label:nth-child(2){grid-area:2/1/3/3}
+  svg{height:clamp(145px,43vw,210px)}
+  svg.tall{height:280px}
+  .result span{padding:4px 5px}
+  .result{font-size:12px}
+  #tick{font-size:13px;min-width:85px}
+  #play{min-width:65px}
+}
+@media(max-width:390px){.end{font-size:12px}.jumps button{font-size:11px}select{font-size:13px}th:first-child{width:16%}table{font-size:12px}}
+@media print{body,header{color:var(--ink);background:white}header label,small{color:var(--ink)}.controls button,input{display:none}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div>
+  <div><small>FLEET MARL &nbsp; / &nbsp; WALL RULES</small><h1>Who chose to wait?</h1></div>
+  <div class="options">
+    <label>Layout<select id="family"></select></label>
+    <label>Orientation<select id="orientation"></select></label>
+    <label>Training seed<select id="seed"></select></label>
+  </div>
+</div></header>
+<main>
+<noscript>Enable local JavaScript to inspect these recorded traces.</noscript>
+<p>Compare what the policy proposed, what the robot executed and why it stopped. Both maps show the end of the selected tick.</p>
+<div class="controls" role="group" aria-label="Synchronized replay">
+  <button id="play">Play</button>
+  <button id="prev" title="Previous tick" aria-label="Previous tick">−</button>
+  <button id="next" title="Next tick" aria-label="Next tick">+</button>
+  <input id="time" type="range" min="0" step="1" aria-label="Replay tick" value="3">
+  <span id="tick"></span>
+</div>
+<div class="columns"></div>
+<div id="announce" role="status" class="sr"></div>
+<template id="card">
+  <article>
+    <div class="top">
+      <label><span class="mode">Training → execution</span>
+        <select class="rule">
+          <optgroup label="Trained from scratch">
+            <option value="raw/raw">Raw → Raw</option>
+            <option value="wait/wait">Wait → Wait</option>
+            <option value="mask/mask">Mask → Mask</option>
+            <option value="bridge/mask">Bridge → Mask</option>
+          </optgroup>
+          <optgroup label="Execution only">
+            <option value="raw/wait">Raw → Wait</option>
+            <option value="raw/mask">Raw → Mask</option>
+          </optgroup>
+          <optgroup label="Exploratory">
+            <option value="credit/wait">Credit → Wait</option>
+          </optgroup>
+        </select>
+      </label>
+      <span class="end"></span>
+    </div>
+    <svg role="img" xmlns="http://www.w3.org/2000/svg"></svg>
+    <table>
+      <caption class="sr"></caption>
+      <thead><tr><th scope="col">Bot</th><th scope="col">Proposed</th><th scope="col">Executed</th><th scope="col">Result</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="jumps" role="group" aria-label="Jump to a pair event"></div>
+    <div class="result" role="group" aria-label="Whole episode"></div>
+    <div class="hold"></div>
+  </article>
+</template>
+<div class="keys">
+  <span><i style="border-radius:50%;background:#155ba2"></i>Robot</span>
+  <span><i style="border:2px solid #155ba2"></i>Goal</span>
+  <span>✓ Retired</span>
+  <span><i style="background:#efc464"></i>Bay</span>
+  <span><b>×</b> Wall proposal</span>
+  <span>Dashed ring for a blocked move</span>
+</div>
+<div class="examples" role="group" aria-label="Load a selected example">
+  <strong>Examples</strong>
+  <button id="native">Policy wait</button>
+  <button id="filtered">Rule wait</button>
+  <button id="timeout">Raw timeout</button>
+</div>
+<details>
+  <summary>How to read a wait, a swap and a clean yield</summary>
+  <p><strong>At each tick</strong> the proposal is the policy's highest scoring unfiltered move. Raw sends it unchanged. Wait replaces a wall move with a wait. Mask picks the highest scoring move that avoids static walls. Bridge trains with Mask for greedy choices and Wait for random exploration. These are greedy evaluations after 2,912 updates.</p>
+  <p><strong>Policy wait</strong> means the policy proposed waiting. A <strong>rule wait</strong> comes from a changed command. A blocked robot can also stay still. The previous executed command affects the next decision, so even the same trained weights can lead to different paths.</p>
+  <p><strong>Credit</strong> is an exploratory fit. It trains the value of the proposal while the robot executes the Wait rule. The execution-only comparisons reuse the Raw policy weights.</p>
+  <p><strong>Jump buttons</strong> take both views to the first bay entry, order swap, changed command or blocked command for A or B. A dash means the event never occurred. A shorter episode holds its final position while the other continues.</p>
+  <p><strong>Whole episode</strong> scores stay visible throughout playback. A clean yield requires all four arrivals and A and B swapping order while one shelters, with zero blocked moves by either throughout. Unaided also requires neither A nor B to propose a wall move. A policy wait on the swap tick can follow earlier interventions.</p>
+  <p><strong>Coverage</strong> includes the original pocket and eight fresh layouts, each in eight orientations. The six seeds are paired across policies. All traces are embedded for offline playback.</p>
+</details>
+</main>
+<script>
+"use strict";
+const data=/*TRACES*/;
+const el=id=>document.getElementById(id), clock=el("time");
+const colors=["#155ba2","#b43d0f","#06654c","#753996"], letters="ABCD";
+const words=["Wait","Up","Down","Left","Right"], arrows=["","↑ ","↓ ","← ","→ "];
+const dx=[0,0,0,-1,1], dy=[0,-1,1,0,0];
+const col=n=>n%9, row=n=>Math.floor(n/9);
+const x=n=>col(n)*36+18, y=n=>row(n)*36+18;
+const place=n=>"row "+(row(n)+1)+", column "+(col(n)+1);
+const pair=[0,1];
+let board, timer;
+for(const family of new Set(data.maps.map(m=>m.family))){
+  const label=family==="pocket"?"Original pocket":family[0].toUpperCase()+family.slice(1).replace("_"," · ");
+  el("family").add(new Option(label,family));
+}
+for(const suffix of new Set(data.maps.map(m=>m.orientation))){
+  el("orientation").add(new Option(suffix.replace("mirror-","Mirrored · ").replace(/r([0-9]+)/,"$1°"),suffix));
+}
+for(const seed of Object.keys(data.runs)) el("seed").add(new Option(seed,seed));
+const panels=["raw/raw","mask/mask"].map((value,i)=>{
+  const node=el("card").content.firstElementChild.cloneNode(true);
+  const get=selector=>node.querySelector(selector), rule=get(".rule");
+  const title="Trace "+(i+1);
+  node.setAttribute("aria-label",title);
+  rule.setAttribute("aria-label",title+" training and execution");
+  rule.value=value;
+  document.querySelector(".columns").append(node);
+  return {get,rule,title};
+});
+
+function decode(record){
+  const [encoded,arrivals,entry,swap,block,clean,unaided,native]=record;
+  const bytes=atob(encoded), path=[board.start], proposed=[null], sent=[null];
+  let change=null;
+  for(let t=0;t<bytes.length;t+=8){
+    const frame=[0,2,4,6].map(i=>bytes.charCodeAt(t+i+1));
+    path.push([0,2,4,6].map(i=>bytes.charCodeAt(t+i)));
+    proposed.push(frame.map(v=>v>>3));
+    sent.push(frame.map(v=>v&7));
+    const k=path.length-1;
+    if(change===null && pair.some(i=>proposed[k][i]!==sent[k][i])) change=k;
+  }
+  return {path,proposed,sent,arrivals,change,entry,swap,block,clean,unaided,native,last:path.length-1};
+}
+
+function decision(trace,t,i){
+  const arrival=trace.arrivals[i], at=trace.path[t][i];
+  if(!t) return {at,info:"Start"};
+  if(arrival!==null && t>arrival) return {at,info:"Retired · "+arrival,style:"retired"};
+  const from=trace.path[t-1][i], p=trace.proposed[t][i], a=trace.sent[t][i];
+  const wall=!board.floor.some(n=>col(n)===col(from)+dx[p] && row(n)===row(from)+dy[p]);
+  const changed=p!==a, blocked=a!==0 && from===at;
+  const info=blocked?(wall && !changed?"Wall block":"Peer block"):a===0?(changed?"Rule wait":"Policy wait"):
+    arrival===t?"Arrived":changed?"Rerouted":"Moved";
+  const style=blocked?"block":changed?"changed":a===0?"native":"";
+  return {at,from,p,a,wall,changed,blocked,info,style};
+}
+
+function summary(panel){
+  const {get,trace}=panel;
+  const mode=panel.rule.value==="credit/wait"?"Exploratory · training → execution":"Training → execution";
+  get(".mode").textContent=mode;
+  panel.rule.setAttribute("aria-label",panel.title+" · "+mode);
+  const n=trace.arrivals.filter(Boolean).length;
+  const badge=(label,yes)=>'<span class="'+(yes?"yes":"")+'">'+label+'</span>';
+  get(".result").innerHTML=badge("Final team "+n+"/4",n===4)+badge("Clean yield "+(trace.clean?"yes":"no"),trace.clean)
+    +badge("Unaided "+(trace.unaided?"yes":"no"),trace.unaided);
+  const k=trace.swap;
+  const holder=k && pair.find(i=>trace.path[k][i]===board.bay);
+  let note="No swap";
+  if(k){
+    note="Swap at "+k+" · ";
+    if(holder===undefined) note+="Bay empty";
+    else{
+      const event=decision(trace,k,holder);
+      const result=trace.native?"Policy wait":event.from===board.bay?event.info:"Entered bay";
+      note+=letters[holder]+" in bay · "+result;
+    }
+  }
+  get(".hold").textContent=note;
+  get(".jumps").replaceChildren();
+  for(const [label,k,full] of [["Entry",trace.entry,"bay entry"],["Swap",trace.swap,"order swap"],
+      ["Change",trace.change,"changed command"],["Block",trace.block,"blocked move"]]){
+    const button=document.createElement("button");
+    button.disabled=k===null;
+    button.dataset.tick=k??"";
+    button.textContent=label+" "+(k??"—");
+    button.title=panel.title+(k?" · First "+full+" at tick "+k:" · No "+full);
+    button.setAttribute("aria-label",button.title);
+    button.onclick=()=>{pause();seek(k)};
+    get(".jumps").append(button);
+  }
+}
+
+function choose(){
+  pause();
+  const index=data.maps.findIndex(m=>m.family===el("family").value && m.orientation===el("orientation").value);
+  board=data.maps[index];
+  const time=+clock.value;
+  for(const panel of panels){
+    const run=data.runs[el("seed").value][panel.rule.value];
+    panel.trace=decode(data.catalog[run[index]]);
+    summary(panel);
+  }
+  clock.max=Math.max(...panels.map(p=>p.trace.last));
+  seek(Math.min(time,+clock.max));
+}
+
+function draw(panel,time){
+  const {get,trace}=panel, svg=get("svg");
+  const t=Math.min(time,trace.last), ended=t===trace.last, frozen=time>t;
+  const phase=ended?(trace.arrivals.includes(null)?"Timeout":"Finished")+" · "+t:"Tick "+t;
+  get(".end").textContent=phase;
+  get("caption").textContent=panel.title+" · "+phase;
+  get(".jumps").querySelectorAll("button").forEach(button=>{
+    button.setAttribute("aria-current",String(button.dataset.tick===String(time)));
+  });
+  const left=Math.min(...board.floor.map(col))-1, right=Math.max(...board.floor.map(col))+1;
+  const top=Math.min(...board.floor.map(row))-1, bottom=Math.max(...board.floor.map(row))+1;
+  const width=right-left+1, height=bottom-top+1;
+  svg.setAttribute("viewBox",[left*36,top*36,width*36,height*36].join(" "));
+  svg.classList.toggle("tall",height>width);
+  let floor="",marks="",bots="",rows="";
+  const desc=[phase+". Bay at "+place(board.bay)+"."], spoken=[];
+  for(let r=top;r<=bottom;r++) for(let c=left;c<=right;c++){
+    const n=r*9+c;
+    const open=c>=0 && c<9 && board.floor.includes(n);
+    const fill=!open?"#34595b":n===board.bay?"#f6cc6b":"#eff6f3";
+    floor+='<rect x="'+(c*36+1)+'" y="'+(r*36+1)+'" width="34" height="34" rx="4" fill="'+fill+'"/>';
+  }
+  board.goals.forEach((goal,i)=>{
+    const letter=letters[i], color=colors[i], arrival=trace.arrivals[i];
+    const done=arrival!==null && t>=arrival;
+    const e=decision(trace,t,i), at=e.at;
+    const text=(pos,content,fill)=>'<text x="'+x(pos)+'" y="'+(y(pos)+5)+'" fill="'+fill+'">'+content+'</text>';
+    floor+='<rect x="'+(x(goal)-15)+'" y="'+(y(goal)-15)+'" width="30" height="30" rx="4" stroke="'+color+'" stroke-width="2" fill="'+(done?color:"white")+'"/>';
+    floor+=text(goal,done?letter+"✓":letter,done?"white":color);
+    if(!done){
+      if(e.blocked) bots+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="16" stroke="#9d2f10" stroke-dasharray="4 2" stroke-width="2.5" fill="none"/>';
+      bots+='<circle cx="'+x(at)+'" cy="'+y(at)+'" r="12" fill="'+color+'"/>'+text(at,letter,"white");
+    }
+    if(e.wall && !frozen){
+      const cx=x(e.from)+dx[e.p]*36, cy=y(e.from)+dy[e.p]*36;
+      marks+='<path d="M'+(cx-6)+' '+(cy-6)+' l12 12 m-12 0 l12 -12" stroke="#ffb994" stroke-width="3.5" stroke-linecap="round"/>';
+    }
+    const command=a=>a===undefined || frozen?"—":arrows[a]+words[a];
+    const result=frozen?"Finished":e.info;
+    const status=letter+" at "+place(at)+", goal at "+place(goal)+". "+(e.p!==undefined && !frozen?
+      "Proposed "+words[e.p]+(e.wall?" toward wall":"")+", executed "+words[e.a]+". ":"")+result+".";
+    desc.push(status);
+    if(i<2) spoken.push(letter+" "+result+".");
+    rows+='<tr><th scope="row" style="color:'+color+'">'+letter+'</th><td>'+command(e.p)+(e.wall && !frozen?' <span title="Wall proposal">×</span>':"")
+      +'</td><td class="'+(e.changed && !frozen?"changed":"")+'">'+command(e.a)+'</td><td class="'+(frozen?"retired":e.style||"")+'">'+result+'</td></tr>';
+  });
+  svg.innerHTML=floor+marks+bots;
+  svg.setAttribute("aria-label",desc.join(" "));
+  get("tbody").innerHTML=rows;
+  return panel.title+". "+spoken.join(" ");
+}
+
+function seek(time){
+  clock.value=time;
+  el("tick").textContent="Tick "+time+" / "+clock.max;
+  el("prev").disabled=time===0;
+  el("next").disabled=time===+clock.max;
+  const details=panels.map(p=>draw(p,time));
+  if(time===+clock.max) pause();
+  el("announce").textContent=timer?"":"Tick "+time+". "+details.join(" ");
+}
+function pause(){
+  clearInterval(timer);
+  timer=null;
+  el("play").textContent="Play";
+}
+el("play").onclick=()=>{
+  if(timer) return pause();
+  if(clock.value===clock.max) seek(0);
+  el("play").textContent="Pause";
+  timer=setInterval(()=>seek(+clock.value+1),850);
+};
+el("prev").onclick=()=>{pause();seek(+clock.value-1)};
+el("next").onclick=()=>{pause();seek(+clock.value+1)};
+clock.oninput=()=>{pause();seek(+clock.value)};
+document.querySelectorAll("select").forEach(s=>s.onchange=choose);
+document.addEventListener("visibilitychange",()=>{if(document.hidden) pause()});
+function example(family,orientation,seed){
+  el("family").value=family;
+  el("orientation").value=orientation;
+  el("seed").value=seed;
+  panels[0].rule.value="raw/raw";
+  panels[1].rule.value="mask/mask";
+  clock.value=3;
+  choose();
+}
+el("native").onclick=()=>example("turn_mouth","mirror-r0",18);
+el("filtered").onclick=()=>example("pocket","r0",16);
+el("timeout").onclick=()=>example("short_mouth","mirror-r180",18);
+el("native").click();
+</script>
+</body>
+</html>

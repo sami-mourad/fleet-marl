@@ -1,0 +1,13 @@
+# Source this file from Bash. Only the current process and children use these paths.
+export HFO_DEPS="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)/deps/usr"
+export PATH="$HFO_DEPS/bin:$PATH"
+export CMAKE_PREFIX_PATH="$HFO_DEPS${CMAKE_PREFIX_PATH:+:$CMAKE_PREFIX_PATH}"
+export CMAKE_LIBRARY_PATH="$HFO_DEPS/lib/x86_64-linux-gnu${CMAKE_LIBRARY_PATH:+:$CMAKE_LIBRARY_PATH}"
+export CMAKE_INCLUDE_PATH="$HFO_DEPS/include${CMAKE_INCLUDE_PATH:+:$CMAKE_INCLUDE_PATH}"
+export CPATH="$HFO_DEPS/include${CPATH:+:$CPATH}"
+export LIBRARY_PATH="$HFO_DEPS/lib/x86_64-linux-gnu${LIBRARY_PATH:+:$LIBRARY_PATH}"
+export LD_LIBRARY_PATH="$HFO_DEPS/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export BOOST_ROOT="$HFO_DEPS"
+export BOOST_LIBRARYDIR="$HFO_DEPS/lib/x86_64-linux-gnu"
+export BISON_PKGDATADIR="$HFO_DEPS/share/bison"
+export M4="$HFO_DEPS/bin/m4"

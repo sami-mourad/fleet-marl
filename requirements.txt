@@ -1,0 +1,6 @@
+# Python 3.12 reference, POGEMA source included under snapshot/.
+numpy>=2,<3
+gymnasium>=1.2.3,<2
+pydantic>=2.12.5,<3
+psutil>=6,<8
+torch>=2.5,<3

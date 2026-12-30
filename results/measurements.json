@@ -1,0 +1,259 @@
+{
+  "live": {
+    "paired": {
+      "live": {
+        "PS/P": {
+          "bootstrap95": [
+            0.7531317971096583,
+            1.2446135448025173
+          ],
+          "median": 1.0353558949677772,
+          "ratios": [
+            1.2446135448025173,
+            1.0353558949677772,
+            0.7531317971096583,
+            1.1106364433268048,
+            0.9823109737035977
+          ],
+          "seeds": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "RS/R": {
+          "bootstrap95": [
+            0.7191269260482324,
+            1.5500938609694754
+          ],
+          "median": 1.080173427475037,
+          "ratios": [
+            0.7191269260482324,
+            1.080173427475037,
+            1.5500938609694754,
+            1.2177415805325225,
+            0.9739350383124767
+          ],
+          "seeds": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      }
+    },
+    "perturbations": 0,
+    "ray_paths": {
+      "R/object_store": 50,
+      "RS/inline": 50
+    },
+    "records": 125,
+    "runs": 25
+  },
+  "replay": {
+    "paired": {
+      "learner": {
+        "PS/P": {
+          "bootstrap95": [
+            0.8248978222252635,
+            1.1548010982244588
+          ],
+          "median": 0.8935351099852334,
+          "ratios": [
+            0.8248978222252635,
+            0.8935351099852334,
+            0.88880191126529,
+            1.109648481057703,
+            1.1548010982244588
+          ],
+          "seeds": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "RS/R": {
+          "bootstrap95": [
+            0.7959202056303742,
+            1.2632030494157032
+          ],
+          "median": 1.1456169626701282,
+          "ratios": [
+            1.2632030494157032,
+            1.2516869402348612,
+            0.7959202056303742,
+            0.9051178357633138,
+            1.1456169626701282
+          ],
+          "seeds": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      },
+      "noop": {
+        "PS/P": {
+          "bootstrap95": [
+            0.9726877227047757,
+            1.1768096003913426
+          ],
+          "median": 1.1498197058353,
+          "ratios": [
+            0.9726877227047757,
+            1.1607915428237472,
+            1.0937608020306278,
+            1.1498197058353,
+            1.1768096003913426
+          ],
+          "seeds": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "RS/R": {
+          "bootstrap95": [
+            1.26345355795911,
+            2.1400166880536577
+          ],
+          "median": 1.5876299441069646,
+          "ratios": [
+            1.7518924323961973,
+            2.1400166880536577,
+            1.5876299441069646,
+            1.26345355795911,
+            1.5352305101303236
+          ],
+          "seeds": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      }
+    },
+    "perturbations": 25,
+    "ray_paths": {
+      "R/object_store": 2400,
+      "RS/inline": 2400
+    },
+    "records": 6000,
+    "runs": 50
+  },
+  "restart": {
+    "final_state": "c8b71aa4876854e59cfebdba518714bdd3c6bbd8f32ab685f6369082e61bede5",
+    "first_ids": [
+      45,
+      32,
+      23,
+      16,
+      2,
+      30,
+      33,
+      15
+    ],
+    "matched_updates": 83,
+    "resumed_at": 37
+  },
+  "verified": {
+    "cpu": {
+      "source_matches": true,
+      "verified": 4
+    },
+    "limited": {
+      "decisions": 24,
+      "source_matches": true,
+      "verified": 6
+    },
+    "live": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "replay": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "resumed": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "solo": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "team": {
+      "source_matches": true,
+      "verified": 7
+    },
+    "tune": {
+      "decisions": 24,
+      "source_matches": true,
+      "verified": 6
+    },
+    "validation/open-four-7": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/open-four-8": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/open-four-9": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/shelf-solo-7": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/shelf-solo-8": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/shelf-solo-9": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/solo-7": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/solo-8": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/solo-9": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/team-7": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/team-8": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "validation/team-9": {
+      "source_matches": true,
+      "verified": 5
+    },
+    "xla-cpu": {
+      "source_matches": true,
+      "verified": 3
+    }
+  }
+}

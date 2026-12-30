@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="630" viewBox="0 0 1100 630" role="img" aria-labelledby="title desc">
+<title id="title">A p95 below 40 ms can still hide late replies</title><desc id="desc">Adaptive at 768 streams had p95 of 35.10 ms, p99 of 73.25 ms and 1,280 late replies. At 384, all three policies missed deadlines with added age.</desc>
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100.00" height="630" rx="20" fill="#f4f8f8"/>
+<rect x="36" y="31" width="22.00" height="5" rx="2" fill="#167868"/>
+<text x="70" y="39" font-size="16" font-weight="700" fill="#08695f" text-anchor="start">M5    /    25 HZ CPU REPLAY</text>
+<text x="36" y="84" font-size="30" font-weight="700" fill="#142f39" text-anchor="start">A p95 below 40 ms can still hide late replies</text>
+<text x="36" y="120" font-size="18" font-weight="400" fill="#47636b" text-anchor="start">Synchronized streams   /   five runs of 12 waves   /   batches capped at 64</text>
+<text x="36" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="start">LOAD</text>
+<text x="209" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="start">SCHEDULER</text>
+<text x="830" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="end">p95 ms</text>
+<text x="1064" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="end">LATE / REPLIES</text>
+<text x="355" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="middle">0</text>
+<text x="535" y="163" font-size="16" font-weight="700" fill="#a63e23" text-anchor="middle">40 ms</text>
+<text x="715" y="163" font-size="16" font-weight="700" fill="#47636b" text-anchor="middle">80</text>
+<line x1="36" x2="1064" y1="177" y2="177" stroke="#c8d8dc" stroke-width="1.5" />
+<text x="209" y="207" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Immediate</text>
+<rect x="355" y="198" width="91.99" height="5" rx="3" fill="#e0eaea"/>
+<rect x="446.990845" y="198" width="19.30" height="5" rx="0" fill="#91aabb"/>
+<circle cx="446.99" cy="200" r="7" fill="#167868"/>
+<circle cx="466.29" cy="200" r="5" fill="#4362a7"/>
+<text x="830" y="207" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">20.44</text>
+<text x="1064" y="207" font-size="18" font-weight="400" fill="#142f39" text-anchor="end">0 / 23,040</text>
+<text x="36" y="245" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">384 fresh</text>
+<text x="209" y="245" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Fixed</text>
+<rect x="355" y="236" width="95.56" height="5" rx="3" fill="#e0eaea"/>
+<rect x="450.563125" y="236" width="18.49" height="5" rx="0" fill="#91aabb"/>
+<circle cx="450.56" cy="238" r="7" fill="#167868"/>
+<circle cx="469.05" cy="238" r="5" fill="#4362a7"/>
+<text x="830" y="245" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">21.24</text>
+<text x="1064" y="245" font-size="18" font-weight="400" fill="#142f39" text-anchor="end">0 / 23,040</text>
+<text x="209" y="283" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Adaptive</text>
+<rect x="355" y="274" width="93.18" height="5" rx="3" fill="#e0eaea"/>
+<rect x="448.1779" y="274" width="15.31" height="5" rx="0" fill="#91aabb"/>
+<circle cx="448.18" cy="276" r="7" fill="#167868"/>
+<circle cx="463.49" cy="276" r="5" fill="#4362a7"/>
+<text x="830" y="283" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">20.71</text>
+<text x="1064" y="283" font-size="18" font-weight="400" fill="#142f39" text-anchor="end">0 / 23,040</text>
+<line x1="36" x2="1064" y1="303" y2="303" stroke="#c8d8dc" stroke-width="1.5" />
+<text x="209" y="333" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Immediate</text>
+<rect x="355" y="324" width="136.49" height="5" rx="3" fill="#e0eaea"/>
+<rect x="491.49355" y="324" width="24.11" height="5" rx="0" fill="#91aabb"/>
+<circle cx="491.49" cy="326" r="7" fill="#167868"/>
+<circle cx="515.61" cy="326" r="5" fill="#4362a7"/>
+<text x="830" y="333" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">30.33</text>
+<text x="1064" y="333" font-size="18" font-weight="400" fill="#142f39" text-anchor="end">0 / 46,080</text>
+<text x="36" y="371" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">768 fresh</text>
+<text x="209" y="371" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Fixed</text>
+<rect x="355" y="362" width="134.84" height="5" rx="3" fill="#e0eaea"/>
+<rect x="489.83952999999997" y="362" width="27.69" height="5" rx="0" fill="#91aabb"/>
+<circle cx="489.84" cy="364" r="7" fill="#167868"/>
+<circle cx="517.53" cy="364" r="5" fill="#4362a7"/>
+<text x="830" y="371" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">29.96</text>
+<text x="1064" y="371" font-size="18" font-weight="400" fill="#142f39" text-anchor="end">0 / 46,080</text>
+<text x="209" y="409" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Adaptive</text>
+<rect x="355" y="400" width="157.93" height="5" rx="3" fill="#e0eaea"/>
+<rect x="512.933395" y="400" width="171.68" height="5" rx="0" fill="#91aabb"/>
+<circle cx="512.93" cy="402" r="7" fill="#167868"/>
+<circle cx="684.61" cy="402" r="5" fill="#4362a7"/>
+<text x="830" y="409" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">35.10</text>
+<text x="1064" y="409" font-size="18" font-weight="700" fill="#a63e23" text-anchor="end">1,280 / 46,080</text>
+<line x1="36" x2="1064" y1="429" y2="429" stroke="#c8d8dc" stroke-width="1.5" />
+<text x="209" y="459" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Immediate</text>
+<rect x="355" y="450" width="202.18" height="5" rx="3" fill="#e0eaea"/>
+<rect x="557.176585" y="450" width="27.22" height="5" rx="0" fill="#91aabb"/>
+<circle cx="557.18" cy="452" r="7" fill="#167868"/>
+<circle cx="584.39" cy="452" r="5" fill="#4362a7"/>
+<text x="830" y="459" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">44.93</text>
+<text x="1064" y="459" font-size="18" font-weight="700" fill="#a63e23" text-anchor="end">2,880 / 23,040</text>
+<text x="36" y="497" font-size="19" font-weight="700" fill="#142f39" text-anchor="start">384 aged</text>
+<text x="209" y="497" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Fixed</text>
+<rect x="355" y="488" width="194.07" height="5" rx="3" fill="#e0eaea"/>
+<rect x="549.0706" y="488" width="22.09" height="5" rx="0" fill="#91aabb"/>
+<circle cx="549.07" cy="490" r="7" fill="#167868"/>
+<circle cx="571.16" cy="490" r="5" fill="#4362a7"/>
+<text x="830" y="497" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">43.13</text>
+<text x="1064" y="497" font-size="18" font-weight="700" fill="#a63e23" text-anchor="end">2,112 / 23,040</text>
+<text x="209" y="535" font-size="18" font-weight="400" fill="#142f39" text-anchor="start">Adaptive</text>
+<rect x="355" y="526" width="197.54" height="5" rx="3" fill="#e0eaea"/>
+<rect x="552.54487" y="526" width="24.62" height="5" rx="0" fill="#91aabb"/>
+<circle cx="552.54" cy="528" r="7" fill="#167868"/>
+<circle cx="577.17" cy="528" r="5" fill="#4362a7"/>
+<text x="830" y="535" font-size="18" font-weight="700" fill="#08695f" text-anchor="end">43.90</text>
+<text x="1064" y="535" font-size="18" font-weight="700" fill="#a63e23" text-anchor="end">2,688 / 23,040</text>
+<line x1="535" x2="535" y1="178" y2="535" stroke="#a63e23" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="36" x2="1064" y1="556" y2="556" stroke="#c8d8dc" stroke-width="1.5" />
+<circle cx="44.00" cy="589" r="7" fill="#167868"/>
+<text x="62" y="596" font-size="18" font-weight="700" fill="#08695f" text-anchor="start">p95</text>
+<circle cx="137.00" cy="589" r="5" fill="#4362a7"/>
+<text x="155" y="596" font-size="18" font-weight="700" fill="#4362a7" text-anchor="start">p99</text>
+<text x="1064" y="596" font-size="18" font-weight="400" fill="#47636b" text-anchor="end">Aged inputs spend 25 ms of the budget before every third wave.</text>
+</g></svg>

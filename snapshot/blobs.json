@@ -1,0 +1,21 @@
+{
+  "pogema/__init__.py": "ded092e2f71679f0302e25d84ee27309d85ae4e4",
+  "pogema/generator.py": "c8278d71fb0c375fd7b4c6ca0de8a0162897a975",
+  "pogema/grid.py": "d600a14a6e9867a741e1cae0eb552ead85a6a1c5",
+  "pogema/utils.py": "1c41e80becf56b8a04974dd3ce4ea6ab95a25161",
+  "pogema/wrappers/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+  "pogema/wrappers/animation.py": "f67dd972f1919d18c2ea2650acd520663112de96",
+  "pogema/wrappers/multi_time_limit.py": "f6ccbcb6ea5c8057e30f4694ed6c7fbf40abd6f5",
+  "pogema/wrappers/metrics.py": "aae5e8872d36b0cff4995eb0422737f83d0b397c",
+  "pogema/integrations/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+  "pogema/integrations/make_pogema.py": "1e3af2bdae374010f473b96da119abc6f321bad0",
+  "pogema/grid_registry.py": "f6ce9cb8e3a54e9a616efba196fe31c22cd693ef",
+  "pogema/a_star_policy.py": "780e13d58df62fb0117761b418c5274d0c2fbeb1",
+  "pogema/grid_config.py": "cb39503dda46e8960afec35d2c2c8e6d79b1c04e",
+  "pogema/envs.py": "6600e7d841d102af7355a94519a47cb37b8f0798",
+  "pogema/wrappers/base.py": "047dda55e9b6feef16c2f980b92ff479f0e6a918",
+  "pogema/wrappers/persistence.py": "f38d4533617812ab2d4eb889316f65fc06b93703",
+  "pogema/animation/config.py": "c4a1783c137d52441a91d79c7d6c73f5c8f18914",
+  "pogema/integrations/pettingzoo.py": "5486085578f3d31d263ec76066d8ff97e9005af0",
+  "pogema/integrations/sample_factory.py": "44564c0cd05b4fccb81e695a98d43b186d491a83"
+}
